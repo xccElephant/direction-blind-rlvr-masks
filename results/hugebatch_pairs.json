@@ -1,0 +1,63 @@
+{
+  "single": {
+    "hugebatch_true_seed0@5": {
+      "visible_frac": 0.03901706423078265,
+      "rel_displacement": 0.00013718564481902005
+    },
+    "hugebatch_true_seed1@5": {
+      "visible_frac": 0.038462691836886935,
+      "rel_displacement": 0.00013579632087192618
+    },
+    "hugebatch_true_seed0@13": {
+      "visible_frac": 0.06576378686087472,
+      "rel_displacement": 0.0002466976944506132
+    },
+    "hugebatch_true_seed1@13": {
+      "visible_frac": 0.06493851545626524,
+      "rel_displacement": 0.00024416211224931615
+    },
+    "hugebatch_true_seed0@25": {
+      "visible_frac": 0.08873374827955136,
+      "rel_displacement": 0.0003464741737173683
+    },
+    "hugebatch_true_seed1@25": {
+      "visible_frac": 0.08758558495334848,
+      "rel_displacement": 0.000342155891910227
+    }
+  },
+  "pairs": {
+    "hugebatch_true_seed0@5|hugebatch_true_seed1@5": {
+      "arm": "true",
+      "family": "hugebatch",
+      "visible_frac": 0.03901706423078265,
+      "cosine": 0.191944578794737,
+      "abs_r": 0.044167018747524156,
+      "jaccard": 0.48069238985785734,
+      "magnitude": 0.4675085618257873,
+      "excess_over_magnitude": 0.013183828032070022,
+      "share_of_gap_explained": 0.9712923296765763
+    },
+    "hugebatch_true_seed0@13|hugebatch_true_seed1@13": {
+      "arm": "true",
+      "family": "hugebatch",
+      "visible_frac": 0.06576378686087472,
+      "cosine": 0.32435887289892534,
+      "abs_r": 0.12816278633728426,
+      "jaccard": 0.4760990660758394,
+      "magnitude": 0.4461679306224772,
+      "excess_over_magnitude": 0.02993113545336218,
+      "share_of_gap_explained": 0.9319733026051243
+    },
+    "hugebatch_true_seed0@25|hugebatch_true_seed1@25": {
+      "arm": "true",
+      "family": "hugebatch",
+      "visible_frac": 0.08873374827955136,
+      "cosine": 0.37414319137192653,
+      "abs_r": 0.16829459737626198,
+      "jaccard": 0.4776670615429574,
+      "magnitude": 0.4433568544594661,
+      "excess_over_magnitude": 0.034310207083491306,
+      "share_of_gap_explained": 0.9199964180554556
+    }
+  }
+}

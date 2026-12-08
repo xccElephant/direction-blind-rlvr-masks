@@ -1,0 +1,2074 @@
+{
+  "layer12|Q|def21": {
+    "mean": {
+      "jaccard": 0.6101878523826599,
+      "bernoulli": 0.4715628206210071,
+      "magnitude": 0.6002154289711327,
+      "share_of_gap_explained": 0.9280618854704863
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6391986012458801,
+        "bernoulli": 0.4515835461682248,
+        "magnitude": 0.5714399008462373
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5686638355255127,
+        "bernoulli": 0.3932303560275221,
+        "magnitude": 0.5488030697869513
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5875024795532227,
+        "bernoulli": 0.4378540814139666,
+        "magnitude": 0.5871643939689832
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6057453155517578,
+        "bernoulli": 0.49783971222021994,
+        "magnitude": 0.6053888333375463
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5690366625785828,
+        "bernoulli": 0.4347172542420839,
+        "magnitude": 0.560501405354697
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.616081714630127,
+        "bernoulli": 0.4899143781356113,
+        "magnitude": 0.6156912484828423
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6626414656639099,
+        "bernoulli": 0.5662559819198971,
+        "magnitude": 0.6624925984149794
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5908655524253845,
+        "bernoulli": 0.4219797431270152,
+        "magnitude": 0.589886747864431
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.592365562915802,
+        "bernoulli": 0.4774193167244846,
+        "magnitude": 0.5921184546820197
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6697773337364197,
+        "bernoulli": 0.544833836231045,
+        "magnitude": 0.6686676369726394
+      }
+    ],
+    "paper": [
+      0.58,
+      0.43
+    ]
+  },
+  "layer12|Q|bf16": {
+    "mean": {
+      "jaccard": 0.49328687489032746,
+      "bernoulli": 0.3203293225484625,
+      "magnitude": 0.48112949787435755,
+      "share_of_gap_explained": 0.9297088976378444
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5442245006561279,
+        "bernoulli": 0.19861206349456229,
+        "magnitude": 0.44884248574706703
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4226539731025696,
+        "bernoulli": 0.23682539326317475,
+        "magnitude": 0.41005271253565967
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.3921602666378021,
+        "bernoulli": 0.2523119729753786,
+        "magnitude": 0.391813881256802
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.3740364611148834,
+        "bernoulli": 0.2552655598254268,
+        "magnitude": 0.37379056922147735
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4877220392227173,
+        "bernoulli": 0.2905814840218255,
+        "magnitude": 0.47828836026431415
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4756031036376953,
+        "bernoulli": 0.31424773577620785,
+        "magnitude": 0.4750571483602547
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4530188739299774,
+        "bernoulli": 0.3188425514619715,
+        "magnitude": 0.45277596715207663
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5908655524253845,
+        "bernoulli": 0.4219797431270152,
+        "magnitude": 0.589886747864431
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5685414671897888,
+        "bernoulli": 0.430306759795489,
+        "magnitude": 0.5680736117635646
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6240425109863281,
+        "bernoulli": 0.48431996174357367,
+        "magnitude": 0.6227134945779282
+      }
+    ],
+    "paper": [
+      0.58,
+      0.43
+    ]
+  },
+  "layer12|K|def21": {
+    "mean": {
+      "jaccard": 0.63072270154953,
+      "bernoulli": 0.48293672173598046,
+      "magnitude": 0.6217966615321178,
+      "share_of_gap_explained": 0.9396015777093769
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6537858843803406,
+        "bernoulli": 0.45991685826498885,
+        "magnitude": 0.5906564184576774
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5900330543518066,
+        "bernoulli": 0.40592343602272146,
+        "magnitude": 0.5731265191210947
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.6089223027229309,
+        "bernoulli": 0.44940081027647366,
+        "magnitude": 0.608876687609321
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6239306926727295,
+        "bernoulli": 0.5055515794021703,
+        "magnitude": 0.6232973966545291
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5921698808670044,
+        "bernoulli": 0.44812920852545335,
+        "magnitude": 0.5845090489327777
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.6363310813903809,
+        "bernoulli": 0.5017144499190032,
+        "magnitude": 0.637440137666116
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6794857382774353,
+        "bernoulli": 0.572731768312506,
+        "magnitude": 0.6790258047671047
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.6150547862052917,
+        "bernoulli": 0.43813945002048404,
+        "magnitude": 0.6143112449289674
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6164278388023376,
+        "bernoulli": 0.4913447732668909,
+        "magnitude": 0.6161862167910823
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6910857558250427,
+        "bernoulli": 0.5565148833491124,
+        "magnitude": 0.6905371403925071
+      }
+    ],
+    "paper": [
+      0.58,
+      0.413
+    ]
+  },
+  "layer12|K|bf16": {
+    "mean": {
+      "jaccard": 0.5165113985538483,
+      "bernoulli": 0.3364939237644959,
+      "magnitude": 0.5051009001523236,
+      "share_of_gap_explained": 0.9366144958156049
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5586061477661133,
+        "bernoulli": 0.2139411717998472,
+        "magnitude": 0.4693585134808183
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4453592896461487,
+        "bernoulli": 0.2532342643425733,
+        "magnitude": 0.43338331798823515
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.41462692618370056,
+        "bernoulli": 0.2694997153418139,
+        "magnitude": 0.4141324976683587
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.39908894896507263,
+        "bernoulli": 0.2718773055941934,
+        "magnitude": 0.3984227070614948
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5118649005889893,
+        "bernoulli": 0.3080732356832338,
+        "magnitude": 0.5042205316881205
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4997677803039551,
+        "bernoulli": 0.33248573945068044,
+        "magnitude": 0.4998597400930635
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.48003309965133667,
+        "bernoulli": 0.336112031899876,
+        "magnitude": 0.479563696859561
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.6150547862052917,
+        "bernoulli": 0.43813945002048404,
+        "magnitude": 0.6143112449289674
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.593690037727356,
+        "bernoulli": 0.4444584635155909,
+        "magnitude": 0.592629582499825
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6470220685005188,
+        "bernoulli": 0.4971178599966662,
+        "magnitude": 0.6451271692547907
+      }
+    ],
+    "paper": [
+      0.58,
+      0.413
+    ]
+  },
+  "layer12|V|def21": {
+    "mean": {
+      "jaccard": 0.616081964969635,
+      "bernoulli": 0.492852754042426,
+      "magnitude": 0.6050879635295718,
+      "share_of_gap_explained": 0.9107841285573334
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6482871770858765,
+        "bernoulli": 0.4750561519273786,
+        "magnitude": 0.5790473889489307
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5742133855819702,
+        "bernoulli": 0.40786384376068846,
+        "magnitude": 0.5503234574326127
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5935534238815308,
+        "bernoulli": 0.46056264786981493,
+        "magnitude": 0.5928796027115464
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6150270700454712,
+        "bernoulli": 0.5229957419052533,
+        "magnitude": 0.6134298892779176
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5718218088150024,
+        "bernoulli": 0.450136468887147,
+        "magnitude": 0.561484629307027
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.6229178309440613,
+        "bernoulli": 0.5151964444388226,
+        "magnitude": 0.6231464227522338
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6738451719284058,
+        "bernoulli": 0.5945970045210277,
+        "magnitude": 0.6723227205787852
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5905577540397644,
+        "bernoulli": 0.4371027754888977,
+        "magnitude": 0.5899651374278795
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.592008113861084,
+        "bernoulli": 0.492951861030272,
+        "magnitude": 0.5915993516456699
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6785879135131836,
+        "bernoulli": 0.5720646005949576,
+        "magnitude": 0.6766810352131158
+      }
+    ],
+    "paper": [
+      0.597,
+      0.467
+    ]
+  },
+  "layer12|V|bf16": {
+    "mean": {
+      "jaccard": 0.5009864300489426,
+      "bernoulli": 0.3368791071805217,
+      "magnitude": 0.4874091296379112,
+      "share_of_gap_explained": 0.9172657248091391
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5531500577926636,
+        "bernoulli": 0.21066554179049415,
+        "magnitude": 0.4558568007087361
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.43617427349090576,
+        "bernoulli": 0.24799402197902176,
+        "magnitude": 0.42016482085633444
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.39928603172302246,
+        "bernoulli": 0.26653773757524346,
+        "magnitude": 0.39879228488463886
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.38032957911491394,
+        "bernoulli": 0.2703797772843358,
+        "magnitude": 0.3791799048533481
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5004726648330688,
+        "bernoulli": 0.304614453810793,
+        "magnitude": 0.4872040528079909
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.483829140663147,
+        "bernoulli": 0.33307830722720966,
+        "magnitude": 0.4830154992050225
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.46173685789108276,
+        "bernoulli": 0.33909978093237836,
+        "magnitude": 0.4601925895743705
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5905577540397644,
+        "bernoulli": 0.4371027754888977,
+        "magnitude": 0.5899651374278795
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5701913833618164,
+        "bernoulli": 0.4475316208213855,
+        "magnitude": 0.5690292919474691
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6341365575790405,
+        "bernoulli": 0.511787054895458,
+        "magnitude": 0.6306909141133221
+      }
+    ],
+    "paper": [
+      0.597,
+      0.467
+    ]
+  },
+  "layer12|O|def21": {
+    "mean": {
+      "jaccard": 0.5625151336193085,
+      "bernoulli": 0.38890135361428946,
+      "magnitude": 0.5503030786544012,
+      "share_of_gap_explained": 0.9296596447323809
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6020033955574036,
+        "bernoulli": 0.3795771776305783,
+        "magnitude": 0.524219218479578
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5299006104469299,
+        "bernoulli": 0.314539089968577,
+        "magnitude": 0.5028898682137029
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5463061332702637,
+        "bernoulli": 0.3577002155399804,
+        "magnitude": 0.5454587857743473
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5558140873908997,
+        "bernoulli": 0.4169214964444033,
+        "magnitude": 0.5547990073642916
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.515066385269165,
+        "bernoulli": 0.3530990593195301,
+        "magnitude": 0.5041847865750732
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5677148103713989,
+        "bernoulli": 0.40842190650004706,
+        "magnitude": 0.567102326224224
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6136330366134644,
+        "bernoulli": 0.4874851714516059,
+        "magnitude": 0.613064452780492
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5461589097976685,
+        "bernoulli": 0.33409136116669275,
+        "magnitude": 0.5448958667260085
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5304290652275085,
+        "bernoulli": 0.38519477868858054,
+        "magnitude": 0.5300638082560915
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6181249022483826,
+        "bernoulli": 0.4519832794328991,
+        "magnitude": 0.616352666150203
+      }
+    ],
+    "paper": [
+      0.552,
+      0.373
+    ]
+  },
+  "layer12|O|bf16": {
+    "mean": {
+      "jaccard": 0.45683723986148833,
+      "bernoulli": 0.2563813003430305,
+      "magnitude": 0.44345731019184853,
+      "share_of_gap_explained": 0.9332525157309804
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5228962898254395,
+        "bernoulli": 0.154673848131364,
+        "magnitude": 0.4262919886277961
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.39922600984573364,
+        "bernoulli": 0.18254903874155567,
+        "magnitude": 0.3826315788429545
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.35910528898239136,
+        "bernoulli": 0.19629542905922323,
+        "magnitude": 0.35857322615409154
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.32906779646873474,
+        "bernoulli": 0.20165537184543103,
+        "magnitude": 0.32844740281306045
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.46221184730529785,
+        "bernoulli": 0.2291450428631446,
+        "magnitude": 0.4496762485691201
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.44447803497314453,
+        "bernoulli": 0.25122912681718307,
+        "magnitude": 0.44365464003106936
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4101324677467346,
+        "bernoulli": 0.2600764351777465,
+        "magnitude": 0.40911270291905977
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5461589097976685,
+        "bernoulli": 0.33409136116669275,
+        "magnitude": 0.5448958667260085
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.514873206615448,
+        "bernoulli": 0.3499211686706399,
+        "magnitude": 0.5138635082347647
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5802225470542908,
+        "bernoulli": 0.4041761809573244,
+        "magnitude": 0.5774259390005603
+      }
+    ],
+    "paper": [
+      0.552,
+      0.373
+    ]
+  },
+  "layer12|MLP-down|def21": {
+    "mean": {
+      "jaccard": 0.6012290239334106,
+      "bernoulli": 0.4762179731722651,
+      "magnitude": 0.5899516697944917,
+      "share_of_gap_explained": 0.9097891420777975
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6397829651832581,
+        "bernoulli": 0.4642420307037041,
+        "magnitude": 0.5668315464451993
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5596057772636414,
+        "bernoulli": 0.39296146005021393,
+        "magnitude": 0.5348180325639432
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5791464447975159,
+        "bernoulli": 0.4440779895280215,
+        "magnitude": 0.5783536928683344
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6028672456741333,
+        "bernoulli": 0.5108078351201107,
+        "magnitude": 0.6023825904197119
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.555302619934082,
+        "bernoulli": 0.43332651270162476,
+        "magnitude": 0.5446983655187813
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.6067644953727722,
+        "bernoulli": 0.49632557233956315,
+        "magnitude": 0.6062271038347891
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6608651876449585,
+        "bernoulli": 0.5811814015269195,
+        "magnitude": 0.6605001524167345
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5741490125656128,
+        "bernoulli": 0.4157076781255697,
+        "magnitude": 0.5734693897805273
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5746560096740723,
+        "bernoulli": 0.47362766117593946,
+        "magnitude": 0.57423631577409
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6591504812240601,
+        "bernoulli": 0.5499215904509839,
+        "magnitude": 0.6579995083228052
+      }
+    ],
+    "paper": [
+      0.585,
+      0.453
+    ]
+  },
+  "layer12|MLP-down|bf16": {
+    "mean": {
+      "jaccard": 0.48716377317905424,
+      "bernoulli": 0.32126683024679614,
+      "magnitude": 0.47327334956089845,
+      "share_of_gap_explained": 0.9162707680283911
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5437504649162292,
+        "bernoulli": 0.19986345486662627,
+        "magnitude": 0.4408171274060992
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.42511436343193054,
+        "bernoulli": 0.23526971772479024,
+        "magnitude": 0.40789396743709333
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.38895145058631897,
+        "bernoulli": 0.2526835843287345,
+        "magnitude": 0.3883597567061152
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.36651790142059326,
+        "bernoulli": 0.2576846592775573,
+        "magnitude": 0.36606495853267484
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.48605987429618835,
+        "bernoulli": 0.28973465895670414,
+        "magnitude": 0.47291371898827195
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.47114020586013794,
+        "bernoulli": 0.31660481026658227,
+        "magnitude": 0.47042133914878065
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.44618159532546997,
+        "bernoulli": 0.3244956674187816,
+        "magnitude": 0.4456367248026151
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5741490125656128,
+        "bernoulli": 0.4157076781255697,
+        "magnitude": 0.5734693897805273
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5536786317825317,
+        "bernoulli": 0.429418600372157,
+        "magnitude": 0.5529483017764663
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6160942316055298,
+        "bernoulli": 0.4912054711304588,
+        "magnitude": 0.6142082110303412
+      }
+    ],
+    "paper": [
+      0.585,
+      0.453
+    ]
+  },
+  "layer12|MLP-up|def21": {
+    "mean": {
+      "jaccard": 0.5938877761363983,
+      "bernoulli": 0.4653050357691354,
+      "magnitude": 0.5827523703385833,
+      "share_of_gap_explained": 0.9133989074582666
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6304613947868347,
+        "bernoulli": 0.45078639748759863,
+        "magnitude": 0.5575336859051667
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5526671409606934,
+        "bernoulli": 0.3823147492895661,
+        "magnitude": 0.528929918640304
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5713267922401428,
+        "bernoulli": 0.43200885598470257,
+        "magnitude": 0.570705639880872
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.592712938785553,
+        "bernoulli": 0.4973136200970209,
+        "magnitude": 0.5922769475297733
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5487217307090759,
+        "bernoulli": 0.42369625977667413,
+        "magnitude": 0.5385673914960327
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5995597839355469,
+        "bernoulli": 0.48560124220591144,
+        "magnitude": 0.5990981680009504
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6524088382720947,
+        "bernoulli": 0.5696905247366014,
+        "magnitude": 0.65213727971169
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5694528222084045,
+        "bernoulli": 0.40706615802089974,
+        "magnitude": 0.5684725529718312
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5685262680053711,
+        "bernoulli": 0.4645460029292116,
+        "magnitude": 0.5681626614071847
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6530400514602661,
+        "bernoulli": 0.5400265471631672,
+        "magnitude": 0.6516394578420275
+      }
+    ],
+    "paper": [
+      0.578,
+      0.443
+    ]
+  },
+  "layer12|MLP-up|bf16": {
+    "mean": {
+      "jaccard": 0.47925490140914917,
+      "bernoulli": 0.3114502127636232,
+      "magnitude": 0.46578611373198003,
+      "share_of_gap_explained": 0.9197353316770494
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5369285345077515,
+        "bernoulli": 0.19070194085709824,
+        "magnitude": 0.43646285365787185
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.41501638293266296,
+        "bernoulli": 0.22564211142988838,
+        "magnitude": 0.39927162054709275
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.37855610251426697,
+        "bernoulli": 0.24207692306846382,
+        "magnitude": 0.3780717243605707
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.3561251759529114,
+        "bernoulli": 0.24684853213312463,
+        "magnitude": 0.35567591396923537
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.47848567366600037,
+        "bernoulli": 0.2801536424544854,
+        "magnitude": 0.4662267494990338
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4625908136367798,
+        "bernoulli": 0.30594218658152794,
+        "magnitude": 0.46182483737126606
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.43709930777549744,
+        "bernoulli": 0.3136034629893433,
+        "magnitude": 0.4365217647699368
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5694528222084045,
+        "bernoulli": 0.40706615802089974,
+        "magnitude": 0.5684725529718312
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.547982394695282,
+        "bernoulli": 0.4207422508339585,
+        "magnitude": 0.5472709909734932
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6103118062019348,
+        "bernoulli": 0.48172491926744243,
+        "magnitude": 0.6080621291994684
+      }
+    ],
+    "paper": [
+      0.578,
+      0.443
+    ]
+  },
+  "layer12|MLP-gate|def21": {
+    "mean": {
+      "jaccard": 0.5879397511482238,
+      "bernoulli": 0.45370793233152307,
+      "magnitude": 0.576380455432288,
+      "share_of_gap_explained": 0.9138855763273197
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6258103251457214,
+        "bernoulli": 0.43976646875792985,
+        "magnitude": 0.5504208491089699
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5482311248779297,
+        "bernoulli": 0.37345187135317476,
+        "magnitude": 0.5238318052945504
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.564858078956604,
+        "bernoulli": 0.41925877307447884,
+        "magnitude": 0.5641878603481367
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5855456590652466,
+        "bernoulli": 0.4852158150287182,
+        "magnitude": 0.5849554086266794
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.543692409992218,
+        "bernoulli": 0.4146357700995696,
+        "magnitude": 0.5333935766420036
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5918591618537903,
+        "bernoulli": 0.4718771106226468,
+        "magnitude": 0.5912148483620464
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6452208757400513,
+        "bernoulli": 0.5571115565318606,
+        "magnitude": 0.644593095751739
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5655502080917358,
+        "bernoulli": 0.3963562387617423,
+        "magnitude": 0.5645595144045062
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5640507936477661,
+        "bernoulli": 0.45480186227497804,
+        "magnitude": 0.5635465213553981
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6445788741111755,
+        "bernoulli": 0.5246038568101314,
+        "magnitude": 0.64310107442885
+      }
+    ],
+    "paper": [
+      0.575,
+      0.437
+    ]
+  },
+  "layer12|MLP-gate|bf16": {
+    "mean": {
+      "jaccard": 0.4742514342069626,
+      "bernoulli": 0.3024326311579161,
+      "magnitude": 0.4602837642875757,
+      "share_of_gap_explained": 0.9187069769343014
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5346775650978088,
+        "bernoulli": 0.18431996420210953,
+        "magnitude": 0.4313939773840732
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.40951287746429443,
+        "bernoulli": 0.2189729534101955,
+        "magnitude": 0.3930875955619737
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.37471967935562134,
+        "bernoulli": 0.23396111170804024,
+        "magnitude": 0.37404588773757347
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.35045161843299866,
+        "bernoulli": 0.23918534649998677,
+        "magnitude": 0.3498129635460792
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4729014039039612,
+        "bernoulli": 0.27217427336625377,
+        "magnitude": 0.4599596520460899
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4579146206378937,
+        "bernoulli": 0.29572175495125497,
+        "magnitude": 0.4568891268397903
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4305242598056793,
+        "bernoulli": 0.3041176965420262,
+        "magnitude": 0.4297587849901881
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5655502080917358,
+        "bernoulli": 0.3963562387617423,
+        "magnitude": 0.5645595144045062
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5432959794998169,
+        "bernoulli": 0.41158591402328787,
+        "magnitude": 0.5425051890461668
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6029661297798157,
+        "bernoulli": 0.46793105811426394,
+        "magnitude": 0.6008249513193162
+      }
+    ],
+    "paper": [
+      0.575,
+      0.437
+    ]
+  },
+  "layer13|Q|def21": {
+    "mean": {
+      "jaccard": 0.5952186703681945,
+      "bernoulli": 0.45098166043133636,
+      "magnitude": 0.5847783794617474,
+      "share_of_gap_explained": 0.9276171149761248
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6279277205467224,
+        "bernoulli": 0.43200985569371586,
+        "magnitude": 0.5557091955201181
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5556894540786743,
+        "bernoulli": 0.3739259820125768,
+        "magnitude": 0.5349059138591773
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5726091861724854,
+        "bernoulli": 0.415676525411925,
+        "magnitude": 0.5724101982740758
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.58940589427948,
+        "bernoulli": 0.4779561516238167,
+        "magnitude": 0.5890400113526972
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5537240505218506,
+        "bernoulli": 0.4153414574037476,
+        "magnitude": 0.5450913800987839
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5993330478668213,
+        "bernoulli": 0.4674976262788274,
+        "magnitude": 0.5990056738607378
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.647701621055603,
+        "bernoulli": 0.5477730299678748,
+        "magnitude": 0.6470983284369012
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5773428678512573,
+        "bernoulli": 0.4002221467714641,
+        "magnitude": 0.5767738212612291
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5765694379806519,
+        "bernoulli": 0.45763706510719915,
+        "magnitude": 0.5762686327115188
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6518834233283997,
+        "bernoulli": 0.5217767640422162,
+        "magnitude": 0.6514806392422345
+      }
+    ],
+    "paper": [
+      0.58,
+      0.43
+    ]
+  },
+  "layer13|Q|bf16": {
+    "mean": {
+      "jaccard": 0.480166357755661,
+      "bernoulli": 0.30239153078893566,
+      "magnitude": 0.4679796623163968,
+      "share_of_gap_explained": 0.9314487003182671
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5390158295631409,
+        "bernoulli": 0.18415111453738306,
+        "magnitude": 0.4418089685871463
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4102803170681,
+        "bernoulli": 0.2206083976171293,
+        "magnitude": 0.39755348755862163
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.379375159740448,
+        "bernoulli": 0.2345045410258475,
+        "magnitude": 0.3791762420777032
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.3567748963832855,
+        "bernoulli": 0.23876991167172942,
+        "magnitude": 0.35682913909323904
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4756661057472229,
+        "bernoulli": 0.27287918492538027,
+        "magnitude": 0.4663186676011383
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4629063010215759,
+        "bernoulli": 0.29446267395928466,
+        "magnitude": 0.4626038078668884
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.43675661087036133,
+        "bernoulli": 0.3012194445686599,
+        "magnitude": 0.4363451198512288
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5773428678512573,
+        "bernoulli": 0.4002221467714641,
+        "magnitude": 0.5767738212612291
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5542294383049011,
+        "bernoulli": 0.41280777520447354,
+        "magnitude": 0.553984799079192
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6093160510063171,
+        "bernoulli": 0.46429011760800487,
+        "magnitude": 0.6084025701875815
+      }
+    ],
+    "paper": [
+      0.58,
+      0.43
+    ]
+  },
+  "layer13|K|def21": {
+    "mean": {
+      "jaccard": 0.5943780303001404,
+      "bernoulli": 0.4329980768719732,
+      "magnitude": 0.5833486569683934,
+      "share_of_gap_explained": 0.9316558649482057
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6272509694099426,
+        "bernoulli": 0.4149809477422864,
+        "magnitude": 0.5537598865579343
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5570165514945984,
+        "bernoulli": 0.35774736604558044,
+        "magnitude": 0.5354393626792745
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5741326212882996,
+        "bernoulli": 0.3983001166220353,
+        "magnitude": 0.5733655175934276
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5862241387367249,
+        "bernoulli": 0.4577518297900726,
+        "magnitude": 0.5852144161970938
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5517679452896118,
+        "bernoulli": 0.3992242478459267,
+        "magnitude": 0.5430577679563268
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5986685156822205,
+        "bernoulli": 0.450397939022097,
+        "magnitude": 0.5986992020663631
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6451393365859985,
+        "bernoulli": 0.5279331930949606,
+        "magnitude": 0.6437108134541287
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5788108706474304,
+        "bernoulli": 0.38376250159770403,
+        "magnitude": 0.5774252291431834
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5735960006713867,
+        "bernoulli": 0.4386544905621403,
+        "magnitude": 0.5727779661770346
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6511733531951904,
+        "bernoulli": 0.5012281363969291,
+        "magnitude": 0.6500364078591678
+      }
+    ],
+    "paper": [
+      0.58,
+      0.413
+    ]
+  },
+  "layer13|K|bf16": {
+    "mean": {
+      "jaccard": 0.48324646055698395,
+      "bernoulli": 0.29242865912896093,
+      "magnitude": 0.47078629721237253,
+      "share_of_gap_explained": 0.9347012529682068
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5444203615188599,
+        "bernoulli": 0.17965829543176265,
+        "magnitude": 0.44720840215018476
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4147627651691437,
+        "bernoulli": 0.21411061421968797,
+        "magnitude": 0.4023941297350538
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.38322174549102783,
+        "bernoulli": 0.22800420462142504,
+        "magnitude": 0.38304647884331955
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.3602333664894104,
+        "bernoulli": 0.23250094394964654,
+        "magnitude": 0.35948830535767085
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4805971682071686,
+        "bernoulli": 0.26412987016437706,
+        "magnitude": 0.4708146362501183
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4664621353149414,
+        "bernoulli": 0.2855986363083317,
+        "magnitude": 0.46687466532766486
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4401918351650238,
+        "bernoulli": 0.29268940414738864,
+        "magnitude": 0.43917034064899035
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5788108706474304,
+        "bernoulli": 0.38376250159770403,
+        "magnitude": 0.5774252291431834
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5541257262229919,
+        "bernoulli": 0.3966755292986475,
+        "magnitude": 0.5526469933163948
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6096386313438416,
+        "bernoulli": 0.44715659155063814,
+        "magnitude": 0.6087937913511441
+      }
+    ],
+    "paper": [
+      0.58,
+      0.413
+    ]
+  },
+  "layer13|V|def21": {
+    "mean": {
+      "jaccard": 0.6125380873680115,
+      "bernoulli": 0.4885290542629086,
+      "magnitude": 0.6011200923223511,
+      "share_of_gap_explained": 0.9079261021575484
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6475000977516174,
+        "bernoulli": 0.47526428586161806,
+        "magnitude": 0.5783212235335721
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5701090097427368,
+        "bernoulli": 0.4043428506754678,
+        "magnitude": 0.5456683130429556
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5916796326637268,
+        "bernoulli": 0.4586105006740782,
+        "magnitude": 0.5905331092302795
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6146454811096191,
+        "bernoulli": 0.5219396789019638,
+        "magnitude": 0.612962811096646
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5669117569923401,
+        "bernoulli": 0.4443126694219552,
+        "magnitude": 0.5556567985094003
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.6204584240913391,
+        "bernoulli": 0.5107204907070962,
+        "magnitude": 0.6193509372382727
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6701759696006775,
+        "bernoulli": 0.5905109111229853,
+        "magnitude": 0.6695338290451573
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5860270261764526,
+        "bernoulli": 0.429724116716084,
+        "magnitude": 0.5834126719215357
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5849871635437012,
+        "bernoulli": 0.48484729479390093,
+        "magnitude": 0.5845429710740231
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.672886312007904,
+        "bernoulli": 0.5650177437539361,
+        "magnitude": 0.6712182585316684
+      }
+    ],
+    "paper": [
+      0.597,
+      0.467
+    ]
+  },
+  "layer13|V|bf16": {
+    "mean": {
+      "jaccard": 0.4976650536060333,
+      "bernoulli": 0.33255018396333125,
+      "magnitude": 0.4835212308120841,
+      "share_of_gap_explained": 0.9143394969541172
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.550793468952179,
+        "bernoulli": 0.2086803929862977,
+        "magnitude": 0.4505790090072828
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4365147352218628,
+        "bernoulli": 0.24556758169523266,
+        "magnitude": 0.41887241747957715
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.39888444542884827,
+        "bernoulli": 0.2645817894630585,
+        "magnitude": 0.3981394759711569
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.3795293867588043,
+        "bernoulli": 0.2686315987193029,
+        "magnitude": 0.37826746486737456
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.49599212408065796,
+        "bernoulli": 0.29944227212266644,
+        "magnitude": 0.4817907794429107
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4797283411026001,
+        "bernoulli": 0.3282032203160842,
+        "magnitude": 0.47835853981891013
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4554663300514221,
+        "bernoulli": 0.33445785223893304,
+        "magnitude": 0.4557983676087577
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5860270261764526,
+        "bernoulli": 0.429724116716084,
+        "magnitude": 0.5834126719215357
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5646628737449646,
+        "bernoulli": 0.4405101859898931,
+        "magnitude": 0.5633442422297198
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6290518045425415,
+        "bernoulli": 0.50570282938576,
+        "magnitude": 0.6266493397736161
+      }
+    ],
+    "paper": [
+      0.597,
+      0.467
+    ]
+  },
+  "layer13|O|def21": {
+    "mean": {
+      "jaccard": 0.5662998259067535,
+      "bernoulli": 0.3905273048152214,
+      "magnitude": 0.5530904820078051,
+      "share_of_gap_explained": 0.924849778469811
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6110200881958008,
+        "bernoulli": 0.38414785267928414,
+        "magnitude": 0.5292137864498302
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5346134901046753,
+        "bernoulli": 0.31783297651446113,
+        "magnitude": 0.5059506570010212
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5502929091453552,
+        "bernoulli": 0.36029143596495516,
+        "magnitude": 0.549000756495888
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5620566010475159,
+        "bernoulli": 0.42175867843678,
+        "magnitude": 0.560575206367466
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5190615057945251,
+        "bernoulli": 0.3543104642945324,
+        "magnitude": 0.5066226975967714
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5689783692359924,
+        "bernoulli": 0.40789560039599015,
+        "magnitude": 0.5681328074809249
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6168926358222961,
+        "bernoulli": 0.4884956891342128,
+        "magnitude": 0.615274266417628
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5484026074409485,
+        "bernoulli": 0.33391769189955206,
+        "magnitude": 0.5474770295928473
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5333145260810852,
+        "bernoulli": 0.3860641295250426,
+        "magnitude": 0.5322815304410777
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6183655261993408,
+        "bernoulli": 0.4505585293074037,
+        "magnitude": 0.6163760822345962
+      }
+    ],
+    "paper": [
+      0.552,
+      0.373
+    ]
+  },
+  "layer13|O|bf16": {
+    "mean": {
+      "jaccard": 0.4619230180978775,
+      "bernoulli": 0.25840840453513714,
+      "magnitude": 0.4475086206515824,
+      "share_of_gap_explained": 0.9291726663065827
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.533257782459259,
+        "bernoulli": 0.1577394131921036,
+        "magnitude": 0.43115473780994545
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.407484233379364,
+        "bernoulli": 0.18637398115293857,
+        "magnitude": 0.3897378277732051
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.36796489357948303,
+        "bernoulli": 0.20020901579928752,
+        "magnitude": 0.36704545626693247
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.3354870676994324,
+        "bernoulli": 0.2063469129242992,
+        "magnitude": 0.33466027379082297
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4676707088947296,
+        "bernoulli": 0.23043919281663028,
+        "magnitude": 0.4528856351549137
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.44817811250686646,
+        "bernoulli": 0.2519676262172924,
+        "magnitude": 0.4473023179291555
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4125516712665558,
+        "bernoulli": 0.2617669839479349,
+        "magnitude": 0.4110497680787569
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5484026074409485,
+        "bernoulli": 0.33391769189955206,
+        "magnitude": 0.5474770295928473
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5171887278556824,
+        "bernoulli": 0.3513484159751438,
+        "magnitude": 0.5157515582001267
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5810443758964539,
+        "bernoulli": 0.4039748114261889,
+        "magnitude": 0.578021601919118
+      }
+    ],
+    "paper": [
+      0.552,
+      0.373
+    ]
+  },
+  "layer13|MLP-down|def21": {
+    "mean": {
+      "jaccard": 0.600263899564743,
+      "bernoulli": 0.47450810332779836,
+      "magnitude": 0.5890095825454742,
+      "share_of_gap_explained": 0.9105065742014481
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6385692954063416,
+        "bernoulli": 0.46283889972599634,
+        "magnitude": 0.5658540005473868
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5594231486320496,
+        "bernoulli": 0.3918404638305949,
+        "magnitude": 0.5343875621700415
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5779668092727661,
+        "bernoulli": 0.441848978381351,
+        "magnitude": 0.5773114110856751
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6019080877304077,
+        "bernoulli": 0.5089496426549385,
+        "magnitude": 0.6013602660708711
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5544244050979614,
+        "bernoulli": 0.4324128679768905,
+        "magnitude": 0.5440554390611562
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.6050549745559692,
+        "bernoulli": 0.49412917383385446,
+        "magnitude": 0.6046578321182656
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6598641872406006,
+        "bernoulli": 0.5795836397643384,
+        "magnitude": 0.6594511690064365
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5739741325378418,
+        "bernoulli": 0.4140371213752073,
+        "magnitude": 0.5730444742850042
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5741381645202637,
+        "bernoulli": 0.472398561124152,
+        "magnitude": 0.5738346252090253
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6573157906532288,
+        "bernoulli": 0.5470416846106607,
+        "magnitude": 0.6561390459008793
+      }
+    ],
+    "paper": [
+      0.585,
+      0.453
+    ]
+  },
+  "layer13|MLP-down|bf16": {
+    "mean": {
+      "jaccard": 0.48640222251415255,
+      "bernoulli": 0.3198365560156001,
+      "magnitude": 0.47254774210345685,
+      "share_of_gap_explained": 0.9168227120154074
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5421373844146729,
+        "bernoulli": 0.198845901967109,
+        "magnitude": 0.4401278146653516
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.42401254177093506,
+        "bernoulli": 0.23408783711930772,
+        "magnitude": 0.40678275528774877
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.3883891999721527,
+        "bernoulli": 0.25106335340963537,
+        "magnitude": 0.3877996550732861
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.3656425476074219,
+        "bernoulli": 0.2561784258368848,
+        "magnitude": 0.36501172564916495
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4856952726840973,
+        "bernoulli": 0.28891681477445036,
+        "magnitude": 0.47235008603947837
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4709613025188446,
+        "bernoulli": 0.31522258100280953,
+        "magnitude": 0.4702973892280245
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4458116292953491,
+        "bernoulli": 0.3233282120360722,
+        "magnitude": 0.44508213176732
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5739741325378418,
+        "bernoulli": 0.4140371213752073,
+        "magnitude": 0.5730444742850042
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5529324412345886,
+        "bernoulli": 0.42813473669039626,
+        "magnitude": 0.5523650470270559
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6144657731056213,
+        "bernoulli": 0.48855057594412876,
+        "magnitude": 0.6126163420121344
+      }
+    ],
+    "paper": [
+      0.585,
+      0.453
+    ]
+  },
+  "layer13|MLP-up|def21": {
+    "mean": {
+      "jaccard": 0.5934917569160462,
+      "bernoulli": 0.4639674278665968,
+      "magnitude": 0.5821264942937472,
+      "share_of_gap_explained": 0.9122538390609228
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6306606531143188,
+        "bernoulli": 0.4503851755062514,
+        "magnitude": 0.5573475383007882
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5533455014228821,
+        "bernoulli": 0.38151634423097874,
+        "magnitude": 0.5285413654218039
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5708670616149902,
+        "bernoulli": 0.4304826597107117,
+        "magnitude": 0.570360984540786
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5929174423217773,
+        "bernoulli": 0.4968192898503454,
+        "magnitude": 0.5921987963987564
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5481280088424683,
+        "bernoulli": 0.4225764335180149,
+        "magnitude": 0.5378564933805227
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5982341170310974,
+        "bernoulli": 0.4834911806974142,
+        "magnitude": 0.5979276866679109
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6522842645645142,
+        "bernoulli": 0.5687892566961709,
+        "magnitude": 0.6516196969912366
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5689910650253296,
+        "bernoulli": 0.40500784245696286,
+        "magnitude": 0.5680731593109474
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5680221915245056,
+        "bernoulli": 0.4631949152749505,
+        "magnitude": 0.5673824323039641
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6514672636985779,
+        "bernoulli": 0.5374111807241677,
+        "magnitude": 0.6499567896207565
+      }
+    ],
+    "paper": [
+      0.578,
+      0.443
+    ]
+  },
+  "layer13|MLP-up|bf16": {
+    "mean": {
+      "jaccard": 0.4795258343219757,
+      "bernoulli": 0.31065033389162544,
+      "magnitude": 0.46584737176273955,
+      "share_of_gap_explained": 0.9190026823051364
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5375677347183228,
+        "bernoulli": 0.1905653193708902,
+        "magnitude": 0.4366508422966359
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4162239730358124,
+        "bernoulli": 0.22547338423043375,
+        "magnitude": 0.39996574391232254
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.3801362216472626,
+        "bernoulli": 0.24172295101201455,
+        "magnitude": 0.3796212003044569
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.3565920889377594,
+        "bernoulli": 0.24691879032259662,
+        "magnitude": 0.3559765495929358
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.47877809405326843,
+        "bernoulli": 0.27935575031958565,
+        "magnitude": 0.4659985768479769
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.4628666043281555,
+        "bernoulli": 0.3047368991373023,
+        "magnitude": 0.4622934960229183
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4368676543235779,
+        "bernoulli": 0.31304134047862575,
+        "magnitude": 0.4360360867481183
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5689910650253296,
+        "bernoulli": 0.40500784245696286,
+        "magnitude": 0.5680731593109474
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5476787686347961,
+        "bernoulli": 0.41980911232499335,
+        "magnitude": 0.546688138917727
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6095561385154724,
+        "bernoulli": 0.47987194926284926,
+        "magnitude": 0.6071699236733563
+      }
+    ],
+    "paper": [
+      0.578,
+      0.443
+    ]
+  },
+  "layer13|MLP-gate|def21": {
+    "mean": {
+      "jaccard": 0.5900717556476593,
+      "bernoulli": 0.4579073020615498,
+      "magnitude": 0.578700875574474,
+      "share_of_gap_explained": 0.9139641577999881
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.6277082562446594,
+        "bernoulli": 0.44359812543369975,
+        "magnitude": 0.5529976312251204
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5497071743011475,
+        "bernoulli": 0.37708130145646196,
+        "magnitude": 0.52583869256208
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5671589374542236,
+        "bernoulli": 0.4235498663933424,
+        "magnitude": 0.5664329152770523
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5882119536399841,
+        "bernoulli": 0.48993329780343076,
+        "magnitude": 0.5877056921180858
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.5457200407981873,
+        "bernoulli": 0.41813469140436405,
+        "magnitude": 0.5355980843401773
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5941534638404846,
+        "bernoulli": 0.476049257590776,
+        "magnitude": 0.5936341746833386
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6476168036460876,
+        "bernoulli": 0.5615705855290352,
+        "magnitude": 0.6471788965932687
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5672470331192017,
+        "bernoulli": 0.4002756640809557,
+        "magnitude": 0.5662672241995853
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.566144585609436,
+        "bernoulli": 0.45905770482507424,
+        "magnitude": 0.5657023685565696
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6470493078231812,
+        "bernoulli": 0.529822526098358,
+        "magnitude": 0.6456530761894617
+      }
+    ],
+    "paper": [
+      0.575,
+      0.437
+    ]
+  },
+  "layer13|MLP-gate|bf16": {
+    "mean": {
+      "jaccard": 0.47585201561450957,
+      "bernoulli": 0.30561560384877445,
+      "magnitude": 0.46218853638214663,
+      "share_of_gap_explained": 0.919738209407483
+    },
+    "pairs": [
+      {
+        "pair": "DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview",
+        "jaccard": 0.5353822708129883,
+        "bernoulli": 0.18634319555737622,
+        "magnitude": 0.4333199189481681
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.4106930196285248,
+        "bernoulli": 0.22134972451010926,
+        "magnitude": 0.39493514370315197
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.3763372600078583,
+        "bernoulli": 0.23658633467101498,
+        "magnitude": 0.3757571074285704
+      },
+      {
+        "pair": "DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.35215097665786743,
+        "bernoulli": 0.24190922552853483,
+        "magnitude": 0.3514886383649846
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Archer-Code-1.5B",
+        "jaccard": 0.47407564520835876,
+        "bernoulli": 0.2748813126364382,
+        "magnitude": 0.46182605205802263
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.45950403809547424,
+        "bernoulli": 0.2987765553465668,
+        "magnitude": 0.4586138733283641
+      },
+      {
+        "pair": "DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.4323062002658844,
+        "bernoulli": 0.3073161523727735,
+        "magnitude": 0.43159842361570994
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+        "jaccard": 0.5672470331192017,
+        "bernoulli": 0.4002756640809557,
+        "magnitude": 0.5662672241995853
+      },
+      {
+        "pair": "Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.5453987121582031,
+        "bernoulli": 0.4157531422933854,
+        "magnitude": 0.5446899465607122
+      },
+      {
+        "pair": "Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2",
+        "jaccard": 0.6054250001907349,
+        "bernoulli": 0.47296473149058976,
+        "magnitude": 0.6033890356141969
+      }
+    ],
+    "paper": [
+      0.575,
+      0.437
+    ]
+  }
+}

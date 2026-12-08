@@ -1,0 +1,83 @@
+{
+  "metric": "excess_over_magnitude",
+  "summary": {
+    "true-true": {
+      "n_pairs": 6,
+      "mean": 0.0072848678167580505,
+      "sd": 0.001004899063275035,
+      "min": 0.005647495232741273,
+      "max": 0.008331066300527268,
+      "cosine_mean": 0.14268428187650842,
+      "explained_min": 0.9779220477173955,
+      "explained_max": 0.9849634966961689
+    },
+    "shuffled-shuffled": {
+      "n_pairs": 6,
+      "mean": 0.00032722550147150825,
+      "sd": 0.0001140744433878311,
+      "min": 0.0001961890230549601,
+      "max": 0.0004932626846916865,
+      "cosine_mean": 0.003143993659072196,
+      "explained_min": 0.9986718890351912,
+      "explained_max": 0.9994718098418849
+    },
+    "true-shuffled": {
+      "n_pairs": 16,
+      "mean": 0.000341682118415277,
+      "sd": 0.00023411161998124005,
+      "min": -4.680215582086866e-05,
+      "max": 0.000660050790102451,
+      "cosine_mean": -0.018286004585639764,
+      "explained_min": 0.9982139459439037,
+      "explained_max": 1.0001268533925498
+    }
+  },
+  "permutation": {
+    "statistic": 0.0069576423152865425,
+    "n_assignments": 70,
+    "n_extreme": 2,
+    "p_two_sided": 0.02857142857142857
+  },
+  "cluster_bootstrap": {
+    "true-true": {
+      "n_draws": 19691,
+      "mean": 0.0072771504170058565,
+      "ci_lo": 0.005647495232741273,
+      "ci_hi": 0.008331066300527268
+    },
+    "shuffled-shuffled": {
+      "n_draws": 19691,
+      "mean": 0.00032719800586238486,
+      "ci_lo": 0.0001961890230549601,
+      "ci_hi": 0.0004932626846916865
+    }
+  },
+  "within_run_contrast": {
+    "true_seed0": {
+      "with_true_partner": 0.0070170793553517114,
+      "with_shuffled_partner": 0.0003689030800155396,
+      "ratio": 19.021471317225448
+    },
+    "true_seed1": {
+      "with_true_partner": 0.0074190049888627945,
+      "with_shuffled_partner": 0.0002952239514423388,
+      "ratio": 25.130091757855986
+    },
+    "true_seed2": {
+      "with_true_partner": 0.006658132588902392,
+      "with_shuffled_partner": 0.00038217337744361757,
+      "ratio": 17.42175929008732
+    },
+    "true_seed3": {
+      "with_true_partner": 0.008045254333915305,
+      "with_shuffled_partner": 0.00032042806475961194,
+      "ratio": 25.1078329856997
+    }
+  },
+  "separation": {
+    "min_true_true": 0.005647495232741273,
+    "max_other": 0.000660050790102451,
+    "disjoint": true,
+    "n_other": 22
+  }
+}

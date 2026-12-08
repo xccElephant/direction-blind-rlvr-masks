@@ -1,0 +1,112 @@
+{
+  "DeepScaleR-1.5B-Preview|row": {
+    "n": 645120,
+    "observed_cv": 0.1960866283153062,
+    "predicted_cv": 0.1537387518790126,
+    "pearson_r": 0.8009596924121247,
+    "spearman_rho": 0.7778262301614308,
+    "r2_raw": 0.6412499788649505,
+    "r2_after_global_affine": 0.6415364288689256,
+    "slope": 1.0215868385945885,
+    "intercept": -0.005991374125262609
+  },
+  "DeepScaleR-1.5B-Preview|col": {
+    "n": 508928,
+    "observed_cv": 0.19925142180834668,
+    "predicted_cv": 0.16484430565862646,
+    "pearson_r": 0.8717170004304137,
+    "spearman_rho": 0.7937724764535403,
+    "r2_raw": 0.7579192655645094,
+    "r2_after_global_affine": 0.7598905288393867,
+    "slope": 1.0536660702733616,
+    "intercept": -0.015648800011274364
+  },
+  "DeepCoder-1.5B-Preview|row": {
+    "n": 645120,
+    "observed_cv": 0.16749547972792808,
+    "predicted_cv": 0.13246862892147476,
+    "pearson_r": 0.80539118786876,
+    "spearman_rho": 0.7851733582648069,
+    "r2_raw": 0.6484443569456335,
+    "r2_after_global_affine": 0.6486549654966522,
+    "slope": 1.0183496611917824,
+    "intercept": -0.006663400814568318
+  },
+  "DeepCoder-1.5B-Preview|col": {
+    "n": 508928,
+    "observed_cv": 0.1650050148050895,
+    "predicted_cv": 0.1382996195830249,
+    "pearson_r": 0.8696514821928829,
+    "spearman_rho": 0.8012954927873638,
+    "r2_raw": 0.7553016115407113,
+    "r2_after_global_affine": 0.7562937004802794,
+    "slope": 1.0375795401834775,
+    "intercept": -0.014254737450350776
+  },
+  "Archer-Code-1.5B|row": {
+    "n": 645120,
+    "observed_cv": 0.11946333617715091,
+    "predicted_cv": 0.10731766956181939,
+    "pearson_r": 0.9075046353746136,
+    "spearman_rho": 0.8806153072003553,
+    "r2_raw": 0.8234805155205398,
+    "r2_after_global_affine": 0.8235646632264104,
+    "slope": 1.0102113825312764,
+    "intercept": -0.005202315345319636
+  },
+  "Archer-Code-1.5B|col": {
+    "n": 508928,
+    "observed_cv": 0.11595573825103653,
+    "predicted_cv": 0.10748709825393842,
+    "pearson_r": 0.9386920465674626,
+    "spearman_rho": 0.9097274622443277,
+    "r2_raw": 0.8810052725592534,
+    "r2_after_global_affine": 0.8811427582890131,
+    "slope": 1.0126492483121647,
+    "intercept": -0.006587054803027308
+  },
+  "Nemotron-Research-Reasoning-Qwen-1.5B-v1|row": {
+    "n": 645120,
+    "observed_cv": 0.10048144366045114,
+    "predicted_cv": 0.09439980346726413,
+    "pearson_r": 0.9413211042595985,
+    "spearman_rho": 0.9261841415666361,
+    "r2_raw": 0.8860820131936045,
+    "r2_after_global_affine": 0.8860854213245126,
+    "slope": 1.001965046853671,
+    "intercept": -0.0011946564589086748
+  },
+  "Nemotron-Research-Reasoning-Qwen-1.5B-v1|col": {
+    "n": 508928,
+    "observed_cv": 0.09945945536951713,
+    "predicted_cv": 0.09463155981853386,
+    "pearson_r": 0.9524207794860705,
+    "spearman_rho": 0.9347912581522271,
+    "r2_raw": 0.9071044155169206,
+    "r2_after_global_affine": 0.907105341196856,
+    "slope": 1.0010112080150138,
+    "intercept": -0.0006255847206694029
+  },
+  "Nemotron-Research-Reasoning-Qwen-1.5B-v2|row": {
+    "n": 645120,
+    "observed_cv": 0.08918188503805155,
+    "predicted_cv": 0.08039181578571623,
+    "pearson_r": 0.9062868510890278,
+    "spearman_rho": 0.8781863911498774,
+    "r2_raw": 0.8213323315816534,
+    "r2_after_global_affine": 0.8213558564568654,
+    "slope": 1.0053805723303504,
+    "intercept": -0.0034510740751965813
+  },
+  "Nemotron-Research-Reasoning-Qwen-1.5B-v2|col": {
+    "n": 508928,
+    "observed_cv": 0.08707350577804313,
+    "predicted_cv": 0.08097033701477839,
+    "pearson_r": 0.9313907962371959,
+    "spearman_rho": 0.8994946994766324,
+    "r2_raw": 0.8674866162016426,
+    "r2_after_global_affine": 0.8674888153153545,
+    "slope": 1.0015947181123066,
+    "intercept": -0.001035513206957337
+  }
+}

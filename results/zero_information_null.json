@@ -1,0 +1,111 @@
+{
+  "runs": [
+    "DeepScaleR-1.5B-Preview",
+    "Archer-Code-1.5B",
+    "Nemotron-Research-Reasoning-Qwen-1.5B-v1",
+    "DeepCoder-1.5B-Preview",
+    "Nemotron-Research-Reasoning-Qwen-1.5B-v2"
+  ],
+  "draws": 3,
+  "sparsity": {
+    "DeepScaleR-1.5B-Preview": {
+      "synthetic_fp32": 0.4219048833217369,
+      "synthetic_bf16": 0.7153040568033854,
+      "real": 0.4271444761070932
+    },
+    "Archer-Code-1.5B": {
+      "synthetic_fp32": 0.2060787999281744,
+      "synthetic_bf16": 0.4704356428240241,
+      "real": 0.4864844825564503
+    },
+    "Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+      "synthetic_fp32": 0.1355017760888535,
+      "synthetic_bf16": 0.3417176563008016,
+      "real": 0.3870542998693618
+    },
+    "DeepCoder-1.5B-Preview": {
+      "synthetic_fp32": 0.3259623017297739,
+      "synthetic_bf16": 0.6275160546396293,
+      "real": 0.3312666008786327
+    },
+    "Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+      "synthetic_fp32": 0.13299253340862713,
+      "synthetic_bf16": 0.33657807071192736,
+      "real": 0.2339387628830829
+    }
+  },
+  "jaccard": {
+    "model.layers.13.self_attn.q_proj.weight": {
+      "synthetic": 0.4471704372945312,
+      "bernoulli": 0.15912226269264004
+    },
+    "model.layers.13.self_attn.k_proj.weight": {
+      "synthetic": 0.45103963769263067,
+      "bernoulli": 0.15478461664149173
+    },
+    "model.layers.13.self_attn.v_proj.weight": {
+      "synthetic": 0.4556712315584986,
+      "bernoulli": 0.18186588793439107
+    },
+    "model.layers.13.self_attn.o_proj.weight": {
+      "synthetic": 0.43868457418693363,
+      "bernoulli": 0.13596855141844963
+    },
+    "model.layers.13.mlp.gate_proj.weight": {
+      "synthetic": 0.4417030422172261,
+      "bernoulli": 0.16158567292599205
+    },
+    "model.layers.13.mlp.up_proj.weight": {
+      "synthetic": 0.4431537244207581,
+      "bernoulli": 0.16448731267329098
+    },
+    "model.layers.13.mlp.down_proj.weight": {
+      "synthetic": 0.4458698039630663,
+      "bernoulli": 0.1722448130111668
+    },
+    "pooled": {
+      "synthetic": 0.4437445092075787
+    }
+  },
+  "overlap": {
+    "model.layers.0.self_attn.q_proj.weight": {
+      "principal": [
+        0.007480129448227707,
+        0.007609594963639417,
+        0.007678797278818436
+      ],
+      "low_magnitude": [
+        0.3321348538264517,
+        0.3324380563728997,
+        0.3325746839263296
+      ],
+      "random_level": 0.1
+    },
+    "model.layers.13.self_attn.o_proj.weight": {
+      "principal": [
+        0.05514556922831943,
+        0.05511318232927183,
+        0.054751319197079644
+      ],
+      "low_magnitude": [
+        0.3631613867780147,
+        0.3626696320601942,
+        0.3627336768696359
+      ],
+      "random_level": 0.1
+    },
+    "model.layers.20.mlp.down_proj.weight": {
+      "principal": [
+        0.07836600429014313,
+        0.07820532997586822,
+        0.0783534925170334
+      ],
+      "low_magnitude": [
+        0.3048923913428089,
+        0.3049158852047836,
+        0.304883108567651
+      ],
+      "random_level": 0.1
+    }
+  }
+}

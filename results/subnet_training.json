@@ -1,0 +1,93 @@
+{
+ "held_out_accuracy": {
+  "subnet_mask_seed0@100": {
+   "accuracy": 0.9302501895375285,
+   "n": 1319,
+   "truncated": 0.034874905231235785
+  },
+  "subnet_mask_seed1@100": {
+   "accuracy": 0.9257012888551933,
+   "n": 1319,
+   "truncated": 0.043214556482183475
+  },
+  "base": {
+   "accuracy": 0.7862016679302501,
+   "n": 1319,
+   "truncated": 0.49507202426080366
+  },
+  "true_seed0@100": {
+   "accuracy": 0.9128127369219106,
+   "n": 1319,
+   "truncated": 0.025018953752843062
+  },
+  "binade_mask_seed0@100": {
+   "accuracy": 0.9257012888551933,
+   "n": 1319,
+   "truncated": 0.06520090978013647
+  },
+  "binade_mask_seed1@100": {
+   "accuracy": 0.9302501895375285,
+   "n": 1319,
+   "truncated": 0.047763457164518575
+  },
+  "true_seed1@100": {
+   "accuracy": 0.9196360879454132,
+   "n": 1319,
+   "truncated": 0.021986353297952996
+  },
+  "uniform_mask_seed0@100": {
+   "accuracy": 0.9052312357846853,
+   "n": 1319,
+   "truncated": 0.14404852160727824
+  }
+ },
+ "training": {
+  "true_seed0": {
+   "train_reward_71_100": 0.937500019868215,
+   "kl_at_100": 0.07269730963879646,
+   "relative_delta_at_100": 0.0004519360646347708,
+   "entropy_at_100": 0.39728114217707955
+  },
+  "true_seed1": {
+   "train_reward_71_100": 0.9104166845480601,
+   "kl_at_100": 0.07722010915403618,
+   "relative_delta_at_100": 0.0004628558257428215,
+   "entropy_at_100": 0.22642830034791928
+  },
+  "subnet_mask_seed0": {
+   "train_reward_71_100": 0.9041666845480602,
+   "kl_at_100": 0.04245998916595644,
+   "relative_delta_at_100": 0.00015541089672006076,
+   "entropy_at_100": 0.37933390053221083
+  },
+  "subnet_mask_seed1": {
+   "train_reward_71_100": 0.8986111263434092,
+   "kl_at_100": 0.0325063330925562,
+   "relative_delta_at_100": 0.0001547096380050629,
+   "entropy_at_100": 0.2934287278398997
+  },
+  "binade_mask_seed0": {
+   "train_reward_71_100": 0.8854166845480601,
+   "kl_at_100": 0.030200666681130237,
+   "relative_delta_at_100": 0.00015592767727675794,
+   "entropy_at_100": 0.4334320670485465
+  },
+  "binade_mask_seed1": {
+   "train_reward_71_100": 0.8756944596767425,
+   "kl_at_100": 0.02879311927002571,
+   "relative_delta_at_100": 0.0001575547183517688,
+   "entropy_at_100": 0.3229261297526135
+  },
+  "uniform_mask_seed0": {
+   "train_reward_71_100": 0.8055555740992228,
+   "kl_at_100": 0.011747273603264358,
+   "relative_delta_at_100": 0.00017243467260431438,
+   "entropy_at_100": 0.5029937581290801
+  }
+ },
+ "mask_overlap": {
+  "subnet_vs_binade_jaccard": 0.4145,
+  "subnet_vs_uniform_jaccard": 0.0542,
+  "trainable_fraction": 0.0815
+ }
+}

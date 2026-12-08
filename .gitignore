@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Model weights, deltas, merged checkpoints, and masks
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+models/
+deltas/
+merged/
+public_ckpts/
+
+# Raw training logs, debug dumps, and third-party papers
+logs/
+papers/
+results_debug/
+
+# Multi-MB per-tensor raw geometry dumps (regenerable via run_analysis.sh)
+results/g10.json
+results/g25.json
+results/g50.json
+results/g100.json
+results/lr10.json
+results/lr50.json
+results/seed3.json
+results/big50.json
+results/match.json
+results/public_ds15b.json
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/

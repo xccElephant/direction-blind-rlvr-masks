@@ -1,0 +1,120 @@
+{
+  "single": {
+    "bigbatch_true_seed0@10": {
+      "visible_frac": 0.05168427563218213,
+      "rel_displacement": 0.0001964527626769808
+    },
+    "bigbatch_true_seed1@10": {
+      "visible_frac": 0.05225398906324276,
+      "rel_displacement": 0.00019843473498552399
+    },
+    "bigbatch_shuffled_seed0@10": {
+      "visible_frac": 0.04863490604218983,
+      "rel_displacement": 0.00018539321982599351
+    },
+    "bigbatch_shuffled_seed1@10": {
+      "visible_frac": 0.04813703607629847,
+      "rel_displacement": 0.00018461113216075765
+    },
+    "bigbatch_true_seed0@25": {
+      "visible_frac": 0.08160267633105081,
+      "rel_displacement": 0.0003185537284696137
+    },
+    "bigbatch_true_seed1@25": {
+      "visible_frac": 0.08260798429055188,
+      "rel_displacement": 0.00032191280811547774
+    },
+    "bigbatch_shuffled_seed0@25": {
+      "visible_frac": 0.07333535542563786,
+      "rel_displacement": 0.00028501987002032414
+    },
+    "bigbatch_shuffled_seed1@25": {
+      "visible_frac": 0.07295321812705388,
+      "rel_displacement": 0.0002836803291434493
+    },
+    "bigbatch_true_seed0@50": {
+      "visible_frac": 0.10695495454091875,
+      "rel_displacement": 0.00042297187343485955
+    },
+    "bigbatch_true_seed1@50": {
+      "visible_frac": 0.10821714249868242,
+      "rel_displacement": 0.00042694484676590984
+    },
+    "bigbatch_shuffled_seed0@50": {
+      "visible_frac": 0.0969215468754844,
+      "rel_displacement": 0.00038295960386744253
+    },
+    "bigbatch_shuffled_seed1@50": {
+      "visible_frac": 0.09731404238907748,
+      "rel_displacement": 0.00038436282973437384
+    }
+  },
+  "pairs": {
+    "bigbatch_true_seed0@10|bigbatch_true_seed1@10": {
+      "arm": "true",
+      "family": "bigbatch",
+      "visible_frac": 0.05168427563218213,
+      "cosine": 0.14729827175794669,
+      "abs_r": 0.03377799715081541,
+      "jaccard": 0.4722034374254355,
+      "magnitude": 0.46531154599772323,
+      "excess_over_magnitude": 0.006891891427712293,
+      "share_of_gap_explained": 0.984447239706655
+    },
+    "bigbatch_shuffled_seed0@10|bigbatch_shuffled_seed1@10": {
+      "arm": "shuffled",
+      "family": "bigbatch",
+      "visible_frac": 0.04863490604218983,
+      "cosine": 0.008577757026361058,
+      "abs_r": -0.00016620655420979886,
+      "jaccard": 0.4585476739026905,
+      "magnitude": 0.4581494288151234,
+      "excess_over_magnitude": 0.0003982450875671395,
+      "share_of_gap_explained": 0.9990771463822629
+    },
+    "bigbatch_true_seed0@25|bigbatch_true_seed1@25": {
+      "arm": "true",
+      "family": "bigbatch",
+      "visible_frac": 0.08160267633105081,
+      "cosine": 0.24139042230840974,
+      "abs_r": 0.08505367678690946,
+      "jaccard": 0.45470100435906835,
+      "magnitude": 0.43807973166979647,
+      "excess_over_magnitude": 0.016621272689271882,
+      "share_of_gap_explained": 0.9593738679982333
+    },
+    "bigbatch_shuffled_seed0@25|bigbatch_shuffled_seed1@25": {
+      "arm": "shuffled",
+      "family": "bigbatch",
+      "visible_frac": 0.07333535542563786,
+      "cosine": 0.006806338460800972,
+      "abs_r": -0.0004490238839125951,
+      "jaccard": 0.43107155340515146,
+      "magnitude": 0.4308511111305116,
+      "excess_over_magnitude": 0.00022044227463985377,
+      "share_of_gap_explained": 0.9994356237451695
+    },
+    "bigbatch_true_seed0@50|bigbatch_true_seed1@50": {
+      "arm": "true",
+      "family": "bigbatch",
+      "visible_frac": 0.10695495454091875,
+      "cosine": 0.21693298625067245,
+      "abs_r": 0.06543528712013985,
+      "jaccard": 0.4402188380557595,
+      "magnitude": 0.42668521964549705,
+      "excess_over_magnitude": 0.01353361841026246,
+      "share_of_gap_explained": 0.9644375317953923
+    },
+    "bigbatch_shuffled_seed0@50|bigbatch_shuffled_seed1@50": {
+      "arm": "shuffled",
+      "family": "bigbatch",
+      "visible_frac": 0.0969215468754844,
+      "cosine": 0.017709906758996696,
+      "abs_r": 0.0003132502120388549,
+      "jaccard": 0.4247057187846524,
+      "magnitude": 0.4242610780154989,
+      "excess_over_magnitude": 0.0004446407691535148,
+      "share_of_gap_explained": 0.9988015380387507
+    }
+  }
+}

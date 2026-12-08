@@ -1,0 +1,5235 @@
+{
+  "step": 50,
+  "runs": [
+    "true_seed0",
+    "true_seed1",
+    "shuffled_seed0",
+    "shuffled_seed1",
+    "rot_true_seed0",
+    "rot_true_seed1",
+    "rot_shuffled_seed0",
+    "rot_shuffled_seed1"
+  ],
+  "tensors": {
+    "model.layers.18.self_attn.q_proj.weight": {
+      "edited": false,
+      "rotated": false,
+      "permuted": false,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4268879600283762,
+            "magnitude": 0.4255766710675058,
+            "bernoulli": 0.05262019802366131,
+            "cosine": 0.11917276223729643,
+            "abs_r": 0.009813653297281108
+          },
+          "mapped": {
+            "jaccard": 0.4268879600283762,
+            "magnitude": 0.4255766710675058,
+            "bernoulli": 0.05262019802366131,
+            "cosine": 0.11917276223729643,
+            "abs_r": 0.009813653297281108
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.423539678153844,
+            "magnitude": 0.42226805672076595,
+            "bernoulli": 0.05096827735646122,
+            "cosine": -0.02453329896985634,
+            "abs_r": 0.004939492437792822
+          },
+          "mapped": {
+            "jaccard": 0.423539678153844,
+            "magnitude": 0.42226805672076595,
+            "bernoulli": 0.05096827735646122,
+            "cosine": -0.02453329896985634,
+            "abs_r": 0.004939492437792822
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42794606255609735,
+            "magnitude": 0.42313888090935875,
+            "bernoulli": 0.05111407174641766,
+            "cosine": -0.04368636261168208,
+            "abs_r": 0.021662842796831762
+          },
+          "mapped": {
+            "jaccard": 0.42794606255609735,
+            "magnitude": 0.42313888090935875,
+            "bernoulli": 0.05111407174641766,
+            "cosine": -0.04368636261168208,
+            "abs_r": 0.021662842796831762
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4293773652100689,
+            "bernoulli": 0.05389998481953319
+          },
+          "mapped": {
+            "jaccard": 0.4293773652100689,
+            "magnitude": 0.4253384305521743,
+            "bernoulli": 0.05389998481953319,
+            "cosine": 0.11761449540158365,
+            "abs_r": 0.016546669736857443
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4339180629915634,
+            "bernoulli": 0.05288503460785403
+          },
+          "mapped": {
+            "jaccard": 0.4339180629915634,
+            "magnitude": 0.42544398862493715,
+            "bernoulli": 0.05288503460785403,
+            "cosine": 0.15220906421006594,
+            "abs_r": 0.03630695308783065
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4257910402356268,
+            "bernoulli": 0.05170540615221103
+          },
+          "mapped": {
+            "jaccard": 0.4257910402356268,
+            "magnitude": 0.4238758165722543,
+            "bernoulli": 0.05170540615221103,
+            "cosine": -0.02505993080012381,
+            "abs_r": 0.006199696513599289
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.424120784894994,
+            "bernoulli": 0.05179920338460698
+          },
+          "mapped": {
+            "jaccard": 0.424120784894994,
+            "magnitude": 0.42424204299479557,
+            "bernoulli": 0.05179920338460698,
+            "cosine": -0.018910149387107843,
+            "abs_r": -0.00407981608861251
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42658939051212824,
+            "magnitude": 0.42403313694141037,
+            "bernoulli": 0.05141357441670001,
+            "cosine": -0.05675434489056632,
+            "abs_r": 0.009164889985679716
+          },
+          "mapped": {
+            "jaccard": 0.42658939051212824,
+            "magnitude": 0.42403313694141037,
+            "bernoulli": 0.05141357441670001,
+            "cosine": -0.05675434489056632,
+            "abs_r": 0.009164889985679716
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4262952003437236,
+            "magnitude": 0.42492953280631457,
+            "bernoulli": 0.05156193118096306,
+            "cosine": -0.05477967333862243,
+            "abs_r": 0.008504467926905561
+          },
+          "mapped": {
+            "jaccard": 0.4262952003437236,
+            "magnitude": 0.42492953280631457,
+            "bernoulli": 0.05156193118096306,
+            "cosine": -0.05477967333862243,
+            "abs_r": 0.008504467926905561
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4295252715327985,
+            "bernoulli": 0.054398232755322885
+          },
+          "mapped": {
+            "jaccard": 0.4295252715327985,
+            "magnitude": 0.4277862782113698,
+            "bernoulli": 0.054398232755322885,
+            "cosine": 0.12013951524712987,
+            "abs_r": 0.0032089781619323013
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.432714155682163,
+            "bernoulli": 0.05336461146692723
+          },
+          "mapped": {
+            "jaccard": 0.432714155682163,
+            "magnitude": 0.4276623696876822,
+            "bernoulli": 0.05336461146692723,
+            "cosine": 0.12967226887555552,
+            "abs_r": 0.02580038753451568
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4289774971746949,
+            "bernoulli": 0.05216373448367864
+          },
+          "mapped": {
+            "jaccard": 0.4289774971746949,
+            "magnitude": 0.4258228244820331,
+            "bernoulli": 0.05216373448367864,
+            "cosine": 0.0067697470436655525,
+            "abs_r": 0.012326687728111463
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42618518347391426,
+            "bernoulli": 0.052259203500779366
+          },
+          "mapped": {
+            "jaccard": 0.42618518347391426,
+            "magnitude": 0.4262070762502307,
+            "bernoulli": 0.052259203500779366,
+            "cosine": 0.03658525567747947,
+            "abs_r": -0.0002684271109433433
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42211667405741277,
+            "magnitude": 0.4224222852141982,
+            "bernoulli": 0.04997478523379045,
+            "cosine": 0.03472913647695305,
+            "abs_r": -0.0017340850505219753
+          },
+          "mapped": {
+            "jaccard": 0.42211667405741277,
+            "magnitude": 0.4224222852141982,
+            "bernoulli": 0.04997478523379045,
+            "cosine": 0.03472913647695305,
+            "abs_r": -0.0017340850505219753
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4225953945477235,
+            "bernoulli": 0.052634660058902376
+          },
+          "mapped": {
+            "jaccard": 0.4225953945477235,
+            "magnitude": 0.423081360629299,
+            "bernoulli": 0.052634660058902376,
+            "cosine": -0.05659836668114806,
+            "abs_r": -0.0064544611840212625
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4247214832130297,
+            "bernoulli": 0.051666375248718394
+          },
+          "mapped": {
+            "jaccard": 0.4247214832130297,
+            "magnitude": 0.42375129634706493,
+            "bernoulli": 0.051666375248718394,
+            "cosine": -0.04867532686024141,
+            "abs_r": 0.005193252918623338
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42384226270265696,
+            "bernoulli": 0.05053990707400703
+          },
+          "mapped": {
+            "jaccard": 0.42384226270265696,
+            "magnitude": 0.42281614747547736,
+            "bernoulli": 0.05053990707400703,
+            "cosine": 0.002281166506609238,
+            "abs_r": -0.00023445852083867264
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42505832928024134,
+            "bernoulli": 0.05062951970660288
+          },
+          "mapped": {
+            "jaccard": 0.42505832928024134,
+            "magnitude": 0.4231408805256187,
+            "bernoulli": 0.05062951970660288,
+            "cosine": -0.04014976631690061,
+            "abs_r": 0.010335592205013394
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42271334880708195,
+            "bernoulli": 0.05279015818694497
+          },
+          "mapped": {
+            "jaccard": 0.42271334880708195,
+            "magnitude": 0.424036451673558,
+            "bernoulli": 0.05279015818694497,
+            "cosine": 0.01677204334832923,
+            "abs_r": -0.006104634965834105
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4262120441636572,
+            "bernoulli": 0.05181619666757915
+          },
+          "mapped": {
+            "jaccard": 0.4262120441636572,
+            "magnitude": 0.4246602387548962,
+            "bernoulli": 0.05181619666757915,
+            "cosine": -0.05486189482999904,
+            "abs_r": 0.009182962493282692
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42229813435392977,
+            "bernoulli": 0.05068325761603486
+          },
+          "mapped": {
+            "jaccard": 0.42229813435392977,
+            "magnitude": 0.42366731509732625,
+            "bernoulli": 0.05068325761603486,
+            "cosine": 0.03624216428114516,
+            "abs_r": -0.009135105552634035
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42362352379313617,
+            "bernoulli": 0.050773379774340245
+          },
+          "mapped": {
+            "jaccard": 0.42362352379313617,
+            "magnitude": 0.423997047169374,
+            "bernoulli": 0.050773379774340245,
+            "cosine": 0.04415921241699045,
+            "abs_r": -0.0039646114029222
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4308362206045099,
+            "magnitude": 0.4278910068280859,
+            "bernoulli": 0.05468131750109028,
+            "cosine": 0.10790034564933423,
+            "abs_r": 0.009780303370564125
+          },
+          "mapped": {
+            "jaccard": 0.4308362206045099,
+            "magnitude": 0.4278910068280859,
+            "bernoulli": 0.05468131750109028,
+            "cosine": 0.10790034564933423,
+            "abs_r": 0.009780303370564125
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4262096990145673,
+            "magnitude": 0.4253295997276161,
+            "bernoulli": 0.0534211488062806,
+            "cosine": 0.0707970156141491,
+            "abs_r": 0.0011195585983947505
+          },
+          "mapped": {
+            "jaccard": 0.4262096990145673,
+            "magnitude": 0.4253295997276161,
+            "bernoulli": 0.0534211488062806,
+            "cosine": 0.0707970156141491,
+            "abs_r": 0.0011195585983947505
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42932400955820915,
+            "magnitude": 0.4257534899309639,
+            "bernoulli": 0.05352128030266732,
+            "cosine": 0.10469605662480062,
+            "abs_r": 0.011223121408711761
+          },
+          "mapped": {
+            "jaccard": 0.42932400955820915,
+            "magnitude": 0.4257534899309639,
+            "bernoulli": 0.05352128030266732,
+            "cosine": 0.10469605662480062,
+            "abs_r": 0.011223121408711761
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4253934266089533,
+            "magnitude": 0.42564118886641644,
+            "bernoulli": 0.052423984887589,
+            "cosine": 0.021623700155320925,
+            "abs_r": -0.003934429234233389
+          },
+          "mapped": {
+            "jaccard": 0.4253934266089533,
+            "magnitude": 0.42564118886641644,
+            "bernoulli": 0.052423984887589,
+            "cosine": 0.021623700155320925,
+            "abs_r": -0.003934429234233389
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4270439833628964,
+            "magnitude": 0.4260299796312313,
+            "bernoulli": 0.052520409771581886,
+            "cosine": 0.021887194610984255,
+            "abs_r": 0.0065222845551480575
+          },
+          "mapped": {
+            "jaccard": 0.4270439833628964,
+            "magnitude": 0.4260299796312313,
+            "bernoulli": 0.052520409771581886,
+            "cosine": 0.021887194610984255,
+            "abs_r": 0.0065222845551480575
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42526860589280807,
+            "magnitude": 0.4246430716741872,
+            "bernoulli": 0.051356812588582997,
+            "cosine": 0.05558838115492774,
+            "abs_r": -0.0031871284300666156
+          },
+          "mapped": {
+            "jaccard": 0.42526860589280807,
+            "magnitude": 0.4246430716741872,
+            "bernoulli": 0.051356812588582997,
+            "cosine": 0.05558838115492774,
+            "abs_r": -0.0031871284300666156
+          }
+        }
+      }
+    },
+    "model.layers.18.self_attn.k_proj.weight": {
+      "edited": false,
+      "rotated": false,
+      "permuted": false,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4311135702429186,
+            "magnitude": 0.428368737580792,
+            "bernoulli": 0.039752002204089615,
+            "cosine": 0.07309155413296396,
+            "abs_r": 0.002040949654000021
+          },
+          "mapped": {
+            "jaccard": 0.4311135702429186,
+            "magnitude": 0.428368737580792,
+            "bernoulli": 0.039752002204089615,
+            "cosine": 0.07309155413296396,
+            "abs_r": 0.002040949654000021
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42225525132962055,
+            "magnitude": 0.4246105109859458,
+            "bernoulli": 0.03935346316864962,
+            "cosine": -0.0307877689769823,
+            "abs_r": -0.0040061911615763765
+          },
+          "mapped": {
+            "jaccard": 0.42225525132962055,
+            "magnitude": 0.4246105109859458,
+            "bernoulli": 0.03935346316864962,
+            "cosine": -0.0307877689769823,
+            "abs_r": -0.0040061911615763765
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42767589316185584,
+            "magnitude": 0.4255946580164071,
+            "bernoulli": 0.03938527560439936,
+            "cosine": 0.0623205114223584,
+            "abs_r": 0.005874633193094491
+          },
+          "mapped": {
+            "jaccard": 0.42767589316185584,
+            "magnitude": 0.4255946580164071,
+            "bernoulli": 0.03938527560439936,
+            "cosine": 0.0623205114223584,
+            "abs_r": 0.005874633193094491
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4291085131585724,
+            "bernoulli": 0.04129285491547522
+          },
+          "mapped": {
+            "jaccard": 0.4291085131585724,
+            "magnitude": 0.42815046043436583,
+            "bernoulli": 0.04129285491547522,
+            "cosine": 0.16970819974607398,
+            "abs_r": 0.011177124309411044
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4320473364732287,
+            "bernoulli": 0.04176071690918866
+          },
+          "mapped": {
+            "jaccard": 0.4320473364732287,
+            "magnitude": 0.42564658400172756,
+            "bernoulli": 0.04176071690918866,
+            "cosine": 0.21689295480546172,
+            "abs_r": 0.03786184280110284
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.425393933873759,
+            "bernoulli": 0.038720495263155005
+          },
+          "mapped": {
+            "jaccard": 0.425393933873759,
+            "magnitude": 0.4246470114744238,
+            "bernoulli": 0.038720495263155005,
+            "cosine": 0.0358537546209089,
+            "abs_r": 0.004260671196890384
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.43089689265536724,
+            "bernoulli": 0.04019805394508747
+          },
+          "mapped": {
+            "jaccard": 0.43089689265536724,
+            "magnitude": 0.42695793923824943,
+            "bernoulli": 0.04019805394508747,
+            "cosine": -0.06825682737579107,
+            "abs_r": 0.005289767473379093
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42659009643515006,
+            "magnitude": 0.4248890511121501,
+            "bernoulli": 0.0391389179029904,
+            "cosine": -0.025270455233217897,
+            "abs_r": 0.004079202997074648
+          },
+          "mapped": {
+            "jaccard": 0.42659009643515006,
+            "magnitude": 0.4248890511121501,
+            "bernoulli": 0.0391389179029904,
+            "cosine": -0.025270455233217897,
+            "abs_r": 0.004079202997074648
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4253312900027044,
+            "magnitude": 0.42586423821092656,
+            "bernoulli": 0.03917038427865151,
+            "cosine": -0.06757903607828286,
+            "abs_r": 0.010594991847337434
+          },
+          "mapped": {
+            "jaccard": 0.4253312900027044,
+            "magnitude": 0.42586423821092656,
+            "bernoulli": 0.03917038427865151,
+            "cosine": -0.06757903607828286,
+            "abs_r": 0.010594991847337434
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.43007614870581734,
+            "bernoulli": 0.04105670588007859
+          },
+          "mapped": {
+            "jaccard": 0.43007614870581734,
+            "magnitude": 0.4279055899568419,
+            "bernoulli": 0.04105670588007859,
+            "cosine": 0.11519258695244922,
+            "abs_r": 0.0044239608107540076
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4279190239247495,
+            "bernoulli": 0.04151920191054143
+          },
+          "mapped": {
+            "jaccard": 0.4279190239247495,
+            "magnitude": 0.4252825856699293,
+            "bernoulli": 0.04151920191054143,
+            "cosine": 0.08866575069049615,
+            "abs_r": 0.008488706196044674
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4280209193503991,
+            "bernoulli": 0.03851277784669891
+          },
+          "mapped": {
+            "jaccard": 0.4280209193503991,
+            "magnitude": 0.4250320356982246,
+            "bernoulli": 0.03851277784669891,
+            "cosine": -0.05058789416852588,
+            "abs_r": 0.006219282613395855
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4244646264753693,
+            "bernoulli": 0.03997422705128646
+          },
+          "mapped": {
+            "jaccard": 0.4244646264753693,
+            "magnitude": 0.427003833981613,
+            "bernoulli": 0.03997422705128646,
+            "cosine": 0.026009524034389893,
+            "abs_r": -0.017471183563978854
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4192390654171727,
+            "magnitude": 0.42230084555024683,
+            "bernoulli": 0.03878336533430615,
+            "cosine": 0.04879396946025098,
+            "abs_r": -0.010545799844375044
+          },
+          "mapped": {
+            "jaccard": 0.4192390654171727,
+            "magnitude": 0.42230084555024683,
+            "bernoulli": 0.03878336533430615,
+            "cosine": 0.04879396946025098,
+            "abs_r": -0.010545799844375044
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4239211535458347,
+            "bernoulli": 0.040631716409024125
+          },
+          "mapped": {
+            "jaccard": 0.4239211535458347,
+            "magnitude": 0.42378529571271634,
+            "bernoulli": 0.040631716409024125,
+            "cosine": -0.08158759728832574,
+            "abs_r": 0.005129722827930909
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.41858001913352466,
+            "bernoulli": 0.04108463433077938
+          },
+          "mapped": {
+            "jaccard": 0.41858001913352466,
+            "magnitude": 0.4210921554590582,
+            "bernoulli": 0.04108463433077938,
+            "cosine": -0.003587938831602041,
+            "abs_r": -0.0170643591529278
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42821135348518263,
+            "bernoulli": 0.038138582576720884
+          },
+          "mapped": {
+            "jaccard": 0.42821135348518263,
+            "magnitude": 0.42163668119033154,
+            "bernoulli": 0.038138582576720884,
+            "cosine": -0.03944592917946777,
+            "abs_r": 0.006522318240650766
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42222894999287647,
+            "bernoulli": 0.03957124225665252
+          },
+          "mapped": {
+            "jaccard": 0.42222894999287647,
+            "magnitude": 0.4231945417591478,
+            "bernoulli": 0.03957124225665252,
+            "cosine": -0.05906421456513709,
+            "abs_r": -0.004926475195622518
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42283902489734393,
+            "bernoulli": 0.04066562991967976
+          },
+          "mapped": {
+            "jaccard": 0.42283902489734393,
+            "magnitude": 0.42476277717151073,
+            "bernoulli": 0.04066562991967976,
+            "cosine": 0.026133656181574746,
+            "abs_r": -0.00768828485596298
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4246918236837142,
+            "bernoulli": 0.04111930843933797
+          },
+          "mapped": {
+            "jaccard": 0.4246918236837142,
+            "magnitude": 0.4220605654609864,
+            "bernoulli": 0.04111930843933797,
+            "cosine": 0.0318472794523307,
+            "abs_r": 0.00636635765884473
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4213416881680796,
+            "bernoulli": 0.038168460421558824
+          },
+          "mapped": {
+            "jaccard": 0.4213416881680796,
+            "magnitude": 0.42260310375002164,
+            "bernoulli": 0.038168460421558824,
+            "cosine": 0.037119530383192254,
+            "abs_r": -0.005040581795503845
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4235763523984254,
+            "bernoulli": 0.0396034079057549
+          },
+          "mapped": {
+            "jaccard": 0.4235763523984254,
+            "magnitude": 0.4241619931243843,
+            "bernoulli": 0.0396034079057549,
+            "cosine": -0.07252067770909715,
+            "abs_r": 0.007244125401972905
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4343604478351333,
+            "magnitude": 0.4277249708115118,
+            "bernoulli": 0.04320300039682524,
+            "cosine": 0.1483794972970566,
+            "abs_r": 0.026873100854252305
+          },
+          "mapped": {
+            "jaccard": 0.4343604478351333,
+            "magnitude": 0.4277249708115118,
+            "bernoulli": 0.04320300039682524,
+            "cosine": 0.1483794972970566,
+            "abs_r": 0.026873100854252305
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4219464172702342,
+            "magnitude": 0.42311336838560304,
+            "bernoulli": 0.039957313738321294,
+            "cosine": 0.04830777541792561,
+            "abs_r": 1.6597860134113857e-05
+          },
+          "mapped": {
+            "jaccard": 0.4219464172702342,
+            "magnitude": 0.42311336838560304,
+            "bernoulli": 0.039957313738321294,
+            "cosine": 0.04830777541792561,
+            "abs_r": 1.6597860134113857e-05
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42987731948193963,
+            "magnitude": 0.4271425381127874,
+            "bernoulli": 0.04153269321589162,
+            "cosine": -0.035793784578909686,
+            "abs_r": 0.008158825290558086
+          },
+          "mapped": {
+            "jaccard": 0.42987731948193963,
+            "magnitude": 0.4271425381127874,
+            "bernoulli": 0.04153269321589162,
+            "cosine": -0.035793784578909686,
+            "abs_r": 0.008158825290558086
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4220052807115064,
+            "magnitude": 0.4201534061495432,
+            "bernoulli": 0.040395240405539094,
+            "cosine": -0.006792181224679324,
+            "abs_r": -0.0040508236804252555
+          },
+          "mapped": {
+            "jaccard": 0.4220052807115064,
+            "magnitude": 0.4201534061495432,
+            "bernoulli": 0.040395240405539094,
+            "cosine": -0.006792181224679324,
+            "abs_r": -0.0040508236804252555
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42781731709785137,
+            "magnitude": 0.42477081860687654,
+            "bernoulli": 0.042006037041444705,
+            "cosine": -0.08369123782143223,
+            "abs_r": 0.015487701471900577
+          },
+          "mapped": {
+            "jaccard": 0.42781731709785137,
+            "magnitude": 0.42477081860687654,
+            "bernoulli": 0.042006037041444705,
+            "cosine": -0.08369123782143223,
+            "abs_r": 0.015487701471900577
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42048634303973426,
+            "magnitude": 0.42307430457759015,
+            "bernoulli": 0.038931306333737765,
+            "cosine": 0.004903507414301907,
+            "abs_r": -0.013175777199529197
+          },
+          "mapped": {
+            "jaccard": 0.42048634303973426,
+            "magnitude": 0.42307430457759015,
+            "bernoulli": 0.038931306333737765,
+            "cosine": 0.004903507414301907,
+            "abs_r": -0.013175777199529197
+          }
+        }
+      }
+    },
+    "model.layers.18.self_attn.v_proj.weight": {
+      "edited": false,
+      "rotated": false,
+      "permuted": false,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4396179510663352,
+            "magnitude": 0.43057329015014933,
+            "bernoulli": 0.0671876744147391,
+            "cosine": 0.256845438173172,
+            "abs_r": 0.03734219813754025
+          },
+          "mapped": {
+            "jaccard": 0.4396179510663352,
+            "magnitude": 0.43057329015014933,
+            "bernoulli": 0.0671876744147391,
+            "cosine": 0.256845438173172,
+            "abs_r": 0.03734219813754025
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42102065613608747,
+            "magnitude": 0.42170702664968457,
+            "bernoulli": 0.06115466602225388,
+            "cosine": -0.1196690619330793,
+            "abs_r": -0.006829816980827319
+          },
+          "mapped": {
+            "jaccard": 0.42102065613608747,
+            "magnitude": 0.42170702664968457,
+            "bernoulli": 0.06115466602225388,
+            "cosine": -0.1196690619330793,
+            "abs_r": -0.006829816980827319
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4246188594014681,
+            "magnitude": 0.424725775346131,
+            "bernoulli": 0.06238663640407455,
+            "cosine": -0.018810877997813696,
+            "abs_r": -0.0015733976477933338
+          },
+          "mapped": {
+            "jaccard": 0.4246188594014681,
+            "magnitude": 0.424725775346131,
+            "bernoulli": 0.06238663640407455,
+            "cosine": -0.018810877997813696,
+            "abs_r": -0.0015733976477933338
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4528484138095703,
+            "bernoulli": 0.06815677513453224
+          },
+          "mapped": {
+            "jaccard": 0.4528484138095703,
+            "magnitude": 0.4280196214990929,
+            "bernoulli": 0.06815677513453224,
+            "cosine": 0.35334746043872933,
+            "abs_r": 0.10966581001063666
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4502924610051993,
+            "bernoulli": 0.06817090367844873
+          },
+          "mapped": {
+            "jaccard": 0.4502924610051993,
+            "magnitude": 0.43199529157722355,
+            "bernoulli": 0.06817090367844873,
+            "cosine": 0.324158488208602,
+            "abs_r": 0.08435262044105338
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42541761294859526,
+            "bernoulli": 0.062397561502584374
+          },
+          "mapped": {
+            "jaccard": 0.42541761294859526,
+            "magnitude": 0.4263566741269407,
+            "bernoulli": 0.062397561502584374,
+            "cosine": 0.0678948351374637,
+            "abs_r": -0.008576354792174536
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4249919432806961,
+            "bernoulli": 0.06249696528691601
+          },
+          "mapped": {
+            "jaccard": 0.4249919432806961,
+            "magnitude": 0.42684427052036583,
+            "bernoulli": 0.06249696528691601,
+            "cosine": -0.010159832668103419,
+            "abs_r": -0.014099803558520842
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42472260708588994,
+            "magnitude": 0.4216489936472653,
+            "bernoulli": 0.06148941597106051,
+            "cosine": -0.14596879331835824,
+            "abs_r": 0.00901018142477735
+          },
+          "mapped": {
+            "jaccard": 0.42472260708588994,
+            "magnitude": 0.4216489936472653,
+            "bernoulli": 0.06148941597106051,
+            "cosine": -0.14596879331835824,
+            "abs_r": 0.00901018142477735
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42073637433313915,
+            "magnitude": 0.4248069718633338,
+            "bernoulli": 0.06273504780418715,
+            "cosine": -0.07757328963451349,
+            "abs_r": -0.021887241564393145
+          },
+          "mapped": {
+            "jaccard": 0.42073637433313915,
+            "magnitude": 0.4248069718633338,
+            "bernoulli": 0.06273504780418715,
+            "cosine": -0.07757328963451349,
+            "abs_r": -0.021887241564393145
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4399075748012965,
+            "bernoulli": 0.068572831015754
+          },
+          "mapped": {
+            "jaccard": 0.4399075748012965,
+            "magnitude": 0.42877633426010076,
+            "bernoulli": 0.068572831015754,
+            "cosine": 0.2679139225527172,
+            "abs_r": 0.051017015924201124
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4435937851835172,
+            "bernoulli": 0.0685871325966761
+          },
+          "mapped": {
+            "jaccard": 0.4435937851835172,
+            "magnitude": 0.4327567591572573,
+            "bernoulli": 0.0685871325966761,
+            "cosine": 0.28251881862496603,
+            "abs_r": 0.03846258903818364
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42183534898607716,
+            "bernoulli": 0.06274609528130289
+          },
+          "mapped": {
+            "jaccard": 0.42183534898607716,
+            "magnitude": 0.4264314328454756,
+            "bernoulli": 0.06274609528130289,
+            "cosine": 0.006988144104116424,
+            "abs_r": -0.023624362582860395
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4313344672244185,
+            "bernoulli": 0.06284661354002737
+          },
+          "mapped": {
+            "jaccard": 0.4313344672244185,
+            "magnitude": 0.4269309499094962,
+            "bernoulli": 0.06284661354002737,
+            "cosine": -0.06302886689409816,
+            "abs_r": 0.014717133163872388
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42152007683959736,
+            "magnitude": 0.42357472330459367,
+            "bernoulli": 0.057443688269918115,
+            "cosine": 0.019488924762580694,
+            "abs_r": -0.005081130295497701
+          },
+          "mapped": {
+            "jaccard": 0.42152007683959736,
+            "magnitude": 0.42357472330459367,
+            "bernoulli": 0.057443688269918115,
+            "cosine": 0.019488924762580694,
+            "abs_r": -0.005081130295497701
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4134705119158719,
+            "bernoulli": 0.06230011469236707
+          },
+          "mapped": {
+            "jaccard": 0.4134705119158719,
+            "magnitude": 0.4174098888032776,
+            "bernoulli": 0.06230011469236707,
+            "cosine": -0.11872485321908077,
+            "abs_r": -0.018614163719900188
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42572018822449215,
+            "bernoulli": 0.062311919238547855
+          },
+          "mapped": {
+            "jaccard": 0.42572018822449215,
+            "magnitude": 0.4213248591392512,
+            "bernoulli": 0.062311919238547855,
+            "cosine": -0.16247637050407795,
+            "abs_r": 0.019980736054850838
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42858754371231966,
+            "bernoulli": 0.05745295061222537
+          },
+          "mapped": {
+            "jaccard": 0.42858754371231966,
+            "magnitude": 0.42527042565985307,
+            "bernoulli": 0.05745295061222537,
+            "cosine": -0.04912882924217521,
+            "abs_r": 0.0060531071966672565
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4244122198372685,
+            "bernoulli": 0.0575372137322869
+          },
+          "mapped": {
+            "jaccard": 0.4244122198372685,
+            "magnitude": 0.42561436467156644,
+            "bernoulli": 0.0575372137322869,
+            "cosine": -0.05097097172045169,
+            "abs_r": -0.008828086953649292
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42247646959364255,
+            "bernoulli": 0.06357915038295606
+          },
+          "mapped": {
+            "jaccard": 0.42247646959364255,
+            "magnitude": 0.4209159916331204,
+            "bernoulli": 0.06357915038295606,
+            "cosine": 0.02051923794568626,
+            "abs_r": 0.0034518928712544907
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42828692021318726,
+            "bernoulli": 0.06359144465256325
+          },
+          "mapped": {
+            "jaccard": 0.42828692021318726,
+            "magnitude": 0.4248847054071357,
+            "bernoulli": 0.06359144465256325,
+            "cosine": 0.010869654472891453,
+            "abs_r": 0.010733349965366063
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42481909652689903,
+            "bernoulli": 0.058538967281442596
+          },
+          "mapped": {
+            "jaccard": 0.42481909652689903,
+            "magnitude": 0.42672299982619993,
+            "bernoulli": 0.058538967281442596,
+            "cosine": 0.044381244867519605,
+            "abs_r": -0.014387719484290375
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4274301586716321,
+            "bernoulli": 0.05862644853831704
+          },
+          "mapped": {
+            "jaccard": 0.4274301586716321,
+            "magnitude": 0.427097604973071,
+            "bernoulli": 0.05862644853831704,
+            "cosine": 0.011566883957002345,
+            "abs_r": 0.00791510843406405
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.44093049777195836,
+            "magnitude": 0.4306476612126425,
+            "bernoulli": 0.06959732823339948,
+            "cosine": 0.28671063528575413,
+            "abs_r": 0.05960608692722328
+          },
+          "mapped": {
+            "jaccard": 0.44093049777195836,
+            "magnitude": 0.4306476612126425,
+            "bernoulli": 0.06959732823339948,
+            "cosine": 0.28671063528575413,
+            "abs_r": 0.05960608692722328
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42106152044676637,
+            "magnitude": 0.4224954990578547,
+            "bernoulli": 0.06359049717546454,
+            "cosine": 0.08597516805089733,
+            "abs_r": -0.0006323082577348418
+          },
+          "mapped": {
+            "jaccard": 0.42106152044676637,
+            "magnitude": 0.4224954990578547,
+            "bernoulli": 0.06359049717546454,
+            "cosine": 0.08597516805089733,
+            "abs_r": -0.0006323082577348418
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.41518012116325687,
+            "magnitude": 0.4230046170285799,
+            "bernoulli": 0.06369374130125259,
+            "cosine": -0.014193983980972245,
+            "abs_r": -0.04457949253118613
+          },
+          "mapped": {
+            "jaccard": 0.41518012116325687,
+            "magnitude": 0.4230046170285799,
+            "bernoulli": 0.06369374130125259,
+            "cosine": -0.014193983980972245,
+            "abs_r": -0.04457949253118613
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42789277231082457,
+            "magnitude": 0.4265021927282405,
+            "bernoulli": 0.0636027958341353,
+            "cosine": 0.10793722389607094,
+            "abs_r": 0.007179546742874531
+          },
+          "mapped": {
+            "jaccard": 0.42789277231082457,
+            "magnitude": 0.4265021927282405,
+            "bernoulli": 0.0636027958341353,
+            "cosine": 0.10793722389607094,
+            "abs_r": 0.007179546742874531
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4313343599963765,
+            "magnitude": 0.427036669439608,
+            "bernoulli": 0.06370607993187791,
+            "cosine": 0.0933078288775201,
+            "abs_r": 0.013004545486355462
+          },
+          "mapped": {
+            "jaccard": 0.4313343599963765,
+            "magnitude": 0.427036669439608,
+            "bernoulli": 0.06370607993187791,
+            "cosine": 0.0933078288775201,
+            "abs_r": 0.013004545486355462
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4317338625186427,
+            "magnitude": 0.42881650371089747,
+            "bernoulli": 0.058636096260927494,
+            "cosine": 0.023540828247019613,
+            "abs_r": 0.012474466030909204
+          },
+          "mapped": {
+            "jaccard": 0.4317338625186427,
+            "magnitude": 0.42881650371089747,
+            "bernoulli": 0.058636096260927494,
+            "cosine": 0.023540828247019613,
+            "abs_r": 0.012474466030909204
+          }
+        }
+      }
+    },
+    "model.layers.18.self_attn.o_proj.weight": {
+      "edited": false,
+      "rotated": false,
+      "permuted": false,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4353946598910303,
+            "magnitude": 0.42720914142068045,
+            "bernoulli": 0.05461353783107109,
+            "cosine": 0.20056370544282504,
+            "abs_r": 0.03930556330863746
+          },
+          "mapped": {
+            "jaccard": 0.4353946598910303,
+            "magnitude": 0.42720914142068045,
+            "bernoulli": 0.05461353783107109,
+            "cosine": 0.20056370544282504,
+            "abs_r": 0.03930556330863746
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4268131627818772,
+            "magnitude": 0.42510041642919405,
+            "bernoulli": 0.05226227839292028,
+            "cosine": -0.059868868672366723,
+            "abs_r": 0.004944555062020195
+          },
+          "mapped": {
+            "jaccard": 0.4268131627818772,
+            "magnitude": 0.42510041642919405,
+            "bernoulli": 0.05226227839292028,
+            "cosine": -0.059868868672366723,
+            "abs_r": 0.004944555062020195
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42460760994759045,
+            "magnitude": 0.42497079615087796,
+            "bernoulli": 0.05233365070285341,
+            "cosine": -0.03488997910830625,
+            "abs_r": -0.0008396880638032127
+          },
+          "mapped": {
+            "jaccard": 0.42460760994759045,
+            "magnitude": 0.42497079615087796,
+            "bernoulli": 0.05233365070285341,
+            "cosine": -0.03488997910830625,
+            "abs_r": -0.0008396880638032127
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4426284331629525,
+            "bernoulli": 0.055354245047137034
+          },
+          "mapped": {
+            "jaccard": 0.4426284331629525,
+            "magnitude": 0.42758983940565576,
+            "bernoulli": 0.055354245047137034,
+            "cosine": 0.25904936365838166,
+            "abs_r": 0.07170465651141202
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4395013348990959,
+            "bernoulli": 0.05584075830158566
+          },
+          "mapped": {
+            "jaccard": 0.4395013348990959,
+            "magnitude": 0.42709965795539645,
+            "bernoulli": 0.05584075830158566,
+            "cosine": 0.23228593530578012,
+            "abs_r": 0.05764825232552412
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4250394735051111,
+            "bernoulli": 0.052436200080739404
+          },
+          "mapped": {
+            "jaccard": 0.4250394735051111,
+            "magnitude": 0.42547167780715145,
+            "bernoulli": 0.052436200080739404,
+            "cosine": 0.020177571583500337,
+            "abs_r": -0.0033005808924910294
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4265415200104289,
+            "bernoulli": 0.05279874607926307
+          },
+          "mapped": {
+            "jaccard": 0.4265415200104289,
+            "magnitude": 0.42531853953914744,
+            "bernoulli": 0.05279874607926307,
+            "cosine": 0.005880939391109057,
+            "abs_r": 0.0029100057392629935
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42463393182302295,
+            "magnitude": 0.4246587222850652,
+            "bernoulli": 0.0519117677524925,
+            "cosine": -0.07424801345076149,
+            "abs_r": 0.0011867194345854296
+          },
+          "mapped": {
+            "jaccard": 0.42463393182302295,
+            "magnitude": 0.4246587222850652,
+            "bernoulli": 0.0519117677524925,
+            "cosine": -0.07424801345076149,
+            "abs_r": 0.0011867194345854296
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4249390767118586,
+            "magnitude": 0.42451974730822584,
+            "bernoulli": 0.05198218527370404,
+            "cosine": -0.03979753134300371,
+            "abs_r": 0.0004945334764006007
+          },
+          "mapped": {
+            "jaccard": 0.4249390767118586,
+            "magnitude": 0.42451974730822584,
+            "bernoulli": 0.05198218527370404,
+            "cosine": -0.03979753134300371,
+            "abs_r": 0.0004945334764006007
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4353649906492645,
+            "bernoulli": 0.05496118934297619
+          },
+          "mapped": {
+            "jaccard": 0.4353649906492645,
+            "magnitude": 0.426634229352511,
+            "bernoulli": 0.05496118934297619,
+            "cosine": 0.22252651102491458,
+            "abs_r": 0.045011196542067554
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4347526097816978,
+            "bernoulli": 0.05544078799510989
+          },
+          "mapped": {
+            "jaccard": 0.4347526097816978,
+            "magnitude": 0.426062966709116,
+            "bernoulli": 0.05544078799510989,
+            "cosine": 0.21187029357581716,
+            "abs_r": 0.04157411205110565
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42530031702510496,
+            "bernoulli": 0.052083360531026864
+          },
+          "mapped": {
+            "jaccard": 0.42530031702510496,
+            "magnitude": 0.42500543711680866,
+            "bernoulli": 0.052083360531026864,
+            "cosine": 0.026585764473912258,
+            "abs_r": -0.003926965164093663
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.424436428755028,
+            "bernoulli": 0.05244102721126744
+          },
+          "mapped": {
+            "jaccard": 0.424436428755028,
+            "magnitude": 0.42478673974041115,
+            "bernoulli": 0.05244102721126744,
+            "cosine": 0.018608714154750124,
+            "abs_r": -0.0025238904237529446
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.426519465635185,
+            "magnitude": 0.4251660836362677,
+            "bernoulli": 0.04984761329504682,
+            "cosine": 0.01703081540107972,
+            "abs_r": 0.0044007596418795085
+          },
+          "mapped": {
+            "jaccard": 0.426519465635185,
+            "magnitude": 0.4251660836362677,
+            "bernoulli": 0.04984761329504682,
+            "cosine": 0.01703081540107972,
+            "abs_r": 0.0044007596418795085
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4250853711057381,
+            "bernoulli": 0.05258055240073126
+          },
+          "mapped": {
+            "jaccard": 0.4250853711057381,
+            "magnitude": 0.4241391049239774,
+            "bernoulli": 0.05258055240073126,
+            "cosine": -0.08812613166922763,
+            "abs_r": 0.006637698344907871
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42437538004642866,
+            "bernoulli": 0.05301933750769881
+          },
+          "mapped": {
+            "jaccard": 0.42437538004642866,
+            "magnitude": 0.4230546938196642,
+            "bernoulli": 0.05301933750769881,
+            "cosine": -0.08725261350698914,
+            "abs_r": 0.004139362917575205
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42643999084812173,
+            "bernoulli": 0.049940642493950374
+          },
+          "mapped": {
+            "jaccard": 0.42643999084812173,
+            "magnitude": 0.42555919600272585,
+            "bernoulli": 0.049940642493950374,
+            "cosine": -0.016043201958126634,
+            "abs_r": 0.0007409070927978887
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4259260903300953,
+            "bernoulli": 0.05026939271967149
+          },
+          "mapped": {
+            "jaccard": 0.4259260903300953,
+            "magnitude": 0.4249209847661201,
+            "bernoulli": 0.05026939271967149,
+            "cosine": -0.024440524399795282,
+            "abs_r": -0.00044950129271243593
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42382325370477536,
+            "bernoulli": 0.05265279726432685
+          },
+          "mapped": {
+            "jaccard": 0.42382325370477536,
+            "magnitude": 0.424018102278338,
+            "bernoulli": 0.05265279726432685,
+            "cosine": -0.02231342412581346,
+            "abs_r": -0.004984549833770178
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4224492394717353,
+            "bernoulli": 0.05309279401247597
+          },
+          "mapped": {
+            "jaccard": 0.4224492394717353,
+            "magnitude": 0.4229518117149545,
+            "bernoulli": 0.05309279401247597,
+            "cosine": -0.011399939159494442,
+            "abs_r": -0.002156315636716923
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42609611351568427,
+            "bernoulli": 0.05000581058193414
+          },
+          "mapped": {
+            "jaccard": 0.42609611351568427,
+            "magnitude": 0.42536578892305216,
+            "bernoulli": 0.05000581058193414,
+            "cosine": 0.027512936650659098,
+            "abs_r": 0.001149244326074018
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42596953940227994,
+            "bernoulli": 0.05033542217830565
+          },
+          "mapped": {
+            "jaccard": 0.42596953940227994,
+            "magnitude": 0.42473427539033354,
+            "bernoulli": 0.05033542217830565,
+            "cosine": 0.0030156239408141022,
+            "abs_r": 0.00024297295657615682
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.43964474715323665,
+            "magnitude": 0.42673725681926905,
+            "bernoulli": 0.05620426150504953,
+            "cosine": 0.24967246458814163,
+            "abs_r": 0.0612669832918061
+          },
+          "mapped": {
+            "jaccard": 0.43964474715323665,
+            "magnitude": 0.42673725681926905,
+            "bernoulli": 0.05620426150504953,
+            "cosine": 0.24967246458814163,
+            "abs_r": 0.0612669832918061
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42488162514601396,
+            "magnitude": 0.42453193273408574,
+            "bernoulli": 0.052756602451166375,
+            "cosine": 0.03870384083682732,
+            "abs_r": -0.0016481754254935
+          },
+          "mapped": {
+            "jaccard": 0.42488162514601396,
+            "magnitude": 0.42453193273408574,
+            "bernoulli": 0.052756602451166375,
+            "cosine": 0.03870384083682732,
+            "abs_r": -0.0016481754254935
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.425739261436337,
+            "magnitude": 0.42444913004204854,
+            "bernoulli": 0.05312360804042817,
+            "cosine": 0.023945046303660344,
+            "abs_r": 0.002925720392441191
+          },
+          "mapped": {
+            "jaccard": 0.425739261436337,
+            "magnitude": 0.42444913004204854,
+            "bernoulli": 0.05312360804042817,
+            "cosine": 0.023945046303660344,
+            "abs_r": 0.002925720392441191
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42584960328372423,
+            "magnitude": 0.42348127239135563,
+            "bernoulli": 0.05319834309765824,
+            "cosine": 0.07093874436708475,
+            "abs_r": 0.004000991368089342
+          },
+          "mapped": {
+            "jaccard": 0.42584960328372423,
+            "magnitude": 0.42348127239135563,
+            "bernoulli": 0.05319834309765824,
+            "cosine": 0.07093874436708475,
+            "abs_r": 0.004000991368089342
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4247087077884442,
+            "magnitude": 0.42348470576604125,
+            "bernoulli": 0.05357154216547833,
+            "cosine": 0.06588672813134425,
+            "abs_r": 0.005361332786944465
+          },
+          "mapped": {
+            "jaccard": 0.4247087077884442,
+            "magnitude": 0.42348470576604125,
+            "bernoulli": 0.05357154216547833,
+            "cosine": 0.06588672813134425,
+            "abs_r": 0.005361332786944465
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42612661580599526,
+            "magnitude": 0.4251500380140428,
+            "bernoulli": 0.05043028278670314,
+            "cosine": 0.04364115029904046,
+            "abs_r": 0.0032151180971644855
+          },
+          "mapped": {
+            "jaccard": 0.42612661580599526,
+            "magnitude": 0.4251500380140428,
+            "bernoulli": 0.05043028278670314,
+            "cosine": 0.04364115029904046,
+            "abs_r": 0.0032151180971644855
+          }
+        }
+      }
+    },
+    "model.layers.20.self_attn.q_proj.weight": {
+      "edited": true,
+      "rotated": true,
+      "permuted": true,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4299556423509043,
+            "magnitude": 0.42348017255142845,
+            "bernoulli": 0.05264149022668637,
+            "cosine": 0.12945958488917325,
+            "abs_r": 0.029737072696230746
+          },
+          "mapped": {
+            "jaccard": 0.4299556423509043,
+            "magnitude": 0.42348017255142845,
+            "bernoulli": 0.05264149022668637,
+            "cosine": 0.12945958488917325,
+            "abs_r": 0.029737072696230746
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42124693577099204,
+            "magnitude": 0.42332136549965904,
+            "bernoulli": 0.05148409603388888,
+            "cosine": -0.02117855434911402,
+            "abs_r": -0.008053364755130703
+          },
+          "mapped": {
+            "jaccard": 0.42124693577099204,
+            "magnitude": 0.42332136549965904,
+            "bernoulli": 0.05148409603388888,
+            "cosine": -0.02117855434911402,
+            "abs_r": -0.008053364755130703
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.424960609357245,
+            "magnitude": 0.4233575765878081,
+            "bernoulli": 0.05164137490479905,
+            "cosine": 0.005863497807052731,
+            "abs_r": 0.004855635937981073
+          },
+          "mapped": {
+            "jaccard": 0.424960609357245,
+            "magnitude": 0.4233575765878081,
+            "bernoulli": 0.05164137490479905,
+            "cosine": 0.005863497807052731,
+            "abs_r": 0.004855635937981073
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.057200053350496854,
+            "bernoulli": 0.054200674648104186
+          },
+          "mapped": {
+            "jaccard": 0.4300400385985994,
+            "magnitude": 0.42254422248221424,
+            "bernoulli": 0.054200674648104186,
+            "cosine": 0.15860701170960712,
+            "abs_r": 0.03277454176564915
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05816875158564431,
+            "bernoulli": 0.054417229167993963
+          },
+          "mapped": {
+            "jaccard": 0.4310343974386255,
+            "magnitude": 0.4229094602399921,
+            "bernoulli": 0.054417229167993963,
+            "cosine": 0.18315993281676038,
+            "abs_r": 0.0355539033561285
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.055652949266272726,
+            "bernoulli": 0.052582740441777215
+          },
+          "mapped": {
+            "jaccard": 0.4245257206174512,
+            "magnitude": 0.4235717018469288,
+            "bernoulli": 0.052582740441777215,
+            "cosine": 0.02019143630608328,
+            "abs_r": 0.0004918010123376007
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05445335910074475,
+            "bernoulli": 0.05142246615539899
+          },
+          "mapped": {
+            "jaccard": 0.423561514562231,
+            "magnitude": 0.42328203206560455,
+            "bernoulli": 0.05142246615539899,
+            "cosine": 0.0017210707181192493,
+            "abs_r": 0.0011889640154227094
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4239525265240065,
+            "magnitude": 0.42266741862982476,
+            "bernoulli": 0.052118015329667054,
+            "cosine": -0.07972863958142422,
+            "abs_r": 0.005851525678593995
+          },
+          "mapped": {
+            "jaccard": 0.4239525265240065,
+            "magnitude": 0.42266741862982476,
+            "bernoulli": 0.052118015329667054,
+            "cosine": -0.07972863958142422,
+            "abs_r": 0.005851525678593995
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4236112652489777,
+            "magnitude": 0.42275249278508265,
+            "bernoulli": 0.05227919723083147,
+            "cosine": -0.03933771080258621,
+            "abs_r": 0.007008693181470483
+          },
+          "mapped": {
+            "jaccard": 0.4236112652489777,
+            "magnitude": 0.42275249278508265,
+            "bernoulli": 0.05227919723083147,
+            "cosine": -0.03933771080258621,
+            "abs_r": 0.007008693181470483
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.058458247742335566,
+            "bernoulli": 0.05490371365798918
+          },
+          "mapped": {
+            "jaccard": 0.42916460879775753,
+            "magnitude": 0.4227541596709305,
+            "bernoulli": 0.05490371365798918,
+            "cosine": 0.14599633215292454,
+            "abs_r": 0.03153880492445532
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.058849367436876424,
+            "bernoulli": 0.055125934003030404
+          },
+          "mapped": {
+            "jaccard": 0.4312954997365644,
+            "magnitude": 0.4231883890818885,
+            "bernoulli": 0.055125934003030404,
+            "cosine": 0.16764314304063907,
+            "abs_r": 0.04297439451154155
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.056405516866850094,
+            "bernoulli": 0.053244177231557076
+          },
+          "mapped": {
+            "jaccard": 0.423078471905286,
+            "magnitude": 0.423268012335838,
+            "bernoulli": 0.053244177231557076,
+            "cosine": 0.02363764945102313,
+            "abs_r": -0.0035652818133416935
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.055278706021371485,
+            "bernoulli": 0.05205485935157746
+          },
+          "mapped": {
+            "jaccard": 0.42254042203343384,
+            "magnitude": 0.42260938877705195,
+            "bernoulli": 0.05205485935157746,
+            "cosine": -0.012410466351341905,
+            "abs_r": -0.002798727844431329
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4225686698271054,
+            "magnitude": 0.42278954332678576,
+            "bernoulli": 0.051137506461934094,
+            "cosine": -0.011143388737454109,
+            "abs_r": -0.002446922356350416
+          },
+          "mapped": {
+            "jaccard": 0.4225686698271054,
+            "magnitude": 0.42278954332678576,
+            "bernoulli": 0.051137506461934094,
+            "cosine": -0.011143388737454109,
+            "abs_r": -0.002446922356350416
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05725390648149977,
+            "bernoulli": 0.053645894390015006
+          },
+          "mapped": {
+            "jaccard": 0.4206403190645728,
+            "magnitude": 0.4213430918391439,
+            "bernoulli": 0.053645894390015006,
+            "cosine": -0.03708938540849319,
+            "abs_r": -0.0024596714032160284
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05812435318598587,
+            "bernoulli": 0.0538580297611329
+          },
+          "mapped": {
+            "jaccard": 0.42298902313697,
+            "magnitude": 0.42164746237132467,
+            "bernoulli": 0.0538580297611329,
+            "cosine": -0.05176881509568245,
+            "abs_r": 0.007660485019011091
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.055869849325447876,
+            "bernoulli": 0.05206042752950447
+          },
+          "mapped": {
+            "jaccard": 0.42455807539389867,
+            "magnitude": 0.4227626561258069,
+            "bernoulli": 0.05206042752950447,
+            "cosine": -0.017602063904310065,
+            "abs_r": 0.002193794932548598
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05449349881183393,
+            "bernoulli": 0.05092283980905323
+          },
+          "mapped": {
+            "jaccard": 0.4240667200361558,
+            "magnitude": 0.4227699359778762,
+            "bernoulli": 0.05092283980905323,
+            "cosine": -0.012672530863274046,
+            "abs_r": 0.0018955537747171846
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05679430801552225,
+            "bernoulli": 0.053816680635887626
+          },
+          "mapped": {
+            "jaccard": 0.42221327807840037,
+            "magnitude": 0.42155878413013254,
+            "bernoulli": 0.053816680635887626,
+            "cosine": 0.020312973225083603,
+            "abs_r": 0.0007359258708311488
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05758179755297292,
+            "bernoulli": 0.0540301715465124
+          },
+          "mapped": {
+            "jaccard": 0.4220402885576406,
+            "magnitude": 0.42188409200614524,
+            "bernoulli": 0.0540301715465124,
+            "cosine": 0.020029699836219283,
+            "abs_r": -0.0027075455755957655
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.055363729553636026,
+            "bernoulli": 0.05222125288200704
+          },
+          "mapped": {
+            "jaccard": 0.4204011746688996,
+            "magnitude": 0.4228495528225259,
+            "bernoulli": 0.05222125288200704,
+            "cosine": 0.023091219313136003,
+            "abs_r": -0.011159798286766694
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05407987671096504,
+            "bernoulli": 0.05107670308184153
+          },
+          "mapped": {
+            "jaccard": 0.4229221970319718,
+            "magnitude": 0.4227589337784466,
+            "bernoulli": 0.05107670308184153,
+            "cosine": 0.018581788019371496,
+            "abs_r": 0.0005818431825998372
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4411767524469091,
+            "magnitude": 0.424124437681385,
+            "bernoulli": 0.05683815798243029,
+            "cosine": 0.25274939371625216,
+            "abs_r": 0.07765680869366695
+          },
+          "mapped": {
+            "jaccard": 0.4411767524469091,
+            "magnitude": 0.424124437681385,
+            "bernoulli": 0.05683815798243029,
+            "cosine": 0.25274939371625216,
+            "abs_r": 0.07765680869366695
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42451972736277166,
+            "magnitude": 0.4227987257930925,
+            "bernoulli": 0.05483980899575639,
+            "cosine": 0.08923674281880478,
+            "abs_r": 0.00556892249629883
+          },
+          "mapped": {
+            "jaccard": 0.42451972736277166,
+            "magnitude": 0.4227987257930925,
+            "bernoulli": 0.05483980899575639,
+            "cosine": 0.08923674281880478,
+            "abs_r": 0.00556892249629883
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.421824588815106,
+            "magnitude": 0.421251088454102,
+            "bernoulli": 0.05357898358120728,
+            "cosine": 0.05957018264079416,
+            "abs_r": 0.0037492370881384374
+          },
+          "mapped": {
+            "jaccard": 0.421824588815106,
+            "magnitude": 0.421251088454102,
+            "bernoulli": 0.05357898358120728,
+            "cosine": 0.05957018264079416,
+            "abs_r": 0.0037492370881384374
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42936113729237535,
+            "magnitude": 0.42323090983020556,
+            "bernoulli": 0.05506151129484319,
+            "cosine": 0.11590734953278925,
+            "abs_r": 0.025946495287787984
+          },
+          "mapped": {
+            "jaccard": 0.42936113729237535,
+            "magnitude": 0.42323090983020556,
+            "bernoulli": 0.05506151129484319,
+            "cosine": 0.11590734953278925,
+            "abs_r": 0.025946495287787984
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4212974377218311,
+            "magnitude": 0.4215522304864841,
+            "bernoulli": 0.05379058905933795,
+            "cosine": 0.08662259986752534,
+            "abs_r": 0.0021898113272051673
+          },
+          "mapped": {
+            "jaccard": 0.4212974377218311,
+            "magnitude": 0.4215522304864841,
+            "bernoulli": 0.05379058905933795,
+            "cosine": 0.08662259986752534,
+            "abs_r": 0.0021898113272051673
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4240599542035573,
+            "magnitude": 0.42270956373869334,
+            "bernoulli": 0.0519974109583237,
+            "cosine": 0.08912506512803656,
+            "abs_r": 0.0031174239576467126
+          },
+          "mapped": {
+            "jaccard": 0.4240599542035573,
+            "magnitude": 0.42270956373869334,
+            "bernoulli": 0.0519974109583237,
+            "cosine": 0.08912506512803656,
+            "abs_r": 0.0031174239576467126
+          }
+        }
+      }
+    },
+    "model.layers.20.self_attn.k_proj.weight": {
+      "edited": true,
+      "rotated": true,
+      "permuted": true,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4291292001893043,
+            "magnitude": 0.42388837806919444,
+            "bernoulli": 0.04200353572803672,
+            "cosine": 0.1516495290958099,
+            "abs_r": 0.027531508537554924
+          },
+          "mapped": {
+            "jaccard": 0.4291292001893043,
+            "magnitude": 0.42388837806919444,
+            "bernoulli": 0.04200353572803672,
+            "cosine": 0.1516495290958099,
+            "abs_r": 0.027531508537554924
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42602264303524495,
+            "magnitude": 0.4269281175050702,
+            "bernoulli": 0.04205137614039923,
+            "cosine": -0.005979739709903634,
+            "abs_r": -0.009524022044133329
+          },
+          "mapped": {
+            "jaccard": 0.42602264303524495,
+            "magnitude": 0.4269281175050702,
+            "bernoulli": 0.04205137614039923,
+            "cosine": -0.005979739709903634,
+            "abs_r": -0.009524022044133329
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4248181503290613,
+            "magnitude": 0.42270023496388687,
+            "bernoulli": 0.04075597092554987,
+            "cosine": -0.03125152115291231,
+            "abs_r": 0.012825765819588041
+          },
+          "mapped": {
+            "jaccard": 0.4248181503290613,
+            "magnitude": 0.42270023496388687,
+            "bernoulli": 0.04075597092554987,
+            "cosine": -0.03125152115291231,
+            "abs_r": 0.012825765819588041
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04858066570329912,
+            "bernoulli": 0.04256711179619649
+          },
+          "mapped": {
+            "jaccard": 0.4325748703362891,
+            "magnitude": 0.42531907129771596,
+            "bernoulli": 0.04256711179619649,
+            "cosine": 0.1725000397910555,
+            "abs_r": 0.021553434601298792
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.050631095811818704,
+            "bernoulli": 0.04371948699843072
+          },
+          "mapped": {
+            "jaccard": 0.4328562579467284,
+            "magnitude": 0.4237918346175224,
+            "bernoulli": 0.04371948699843072,
+            "cosine": 0.17639470158502873,
+            "abs_r": 0.03538017588791037
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.046889987916235845,
+            "bernoulli": 0.041727358699518054
+          },
+          "mapped": {
+            "jaccard": 0.42796214167983554,
+            "magnitude": 0.4247156659429903,
+            "bernoulli": 0.041727358699518054,
+            "cosine": 0.05486170530534353,
+            "abs_r": 0.010009598053170615
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04757661935042902,
+            "bernoulli": 0.04267283291709666
+          },
+          "mapped": {
+            "jaccard": 0.4243585913903548,
+            "magnitude": 0.42560825030615607,
+            "bernoulli": 0.04267283291709666,
+            "cosine": -0.0007853098281930031,
+            "abs_r": -0.021276566531582074
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42939333230595367,
+            "magnitude": 0.4265015483391676,
+            "bernoulli": 0.041455518095756046,
+            "cosine": -0.10245860356283434,
+            "abs_r": 0.01059051108722407
+          },
+          "mapped": {
+            "jaccard": 0.42939333230595367,
+            "magnitude": 0.4265015483391676,
+            "bernoulli": 0.041455518095756046,
+            "cosine": -0.10245860356283434,
+            "abs_r": 0.01059051108722407
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42140591317758813,
+            "magnitude": 0.4227637763642009,
+            "bernoulli": 0.04019601417881052,
+            "cosine": -0.042067244608522555,
+            "abs_r": 0.005140036689507964
+          },
+          "mapped": {
+            "jaccard": 0.42140591317758813,
+            "magnitude": 0.4227637763642009,
+            "bernoulli": 0.04019601417881052,
+            "cosine": -0.042067244608522555,
+            "abs_r": 0.005140036689507964
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.047565891472868216,
+            "bernoulli": 0.041956654508353744
+          },
+          "mapped": {
+            "jaccard": 0.4263518762454825,
+            "magnitude": 0.4246549142824854,
+            "bernoulli": 0.041956654508353744,
+            "cosine": 0.11417942556228813,
+            "abs_r": 0.012339970177112868
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04910795282733595,
+            "bernoulli": 0.04307577967300974
+          },
+          "mapped": {
+            "jaccard": 0.42964281593565085,
+            "magnitude": 0.42262206260632595,
+            "bernoulli": 0.04307577967300974,
+            "cosine": 0.13887256954193344,
+            "abs_r": 0.01670252854507451
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04649576966788736,
+            "bernoulli": 0.04114058371365782
+          },
+          "mapped": {
+            "jaccard": 0.4270069222027069,
+            "magnitude": 0.4243996309584794,
+            "bernoulli": 0.04114058371365782,
+            "cosine": -0.042476012315923815,
+            "abs_r": 0.011543480191057229
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04747176067403219,
+            "bernoulli": 0.04205936140947054
+          },
+          "mapped": {
+            "jaccard": 0.42230285925477945,
+            "magnitude": 0.4248832228495523,
+            "bernoulli": 0.04205936140947054,
+            "cosine": -0.01337454658200835,
+            "abs_r": -0.003938562639843008
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4223600308317567,
+            "magnitude": 0.4259444191532403,
+            "bernoulli": 0.04023982363997233,
+            "cosine": -0.019330747158455487,
+            "abs_r": -0.010457655214566776
+          },
+          "mapped": {
+            "jaccard": 0.4223600308317567,
+            "magnitude": 0.4259444191532403,
+            "bernoulli": 0.04023982363997233,
+            "cosine": -0.019330747158455487,
+            "abs_r": -0.010457655214566776
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04835709857408556,
+            "bernoulli": 0.04200438812781893
+          },
+          "mapped": {
+            "jaccard": 0.42635423520083676,
+            "magnitude": 0.42771210567671725,
+            "bernoulli": 0.04200438812781893,
+            "cosine": -0.03211542229450032,
+            "abs_r": -0.012498823699213664
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04918131834934445,
+            "bernoulli": 0.04312609521283242
+          },
+          "mapped": {
+            "jaccard": 0.42380413571440284,
+            "magnitude": 0.42555849799641193,
+            "bernoulli": 0.04312609521283242,
+            "cosine": -0.09892718630908703,
+            "abs_r": -0.010195486711217063
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0467466596010447,
+            "bernoulli": 0.04118647750658265
+          },
+          "mapped": {
+            "jaccard": 0.4293688944022329,
+            "magnitude": 0.4275089143068609,
+            "bernoulli": 0.04118647750658265,
+            "cosine": 0.02933714425384803,
+            "abs_r": -0.003109416508579784
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.047924033729815275,
+            "bernoulli": 0.042107329145561305
+          },
+          "mapped": {
+            "jaccard": 0.42972334682860996,
+            "magnitude": 0.42792341065663597,
+            "bernoulli": 0.042107329145561305,
+            "cosine": -0.03749241195322572,
+            "abs_r": 0.007672236639545224
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.046934719461855984,
+            "bernoulli": 0.0407118317631301
+          },
+          "mapped": {
+            "jaccard": 0.4266914356152017,
+            "magnitude": 0.4235335993815834,
+            "bernoulli": 0.0407118317631301,
+            "cosine": 0.016316108153247934,
+            "abs_r": 0.01066591131856416
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04840351574138445,
+            "bernoulli": 0.041764701612089554
+          },
+          "mapped": {
+            "jaccard": 0.42475621689104837,
+            "magnitude": 0.4203958490930912,
+            "bernoulli": 0.041764701612089554,
+            "cosine": 0.04601004241159334,
+            "abs_r": 0.01830156872225334
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04502308211006795,
+            "bernoulli": 0.03994302337602503
+          },
+          "mapped": {
+            "jaccard": 0.4237156384707795,
+            "magnitude": 0.42403179994973317,
+            "bernoulli": 0.03994302337602503,
+            "cosine": 0.042308799567306585,
+            "abs_r": -0.0015458099974776588
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04686626340669954,
+            "bernoulli": 0.040808527575878786
+          },
+          "mapped": {
+            "jaccard": 0.42424923497173284,
+            "magnitude": 0.42363061042644046,
+            "bernoulli": 0.040808527575878786,
+            "cosine": 0.03524506135121796,
+            "abs_r": -3.286034602602255e-05
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.43433303930216605,
+            "magnitude": 0.4244599814609557,
+            "bernoulli": 0.043668699418865885,
+            "cosine": 0.21106504897489417,
+            "abs_r": 0.043334842808129645
+          },
+          "mapped": {
+            "jaccard": 0.43433303930216605,
+            "magnitude": 0.4244599814609557,
+            "bernoulli": 0.043668699418865885,
+            "cosine": 0.21106504897489417,
+            "abs_r": 0.043334842808129645
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42558250118877794,
+            "magnitude": 0.42550328300721807,
+            "bernoulli": 0.04168109161001749,
+            "cosine": 0.05146254842369247,
+            "abs_r": -0.0002107682543416049
+          },
+          "mapped": {
+            "jaccard": 0.42558250118877794,
+            "magnitude": 0.42550328300721807,
+            "bernoulli": 0.04168109161001749,
+            "cosine": 0.05146254842369247,
+            "abs_r": -0.0002107682543416049
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4291477054891567,
+            "magnitude": 0.4263384700354583,
+            "bernoulli": 0.04262444661531346,
+            "cosine": 0.04036662664588056,
+            "abs_r": 0.0010941172237796228
+          },
+          "mapped": {
+            "jaccard": 0.4291477054891567,
+            "magnitude": 0.4263384700354583,
+            "bernoulli": 0.04262444661531346,
+            "cosine": 0.04036662664588056,
+            "abs_r": 0.0010941172237796228
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4254372912740138,
+            "magnitude": 0.42316267090709686,
+            "bernoulli": 0.04278537121607647,
+            "cosine": 0.08447448157862117,
+            "abs_r": 0.004993847987623498
+          },
+          "mapped": {
+            "jaccard": 0.4254372912740138,
+            "magnitude": 0.42316267090709686,
+            "bernoulli": 0.04278537121607647,
+            "cosine": 0.08447448157862117,
+            "abs_r": 0.004993847987623498
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4275217750961024,
+            "magnitude": 0.4248622993108653,
+            "bernoulli": 0.04377997037519577,
+            "cosine": 0.10565795350312296,
+            "abs_r": 0.017375916848576943
+          },
+          "mapped": {
+            "jaccard": 0.4275217750961024,
+            "magnitude": 0.4248622993108653,
+            "bernoulli": 0.04377997037519577,
+            "cosine": 0.10565795350312296,
+            "abs_r": 0.017375916848576943
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4262131150319486,
+            "magnitude": 0.4256953169077321,
+            "bernoulli": 0.04178245219518656,
+            "cosine": 0.05471378050567847,
+            "abs_r": -0.003182242311631502
+          },
+          "mapped": {
+            "jaccard": 0.4262131150319486,
+            "magnitude": 0.4256953169077321,
+            "bernoulli": 0.04178245219518656,
+            "cosine": 0.05471378050567847,
+            "abs_r": -0.003182242311631502
+          }
+        }
+      }
+    },
+    "model.layers.20.self_attn.v_proj.weight": {
+      "edited": true,
+      "rotated": true,
+      "permuted": true,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.44483452498180415,
+            "magnitude": 0.43258836668346096,
+            "bernoulli": 0.06879474046365892,
+            "cosine": 0.27659958630445747,
+            "abs_r": 0.06175572862002696
+          },
+          "mapped": {
+            "jaccard": 0.44483452498180415,
+            "magnitude": 0.43258836668346096,
+            "bernoulli": 0.06879474046365892,
+            "cosine": 0.27659958630445747,
+            "abs_r": 0.06175572862002696
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42723513634331695,
+            "magnitude": 0.42618111512715545,
+            "bernoulli": 0.06459395424323476,
+            "cosine": -0.05254838930363741,
+            "abs_r": -0.005775871691962859
+          },
+          "mapped": {
+            "jaccard": 0.42723513634331695,
+            "magnitude": 0.42618111512715545,
+            "bernoulli": 0.06459395424323476,
+            "cosine": -0.05254838930363741,
+            "abs_r": -0.005775871691962859
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4247328107301865,
+            "magnitude": 0.42500960818353606,
+            "bernoulli": 0.06418670896420511,
+            "cosine": -0.0042444579879736,
+            "abs_r": 1.3531385807335245e-05
+          },
+          "mapped": {
+            "jaccard": 0.4247328107301865,
+            "magnitude": 0.42500960818353606,
+            "bernoulli": 0.06418670896420511,
+            "cosine": -0.0042444579879736,
+            "abs_r": 1.3531385807335245e-05
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.07323620529548097,
+            "bernoulli": 0.07016518207079078
+          },
+          "mapped": {
+            "jaccard": 0.4494131155907119,
+            "magnitude": 0.4291327799233315,
+            "bernoulli": 0.06952145407086964,
+            "cosine": 0.3095642698295003,
+            "abs_r": 0.08226420199739953
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.07193506913496502,
+            "bernoulli": 0.06929206609157759
+          },
+          "mapped": {
+            "jaccard": 0.44759381421001404,
+            "magnitude": 0.4253302017679211,
+            "bernoulli": 0.06817102928103694,
+            "cosine": 0.3265120003791065,
+            "abs_r": 0.1045338688480262
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06814270775868457,
+            "bernoulli": 0.06580240009997997
+          },
+          "mapped": {
+            "jaccard": 0.4221495482512056,
+            "magnitude": 0.4228370941472515,
+            "bernoulli": 0.06494247806801408,
+            "cosine": 0.0023864979002648098,
+            "abs_r": -0.009032288505751255
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06738626964433415,
+            "bernoulli": 0.0653991106382632
+          },
+          "mapped": {
+            "jaccard": 0.4262938899025411,
+            "magnitude": 0.4264258811508939,
+            "bernoulli": 0.06489183256765796,
+            "cosine": 0.030613048768485675,
+            "abs_r": -0.006702769532615296
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42711545145701824,
+            "magnitude": 0.4234482845958408,
+            "bernoulli": 0.06439003227137416,
+            "cosine": -0.14885765827945602,
+            "abs_r": 0.01992020718442306
+          },
+          "mapped": {
+            "jaccard": 0.42711545145701824,
+            "magnitude": 0.4234482845958408,
+            "bernoulli": 0.06439003227137416,
+            "cosine": -0.14885765827945602,
+            "abs_r": 0.01992020718442306
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.41962103374817805,
+            "magnitude": 0.42230369738595464,
+            "bernoulli": 0.06398534621101837,
+            "cosine": -0.03910030588722637,
+            "abs_r": -0.016079884060833292
+          },
+          "mapped": {
+            "jaccard": 0.41962103374817805,
+            "magnitude": 0.42230369738595464,
+            "bernoulli": 0.06398534621101837,
+            "cosine": -0.03910030588722637,
+            "abs_r": -0.016079884060833292
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.07253156437254564,
+            "bernoulli": 0.06992463207475308
+          },
+          "mapped": {
+            "jaccard": 0.44694533762057875,
+            "magnitude": 0.42621820568167496,
+            "bernoulli": 0.06928529023443261,
+            "cosine": 0.3059692354748359,
+            "abs_r": 0.10771980011234371
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.07228791692390496,
+            "bernoulli": 0.06905745551277412
+          },
+          "mapped": {
+            "jaccard": 0.4459109478452153,
+            "magnitude": 0.4225181698549268,
+            "bernoulli": 0.06794393611679174,
+            "cosine": 0.31464965062366995,
+            "abs_r": 0.11950211147263849
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06925723169541703,
+            "bernoulli": 0.06559078916872486
+          },
+          "mapped": {
+            "jaccard": 0.4173798332742107,
+            "magnitude": 0.42013408497148985,
+            "bernoulli": 0.06473635310344356,
+            "cosine": 0.002317321770220184,
+            "abs_r": -0.011686454602431619
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06771317572054722,
+            "bernoulli": 0.0651900814789268
+          },
+          "mapped": {
+            "jaccard": 0.4265538300081501,
+            "magnitude": 0.4236977426408745,
+            "bernoulli": 0.06468602846211643,
+            "cosine": 0.0839695658105189,
+            "abs_r": 0.005898178448462335
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4249364171512496,
+            "magnitude": 0.4211825341884643,
+            "bernoulli": 0.060335798374592096,
+            "cosine": -0.05987382271309289,
+            "abs_r": -0.005267498777349976
+          },
+          "mapped": {
+            "jaccard": 0.4249364171512496,
+            "magnitude": 0.4211825341884643,
+            "bernoulli": 0.060335798374592096,
+            "cosine": -0.05987382271309289,
+            "abs_r": -0.005267498777349976
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06711216320625997,
+            "bernoulli": 0.06558907255774438
+          },
+          "mapped": {
+            "jaccard": 0.426332948899929,
+            "magnitude": 0.4192574237732114,
+            "bernoulli": 0.0650262363804357,
+            "cosine": -0.1542475809922469,
+            "abs_r": 0.03473672896227494
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06566248534876182,
+            "bernoulli": 0.06482551073491921
+          },
+          "mapped": {
+            "jaccard": 0.42033325827516327,
+            "magnitude": 0.4170093737783795,
+            "bernoulli": 0.06384331534835873,
+            "cosine": -0.1784608601063607,
+            "abs_r": 0.01370156124564041
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06255768996325259,
+            "bernoulli": 0.06176128412385032
+          },
+          "mapped": {
+            "jaccard": 0.4204264342089763,
+            "magnitude": 0.41809326493044513,
+            "bernoulli": 0.061003131000915305,
+            "cosine": -0.06791282482680822,
+            "abs_r": 0.010147427932876913
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06334948691209591,
+            "bernoulli": 0.06140587421436137
+          },
+          "mapped": {
+            "jaccard": 0.42430260047281326,
+            "magnitude": 0.42189483894140006,
+            "bernoulli": 0.06095844124836903,
+            "cosine": -0.016646870268070716,
+            "abs_r": 0.0033427519396148435
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06799407956208604,
+            "bernoulli": 0.06516922356565862
+          },
+          "mapped": {
+            "jaccard": 0.4158275610241884,
+            "magnitude": 0.4180722245368056,
+            "bernoulli": 0.06461353945966973,
+            "cosine": -0.01658850111244736,
+            "abs_r": -0.013763750621844852
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0667151807148294,
+            "bernoulli": 0.06441534970572761
+          },
+          "mapped": {
+            "jaccard": 0.4156607477268112,
+            "magnitude": 0.415999464894683,
+            "bernoulli": 0.06344545102378649,
+            "cosine": 0.009711822844439657,
+            "abs_r": -0.002758113225400558
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06409750537068701,
+            "bernoulli": 0.06138887094494432
+          },
+          "mapped": {
+            "jaccard": 0.41465227393381704,
+            "magnitude": 0.41744925377490255,
+            "bernoulli": 0.06063977795393355,
+            "cosine": 0.0907574860060285,
+            "abs_r": -0.01283603608784346
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06339387210193777,
+            "bernoulli": 0.06103772208703923
+          },
+          "mapped": {
+            "jaccard": 0.4198926451245956,
+            "magnitude": 0.4212534930324653,
+            "bernoulli": 0.06059561879450738,
+            "cosine": 0.008268385547641357,
+            "abs_r": -0.006173544857542434
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.44942923453367356,
+            "magnitude": 0.43107155885343706,
+            "bernoulli": 0.07043848911840384,
+            "cosine": 0.3002886052477106,
+            "abs_r": 0.09187666234840254
+          },
+          "mapped": {
+            "jaccard": 0.4370208455509943,
+            "magnitude": 0.41916503320581566,
+            "bernoulli": 0.06865269332881427,
+            "cosine": 0.3002886052477106,
+            "abs_r": 0.09187666234840254
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.43244388431368286,
+            "magnitude": 0.42974175137207127,
+            "bernoulli": 0.06683539846436816,
+            "cosine": 0.05138494249616501,
+            "abs_r": -0.002244025289461867
+          },
+          "mapped": {
+            "jaccard": 0.41912346221441127,
+            "magnitude": 0.41614582583383464,
+            "bernoulli": 0.06537945342101216,
+            "cosine": 0.05138494249616501,
+            "abs_r": -0.002244025289461867
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4312135826986448,
+            "magnitude": 0.42882575998502526,
+            "bernoulli": 0.0664193875688257,
+            "cosine": 0.06964239920312593,
+            "abs_r": -0.013892575127878521
+          },
+          "mapped": {
+            "jaccard": 0.4165048437174297,
+            "magnitude": 0.4195660550743343,
+            "bernoulli": 0.06532812434511208,
+            "cosine": 0.06964239920312593,
+            "abs_r": -0.013892575127878521
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42780074342920427,
+            "magnitude": 0.4276335236963163,
+            "bernoulli": 0.06604271783057476,
+            "cosine": 0.07728715722023297,
+            "abs_r": 0.027710671793696805
+          },
+          "mapped": {
+            "jaccard": 0.42171215741706775,
+            "magnitude": 0.4138251978825619,
+            "bernoulli": 0.06418376458238617,
+            "cosine": 0.07728715722023297,
+            "abs_r": 0.027710671793696805
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4236695755390939,
+            "magnitude": 0.4267946429580187,
+            "bernoulli": 0.06563648636600221,
+            "cosine": 0.14560081775106765,
+            "abs_r": 0.02735682847458557
+          },
+          "mapped": {
+            "jaccard": 0.4215352841476692,
+            "magnitude": 0.4172923775667833,
+            "bernoulli": 0.06413429508672774,
+            "cosine": 0.14560081775106765,
+            "abs_r": 0.02735682847458557
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.430592601182883,
+            "magnitude": 0.4303430975649643,
+            "bernoulli": 0.06249696896074257,
+            "cosine": 0.045514309287342056,
+            "abs_r": 0.017078074528903427
+          },
+          "mapped": {
+            "jaccard": 0.4222848751835536,
+            "magnitude": 0.4182233572722,
+            "bernoulli": 0.0612687432441628,
+            "cosine": 0.045514309287342056,
+            "abs_r": 0.017078074528903427
+          }
+        }
+      }
+    },
+    "model.layers.20.self_attn.o_proj.weight": {
+      "edited": true,
+      "rotated": true,
+      "permuted": true,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.44528411076002455,
+            "magnitude": 0.4294215518659642,
+            "bernoulli": 0.059289835376874364,
+            "cosine": 0.27045746652488034,
+            "abs_r": 0.07315323348097652
+          },
+          "mapped": {
+            "jaccard": 0.44528411076002455,
+            "magnitude": 0.4294215518659642,
+            "bernoulli": 0.059289835376874364,
+            "cosine": 0.27045746652488034,
+            "abs_r": 0.07315323348097652
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4274644662097558,
+            "magnitude": 0.4257908218668133,
+            "bernoulli": 0.05571047216544048,
+            "cosine": -0.06688213158554196,
+            "abs_r": 0.004773236202486686
+          },
+          "mapped": {
+            "jaccard": 0.4274644662097558,
+            "magnitude": 0.4257908218668133,
+            "bernoulli": 0.05571047216544048,
+            "cosine": -0.06688213158554196,
+            "abs_r": 0.004773236202486686
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4255448263428909,
+            "magnitude": 0.4252482880149506,
+            "bernoulli": 0.05551072408789944,
+            "cosine": -0.043067300535780374,
+            "abs_r": -0.0030112781581480013
+          },
+          "mapped": {
+            "jaccard": 0.4255448263428909,
+            "magnitude": 0.4252482880149506,
+            "bernoulli": 0.05551072408789944,
+            "cosine": -0.043067300535780374,
+            "abs_r": -0.0030112781581480013
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06852226160931837,
+            "bernoulli": 0.05980477129874683
+          },
+          "mapped": {
+            "jaccard": 0.43719441769443473,
+            "magnitude": 0.4170254364576838,
+            "bernoulli": 0.05856136780895392,
+            "cosine": 0.294998771764006,
+            "abs_r": 0.09599626486211493
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06916766735955505,
+            "bernoulli": 0.06001619688659747
+          },
+          "mapped": {
+            "jaccard": 0.43467955791751506,
+            "magnitude": 0.41689821236424096,
+            "bernoulli": 0.058826638384218144,
+            "cosine": 0.2733635200252666,
+            "abs_r": 0.08257978859929672
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06387268005941533,
+            "bernoulli": 0.05585636081862563
+          },
+          "mapped": {
+            "jaccard": 0.41873910620104837,
+            "magnitude": 0.4161791935832339,
+            "bernoulli": 0.055141132977722725,
+            "cosine": 0.00031035214656249804,
+            "abs_r": 0.010659962243595465
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0644491506352173,
+            "bernoulli": 0.056474084840817625
+          },
+          "mapped": {
+            "jaccard": 0.42219318096281383,
+            "magnitude": 0.417328258034448,
+            "bernoulli": 0.05568906090374783,
+            "cosine": 0.033058153435883426,
+            "abs_r": 0.019591015267527746
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4255871277509695,
+            "magnitude": 0.42457127582796655,
+            "bernoulli": 0.055678544213815025,
+            "cosine": -0.09035597997519779,
+            "abs_r": 0.006514409941354168
+          },
+          "mapped": {
+            "jaccard": 0.4255871277509695,
+            "magnitude": 0.42457127582796655,
+            "bernoulli": 0.055678544213815025,
+            "cosine": -0.09035597997519779,
+            "abs_r": 0.006514409941354168
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42399095166768297,
+            "magnitude": 0.42404383930122574,
+            "bernoulli": 0.05547902461393868,
+            "cosine": -0.053581116664760786,
+            "abs_r": -0.0036967768775515585
+          },
+          "mapped": {
+            "jaccard": 0.42399095166768297,
+            "magnitude": 0.42404383930122574,
+            "bernoulli": 0.05547902461393868,
+            "cosine": -0.053581116664760786,
+            "abs_r": -0.0036967768775515585
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06795147870760368,
+            "bernoulli": 0.05976797952257697
+          },
+          "mapped": {
+            "jaccard": 0.4344535411399989,
+            "magnitude": 0.4158790418211166,
+            "bernoulli": 0.05852608955636795,
+            "cosine": 0.2685422653579914,
+            "abs_r": 0.0873919216124781
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06827387408470861,
+            "bernoulli": 0.05997914459398449
+          },
+          "mapped": {
+            "jaccard": 0.43126961667688307,
+            "magnitude": 0.41574688470549426,
+            "bernoulli": 0.058791039898896724,
+            "cosine": 0.25322255248133313,
+            "abs_r": 0.08170272450943178
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0633252982098446,
+            "bernoulli": 0.05582426547717983
+          },
+          "mapped": {
+            "jaccard": 0.419060885715944,
+            "magnitude": 0.41507015152008997,
+            "bernoulli": 0.055109854090632536,
+            "cosine": 0.021946052811290716,
+            "abs_r": 0.01709619575410837
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06413229054727311,
+            "bernoulli": 0.05644127588788242
+          },
+          "mapped": {
+            "jaccard": 0.42023041187042015,
+            "magnitude": 0.4162038585869565,
+            "bernoulli": 0.05565715748218258,
+            "cosine": 0.056559911196434914,
+            "abs_r": 0.01807859761185773
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42492105537310193,
+            "magnitude": 0.42554687852289147,
+            "bernoulli": 0.05233278803572319,
+            "cosine": -0.0006153448251298092,
+            "abs_r": -0.0032001372615701883
+          },
+          "mapped": {
+            "jaccard": 0.42492105537310193,
+            "magnitude": 0.42554687852289147,
+            "bernoulli": 0.05233278803572319,
+            "cosine": -0.0006153448251298092,
+            "abs_r": -0.0032001372615701883
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06417392544354791,
+            "bernoulli": 0.05613242182723293
+          },
+          "mapped": {
+            "jaccard": 0.4149262448352024,
+            "magnitude": 0.4132765013103783,
+            "bernoulli": 0.05503563358307137,
+            "cosine": -0.09209688646854074,
+            "abs_r": 0.0070717995522141
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0650630223220846,
+            "bernoulli": 0.05631863876076373
+          },
+          "mapped": {
+            "jaccard": 0.41459376475386933,
+            "magnitude": 0.41278647547217007,
+            "bernoulli": 0.05526986016026326,
+            "cosine": -0.09889613120883074,
+            "abs_r": 0.010456536301053566
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06155033561292853,
+            "bernoulli": 0.052639873364087805
+          },
+          "mapped": {
+            "jaccard": 0.4166750644350807,
+            "magnitude": 0.4168338698555989,
+            "bernoulli": 0.052004177830913836,
+            "cosine": -0.007137149396477399,
+            "abs_r": 0.0010211728175934037
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06171498447039603,
+            "bernoulli": 0.05318815335875592
+          },
+          "mapped": {
+            "jaccard": 0.41759833561768,
+            "magnitude": 0.41728315412057887,
+            "bernoulli": 0.052491260970096494,
+            "cosine": -0.02995070545429814,
+            "abs_r": 0.000923045680205299
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06361183415035113,
+            "bernoulli": 0.055929642024414236
+          },
+          "mapped": {
+            "jaccard": 0.41237979390702717,
+            "magnitude": 0.41286525479478287,
+            "bernoulli": 0.05484068695247729,
+            "cosine": -0.034917561505357915,
+            "abs_r": -0.0017722097613724116
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06459699648322403,
+            "bernoulli": 0.05611451374573681
+          },
+          "mapped": {
+            "jaccard": 0.41113757021840014,
+            "magnitude": 0.4123474231938072,
+            "bernoulli": 0.05507325361280289,
+            "cosine": -0.011474967803042904,
+            "abs_r": -0.0033545951761157567
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0611521654172736,
+            "bernoulli": 0.05246150228681057
+          },
+          "mapped": {
+            "jaccard": 0.4170763228982407,
+            "magnitude": 0.4166943259287936,
+            "bernoulli": 0.05183008174588416,
+            "cosine": 0.02649336023223746,
+            "abs_r": -2.1219270317092445e-05
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.061506562702237415,
+            "bernoulli": 0.053006053646050655
+          },
+          "mapped": {
+            "jaccard": 0.417944119072108,
+            "magnitude": 0.4170961139540956,
+            "bernoulli": 0.05231389392544654,
+            "cosine": -0.004486273693037296,
+            "abs_r": 0.0005172012788440928
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.445633509276669,
+            "magnitude": 0.4265634172233199,
+            "bernoulli": 0.060506176721095185,
+            "cosine": 0.29385523580293466,
+            "abs_r": 0.17518668839983106
+          },
+          "mapped": {
+            "jaccard": 0.4404100664621757,
+            "magnitude": 0.4044625634966486,
+            "bernoulli": 0.05807470368110651,
+            "cosine": 0.29385523580293466,
+            "abs_r": 0.17518668839983106
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42001161350140737,
+            "magnitude": 0.4231435823232375,
+            "bernoulli": 0.05628053170063254,
+            "cosine": 0.02640295794430138,
+            "abs_r": 0.0653296575418778
+          },
+          "mapped": {
+            "jaccard": 0.4177490554068885,
+            "magnitude": 0.4045813102933998,
+            "bernoulli": 0.05447993523463593,
+            "cosine": 0.02640295794430138,
+            "abs_r": 0.0653296575418778
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4257205719879509,
+            "magnitude": 0.42504383736536894,
+            "bernoulli": 0.05690772596044509,
+            "cosine": 0.0566545052900872,
+            "abs_r": 0.0872257491928702
+          },
+          "mapped": {
+            "jaccard": 0.4228773604044437,
+            "magnitude": 0.4055327056195359,
+            "bernoulli": 0.055014737805150954,
+            "cosine": 0.0566545052900872,
+            "abs_r": 0.0872257491928702
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42172065550585136,
+            "magnitude": 0.42151626624154603,
+            "bernoulli": 0.05646773426575154,
+            "cosine": 0.0506927475539064,
+            "abs_r": 0.0760774713887796
+          },
+          "mapped": {
+            "jaccard": 0.41954014580742693,
+            "magnitude": 0.4040594691941292,
+            "bernoulli": 0.054709445827056113,
+            "cosine": 0.0506927475539064,
+            "abs_r": 0.0760774713887796
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42466914789422133,
+            "magnitude": 0.4234606492579314,
+            "bernoulli": 0.05709913126677433,
+            "cosine": 0.09928322245710139,
+            "abs_r": 0.08638662085728152
+          },
+          "mapped": {
+            "jaccard": 0.4222139316740393,
+            "magnitude": 0.40506198089921364,
+            "bernoulli": 0.055248786176911036,
+            "cosine": 0.09928322245710139,
+            "abs_r": 0.08638662085728152
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42572412681787053,
+            "magnitude": 0.42539046472927833,
+            "bernoulli": 0.05332111494051627,
+            "cosine": 0.0645209004332106,
+            "abs_r": 0.06255815133192563
+          },
+          "mapped": {
+            "jaccard": 0.4217684975127449,
+            "magnitude": 0.4088771495743037,
+            "bernoulli": 0.051985520214721866,
+            "cosine": 0.0645209004332106,
+            "abs_r": 0.06255815133192563
+          }
+        }
+      }
+    },
+    "model.layers.25.self_attn.q_proj.weight": {
+      "edited": true,
+      "rotated": true,
+      "permuted": false,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.432939876721218,
+            "magnitude": 0.4280806455257319,
+            "bernoulli": 0.061010774716648127,
+            "cosine": 0.09750880105269114,
+            "abs_r": 0.01975484624873216
+          },
+          "mapped": {
+            "jaccard": 0.432939876721218,
+            "magnitude": 0.4280806455257319,
+            "bernoulli": 0.061010774716648127,
+            "cosine": 0.09750880105269114,
+            "abs_r": 0.01975484624873216
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42586922379178377,
+            "magnitude": 0.42764092099028617,
+            "bernoulli": 0.06030123820323362,
+            "cosine": 0.005347751951544462,
+            "abs_r": -0.010861845890858859
+          },
+          "mapped": {
+            "jaccard": 0.42586922379178377,
+            "magnitude": 0.42764092099028617,
+            "bernoulli": 0.06030123820323362,
+            "cosine": 0.005347751951544462,
+            "abs_r": -0.010861845890858859
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.427310217334629,
+            "magnitude": 0.4274542006510963,
+            "bernoulli": 0.060917864602198904,
+            "cosine": 0.00926968121889331,
+            "abs_r": -0.000928119383560901
+          },
+          "mapped": {
+            "jaccard": 0.427310217334629,
+            "magnitude": 0.4274542006510963,
+            "bernoulli": 0.060917864602198904,
+            "cosine": 0.00926968121889331,
+            "abs_r": -0.000928119383560901
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.43099868327762586,
+            "bernoulli": 0.06073250831470237
+          },
+          "mapped": {
+            "jaccard": 0.43099868327762586,
+            "magnitude": 0.427908273752907,
+            "bernoulli": 0.06073250831470237,
+            "cosine": 0.08839311696501063,
+            "abs_r": 0.01616740637694605
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42901958014587627,
+            "bernoulli": 0.061410710547844014
+          },
+          "mapped": {
+            "jaccard": 0.42901958014587627,
+            "magnitude": 0.42764686540124947,
+            "bernoulli": 0.061410710547844014,
+            "cosine": 0.09195408233236901,
+            "abs_r": 0.012361996180687704
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4279117732159152,
+            "bernoulli": 0.06083794615794562
+          },
+          "mapped": {
+            "jaccard": 0.4279117732159152,
+            "magnitude": 0.42697351108513615,
+            "bernoulli": 0.06083794615794562,
+            "cosine": 0.022377906970270183,
+            "abs_r": 0.0031796092404176874
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4279678235515704,
+            "bernoulli": 0.06087180123658881
+          },
+          "mapped": {
+            "jaccard": 0.4279678235515704,
+            "magnitude": 0.4276375867574904,
+            "bernoulli": 0.06087180123658881,
+            "cosine": 0.020821673642477567,
+            "abs_r": 0.0015554704858406466
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42804749130592257,
+            "magnitude": 0.4277816641311747,
+            "bernoulli": 0.06135138404650978,
+            "cosine": -0.035483434078682916,
+            "abs_r": -0.0033231458708119837
+          },
+          "mapped": {
+            "jaccard": 0.42804749130592257,
+            "magnitude": 0.4277816641311747,
+            "bernoulli": 0.06135138404650978,
+            "cosine": -0.035483434078682916,
+            "abs_r": -0.0033231458708119837
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.43002478019803714,
+            "magnitude": 0.4278406287340243,
+            "bernoulli": 0.061989788238297136,
+            "cosine": -0.031398639695139605,
+            "abs_r": 0.00923994274738211
+          },
+          "mapped": {
+            "jaccard": 0.43002478019803714,
+            "magnitude": 0.4278406287340243,
+            "bernoulli": 0.061989788238297136,
+            "cosine": -0.031398639695139605,
+            "abs_r": 0.00923994274738211
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.43335760251773214,
+            "bernoulli": 0.06179786169846627
+          },
+          "mapped": {
+            "jaccard": 0.43335760251773214,
+            "magnitude": 0.4282150315124621,
+            "bernoulli": 0.06179786169846627,
+            "cosine": 0.10123301362303484,
+            "abs_r": 0.02600886341574224
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4291194064214564,
+            "bernoulli": 0.06250020388767402
+          },
+          "mapped": {
+            "jaccard": 0.4291194064214564,
+            "magnitude": 0.42821803172126,
+            "bernoulli": 0.06250020388767402,
+            "cosine": 0.08221046739982057,
+            "abs_r": 0.00785455470675069
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4285954242179923,
+            "bernoulli": 0.061907034435784915
+          },
+          "mapped": {
+            "jaccard": 0.4285954242179923,
+            "magnitude": 0.42733448221009945,
+            "bernoulli": 0.061907034435784915,
+            "cosine": 0.020421476377535868,
+            "abs_r": 0.004967608944592955
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4279456548226165,
+            "bernoulli": 0.06194209016342902
+          },
+          "mapped": {
+            "jaccard": 0.4279456548226165,
+            "magnitude": 0.4279914182252209,
+            "bernoulli": 0.06194209016342902,
+            "cosine": 0.05097432102583493,
+            "abs_r": 0.0022488351153830905
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42621442003684457,
+            "magnitude": 0.4271482489970888,
+            "bernoulli": 0.06125743444280024,
+            "cosine": -0.015060499742896354,
+            "abs_r": -0.005337000727918189
+          },
+          "mapped": {
+            "jaccard": 0.42621442003684457,
+            "magnitude": 0.4271482489970888,
+            "bernoulli": 0.06125743444280024,
+            "cosine": -0.015060499742896354,
+            "abs_r": -0.005337000727918189
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42679479848641333,
+            "bernoulli": 0.06107000913976575
+          },
+          "mapped": {
+            "jaccard": 0.42679479848641333,
+            "magnitude": 0.4275771662324037,
+            "bernoulli": 0.06107000913976575,
+            "cosine": -0.017858089826230716,
+            "abs_r": -0.005281884529090808
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4280547858628832,
+            "bernoulli": 0.06175581264535931
+          },
+          "mapped": {
+            "jaccard": 0.4280547858628832,
+            "magnitude": 0.4273964704019219,
+            "bernoulli": 0.06175581264535931,
+            "cosine": 0.01597824534882026,
+            "abs_r": -0.0015587681738022244
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4266927440551519,
+            "bernoulli": 0.06117662313961759
+          },
+          "mapped": {
+            "jaccard": 0.4266927440551519,
+            "magnitude": 0.4266607333935786,
+            "bernoulli": 0.06117662313961759,
+            "cosine": -0.015242464956497207,
+            "abs_r": -0.001836456507613431
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.426801652380826,
+            "bernoulli": 0.06121085630717321
+          },
+          "mapped": {
+            "jaccard": 0.426801652380826,
+            "magnitude": 0.4273235503024402,
+            "bernoulli": 0.06121085630717321,
+            "cosine": -0.03230957723056047,
+            "abs_r": -0.00535272703740751
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4277579039388273,
+            "bernoulli": 0.06170254076651847
+          },
+          "mapped": {
+            "jaccard": 0.4277579039388273,
+            "magnitude": 0.42757016933100106,
+            "bernoulli": 0.06170254076651847,
+            "cosine": -0.050748184584926595,
+            "abs_r": -0.0004679777489204126
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4265523311022072,
+            "bernoulli": 0.06240270567854823
+          },
+          "mapped": {
+            "jaccard": 0.4265523311022072,
+            "magnitude": 0.427555737019881,
+            "bernoulli": 0.06240270567854823,
+            "cosine": 0.019133375687422193,
+            "abs_r": -0.006349016180708876
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.427636320049349,
+            "bernoulli": 0.06181137667713452
+          },
+          "mapped": {
+            "jaccard": 0.427636320049349,
+            "magnitude": 0.42669147888306863,
+            "bernoulli": 0.06181137667713452,
+            "cosine": 0.03941643035319976,
+            "abs_r": 0.0005805940524540317
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42709326728306446,
+            "bernoulli": 0.061846324122800646
+          },
+          "mapped": {
+            "jaccard": 0.42709326728306446,
+            "magnitude": 0.4273446323934919,
+            "bernoulli": 0.061846324122800646,
+            "cosine": 0.03251190494361769,
+            "abs_r": -0.0017051774512255892
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.428466142089403,
+            "magnitude": 0.42789676125946235,
+            "bernoulli": 0.06220821776718821,
+            "cosine": 0.03855635229329788,
+            "abs_r": 0.002873534504939724
+          },
+          "mapped": {
+            "jaccard": 0.428466142089403,
+            "magnitude": 0.42789676125946235,
+            "bernoulli": 0.06220821776718821,
+            "cosine": 0.03855635229329788,
+            "abs_r": 0.002873534504939724
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.428573314692865,
+            "magnitude": 0.4270720372174868,
+            "bernoulli": 0.06162055160692055,
+            "cosine": -0.01983658150124813,
+            "abs_r": 0.004029845219193708
+          },
+          "mapped": {
+            "jaccard": 0.428573314692865,
+            "magnitude": 0.4270720372174868,
+            "bernoulli": 0.06162055160692055,
+            "cosine": -0.01983658150124813,
+            "abs_r": 0.004029845219193708
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42751487092331586,
+            "magnitude": 0.42772960999510995,
+            "bernoulli": 0.061655283544417704,
+            "cosine": 0.009665377317933183,
+            "abs_r": 0.00036650594252874173
+          },
+          "mapped": {
+            "jaccard": 0.42751487092331586,
+            "magnitude": 0.42772960999510995,
+            "bernoulli": 0.061655283544417704,
+            "cosine": 0.009665377317933183,
+            "abs_r": 0.00036650594252874173
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42693820982159686,
+            "magnitude": 0.427041582306266,
+            "bernoulli": 0.062318846494575905,
+            "cosine": 0.0391368694179742,
+            "abs_r": -0.00399335099666645
+          },
+          "mapped": {
+            "jaccard": 0.42693820982159686,
+            "magnitude": 0.427041582306266,
+            "bernoulli": 0.062318846494575905,
+            "cosine": 0.0391368694179742,
+            "abs_r": -0.00399335099666645
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42904345024835555,
+            "magnitude": 0.42769220124159724,
+            "bernoulli": 0.06235437029598919,
+            "cosine": -0.024225822379236824,
+            "abs_r": 0.006206182691133506
+          },
+          "mapped": {
+            "jaccard": 0.42904345024835555,
+            "magnitude": 0.42769220124159724,
+            "bernoulli": 0.06235437029598919,
+            "cosine": -0.024225822379236824,
+            "abs_r": 0.006206182691133506
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.43025738650768874,
+            "magnitude": 0.4268439986017308,
+            "bernoulli": 0.06176395265988192,
+            "cosine": 0.06723280370228941,
+            "abs_r": 0.014253250865772343
+          },
+          "mapped": {
+            "jaccard": 0.43025738650768874,
+            "magnitude": 0.4268439986017308,
+            "bernoulli": 0.06176395265988192,
+            "cosine": 0.06723280370228941,
+            "abs_r": 0.014253250865772343
+          }
+        }
+      }
+    },
+    "model.layers.25.self_attn.k_proj.weight": {
+      "edited": true,
+      "rotated": true,
+      "permuted": false,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.43174543985581554,
+            "magnitude": 0.4267023622507836,
+            "bernoulli": 0.04590760064753843,
+            "cosine": 0.19102572488702912,
+            "abs_r": 0.018258599758122964
+          },
+          "mapped": {
+            "jaccard": 0.43174543985581554,
+            "magnitude": 0.4267023622507836,
+            "bernoulli": 0.04590760064753843,
+            "cosine": 0.19102572488702912,
+            "abs_r": 0.018258599758122964
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4205376949309671,
+            "magnitude": 0.4222935351594917,
+            "bernoulli": 0.0425968741983341,
+            "cosine": 0.01600540500388414,
+            "abs_r": -0.006704524271527022
+          },
+          "mapped": {
+            "jaccard": 0.4205376949309671,
+            "magnitude": 0.4222935351594917,
+            "bernoulli": 0.0425968741983341,
+            "cosine": 0.01600540500388414,
+            "abs_r": -0.006704524271527022
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4288078426427941,
+            "magnitude": 0.42725256356443325,
+            "bernoulli": 0.045166943764010835,
+            "cosine": -0.06436064775880902,
+            "abs_r": 0.014169659501418281
+          },
+          "mapped": {
+            "jaccard": 0.4288078426427941,
+            "magnitude": 0.42725256356443325,
+            "bernoulli": 0.045166943764010835,
+            "cosine": -0.06436064775880902,
+            "abs_r": 0.014169659501418281
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4289405684754522,
+            "bernoulli": 0.04490585269347601
+          },
+          "mapped": {
+            "jaccard": 0.4289405684754522,
+            "magnitude": 0.42627452082180106,
+            "bernoulli": 0.04490585269347601,
+            "cosine": 0.09050263572744867,
+            "abs_r": 0.014335879499508831
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42563361311410786,
+            "bernoulli": 0.04314144868985692
+          },
+          "mapped": {
+            "jaccard": 0.42563361311410786,
+            "magnitude": 0.42295563100498507,
+            "bernoulli": 0.04314144868985692,
+            "cosine": 0.11985217090125098,
+            "abs_r": 0.015547485325373379
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42317307227069656,
+            "bernoulli": 0.04392038684109127
+          },
+          "mapped": {
+            "jaccard": 0.42317307227069656,
+            "magnitude": 0.42607865892352753,
+            "bernoulli": 0.04392038684109127,
+            "cosine": 0.007953875310989062,
+            "abs_r": -0.014571978039430077
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4331981249704067,
+            "bernoulli": 0.045242811562604256
+          },
+          "mapped": {
+            "jaccard": 0.4331981249704067,
+            "magnitude": 0.4271907474683913,
+            "bernoulli": 0.045242811562604256,
+            "cosine": 0.10867625834987185,
+            "abs_r": 0.012119951358607191
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.41946769761646113,
+            "magnitude": 0.41996973799525855,
+            "bernoulli": 0.04400766993479039,
+            "cosine": -0.04833384606140432,
+            "abs_r": -0.002500745495305268
+          },
+          "mapped": {
+            "jaccard": 0.41946769761646113,
+            "magnitude": 0.41996973799525855,
+            "bernoulli": 0.04400766993479039,
+            "cosine": -0.04833384606140432,
+            "abs_r": -0.002500745495305268
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42468981875684225,
+            "magnitude": 0.42727533677124463,
+            "bernoulli": 0.046756290997595755,
+            "cosine": -0.017374124741282207,
+            "abs_r": -0.004719299460972259
+          },
+          "mapped": {
+            "jaccard": 0.42468981875684225,
+            "magnitude": 0.42727533677124463,
+            "bernoulli": 0.046756290997595755,
+            "cosine": -0.017374124741282207,
+            "abs_r": -0.004719299460972259
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.428595520260015,
+            "bernoulli": 0.04647655884668336
+          },
+          "mapped": {
+            "jaccard": 0.428595520260015,
+            "magnitude": 0.4260649593020178,
+            "bernoulli": 0.04647655884668336,
+            "cosine": -0.005199015052624584,
+            "abs_r": 0.017906974502283974
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4198248885798274,
+            "bernoulli": 0.04458916027825105
+          },
+          "mapped": {
+            "jaccard": 0.4198248885798274,
+            "magnitude": 0.4211237788357959,
+            "bernoulli": 0.04458916027825105,
+            "cosine": 0.08271956907526715,
+            "abs_r": -0.006998932258074234
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4254372267332917,
+            "bernoulli": 0.04542175821236728
+          },
+          "mapped": {
+            "jaccard": 0.4254372267332917,
+            "magnitude": 0.42491239850654144,
+            "bernoulli": 0.04542175821236728,
+            "cosine": 0.09115495581202288,
+            "abs_r": 0.008692290188828418
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.43066205277519476,
+            "bernoulli": 0.04683759685780961
+          },
+          "mapped": {
+            "jaccard": 0.43066205277519476,
+            "magnitude": 0.42726622698086636,
+            "bernoulli": 0.04683759685780961,
+            "cosine": 0.17120549055425224,
+            "abs_r": 0.02237370302588269
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4211947680093707,
+            "magnitude": 0.42127895124905695,
+            "bernoulli": 0.04332659530839699,
+            "cosine": -0.006477682232675124,
+            "abs_r": -0.012002262399462085
+          },
+          "mapped": {
+            "jaccard": 0.4211947680093707,
+            "magnitude": 0.42127895124905695,
+            "bernoulli": 0.04332659530839699,
+            "cosine": -0.006477682232675124,
+            "abs_r": -0.012002262399462085
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42077450386924725,
+            "bernoulli": 0.04308629073460599
+          },
+          "mapped": {
+            "jaccard": 0.42077450386924725,
+            "magnitude": 0.42060211891914867,
+            "bernoulli": 0.04308629073460599,
+            "cosine": -0.05680097313457479,
+            "abs_r": -0.005048053615765374
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4204035111594992,
+            "bernoulli": 0.04145938523154164
+          },
+          "mapped": {
+            "jaccard": 0.4204035111594992,
+            "magnitude": 0.41935434724087445,
+            "bernoulli": 0.04145938523154164,
+            "cosine": 0.034418084685576236,
+            "abs_r": 0.009018954638523504
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.41786012351861124,
+            "bernoulli": 0.042178260624915746
+          },
+          "mapped": {
+            "jaccard": 0.41786012351861124,
+            "magnitude": 0.4215375023956718,
+            "bernoulli": 0.042178260624915746,
+            "cosine": -0.004393591196631307,
+            "abs_r": -0.009289338219619742
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.4200473841360509,
+            "bernoulli": 0.0433964017460266
+          },
+          "mapped": {
+            "jaccard": 0.4200473841360509,
+            "magnitude": 0.42121185924685056,
+            "bernoulli": 0.0433964017460266,
+            "cosine": -0.07181362388348748,
+            "abs_r": -0.006187666691152122
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42987695522667374,
+            "bernoulli": 0.0457175812201205
+          },
+          "mapped": {
+            "jaccard": 0.42987695522667374,
+            "magnitude": 0.4263582219798179,
+            "bernoulli": 0.0457175812201205,
+            "cosine": -0.16184656616024473,
+            "abs_r": 0.020675692335506292
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42256968486819857,
+            "bernoulli": 0.043890111087641126
+          },
+          "mapped": {
+            "jaccard": 0.42256968486819857,
+            "magnitude": 0.4221914771588155,
+            "bernoulli": 0.043890111087641126,
+            "cosine": -0.018692681031561024,
+            "abs_r": 0.008264695694311538
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42358854026287,
+            "bernoulli": 0.04469657137160402
+          },
+          "mapped": {
+            "jaccard": 0.42358854026287,
+            "magnitude": 0.42566312428425657,
+            "bernoulli": 0.04469657137160402,
+            "cosine": 0.06634563071693123,
+            "abs_r": -0.012423297016183858
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.42690501205117115,
+            "bernoulli": 0.04606687946086579
+          },
+          "mapped": {
+            "jaccard": 0.42690501205117115,
+            "magnitude": 0.4274150284454316,
+            "bernoulli": 0.04606687946086579,
+            "cosine": 0.039215244791809274,
+            "abs_r": -0.007343239890627131
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42142487214345825,
+            "magnitude": 0.42143213700231447,
+            "bernoulli": 0.04364353273649138,
+            "cosine": 0.06612913174631707,
+            "abs_r": 0.002111010436372248
+          },
+          "mapped": {
+            "jaccard": 0.42142487214345825,
+            "magnitude": 0.42143213700231447,
+            "bernoulli": 0.04364353273649138,
+            "cosine": 0.06612913174631707,
+            "abs_r": 0.002111010436372248
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4305355254302471,
+            "magnitude": 0.4247706642894746,
+            "bernoulli": 0.044440874641328953,
+            "cosine": -0.10063728781757153,
+            "abs_r": 0.017778852911739182
+          },
+          "mapped": {
+            "jaccard": 0.4305355254302471,
+            "magnitude": 0.4247706642894746,
+            "bernoulli": 0.044440874641328953,
+            "cosine": -0.10063728781757153,
+            "abs_r": 0.017778852911739182
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4277785551047059,
+            "magnitude": 0.4263130253585813,
+            "bernoulli": 0.04579531171926693,
+            "cosine": -0.03596743381017772,
+            "abs_r": 0.0012110290441693043
+          },
+          "mapped": {
+            "jaccard": 0.4277785551047059,
+            "magnitude": 0.4263130253585813,
+            "bernoulli": 0.04579531171926693,
+            "cosine": -0.03596743381017772,
+            "abs_r": 0.0012110290441693043
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4217005013153323,
+            "magnitude": 0.4220469571069421,
+            "bernoulli": 0.04271211721039564,
+            "cosine": 0.028146172682610222,
+            "abs_r": -0.0022649032095308635
+          },
+          "mapped": {
+            "jaccard": 0.4217005013153323,
+            "magnitude": 0.4220469571069421,
+            "bernoulli": 0.04271211721039564,
+            "cosine": 0.028146172682610222,
+            "abs_r": -0.0022649032095308635
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4189917259957668,
+            "magnitude": 0.4221468347478131,
+            "bernoulli": 0.043961746672552565,
+            "cosine": -0.03945512924631565,
+            "abs_r": -0.00787713803798916
+          },
+          "mapped": {
+            "jaccard": 0.4189917259957668,
+            "magnitude": 0.4221468347478131,
+            "bernoulli": 0.043961746672552565,
+            "cosine": -0.03945512924631565,
+            "abs_r": -0.00787713803798916
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4245371176964379,
+            "magnitude": 0.42561015444200617,
+            "bernoulli": 0.04477086591127571,
+            "cosine": 0.12035523472863131,
+            "abs_r": 0.001757596054180961
+          },
+          "mapped": {
+            "jaccard": 0.4245371176964379,
+            "magnitude": 0.42561015444200617,
+            "bernoulli": 0.04477086591127571,
+            "cosine": 0.12035523472863131,
+            "abs_r": 0.001757596054180961
+          }
+        }
+      }
+    },
+    "model.layers.25.self_attn.v_proj.weight": {
+      "edited": true,
+      "rotated": true,
+      "permuted": false,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4360238933986828,
+            "magnitude": 0.4254224611627317,
+            "bernoulli": 0.04679610301476306,
+            "cosine": 0.2725721081864366,
+            "abs_r": 0.057559297574931195
+          },
+          "mapped": {
+            "jaccard": 0.4360238933986828,
+            "magnitude": 0.4254224611627317,
+            "bernoulli": 0.04679610301476306,
+            "cosine": 0.2725721081864366,
+            "abs_r": 0.057559297574931195
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42354238941024125,
+            "magnitude": 0.4211368585840151,
+            "bernoulli": 0.0441653339004895,
+            "cosine": -0.11712261617088153,
+            "abs_r": 0.00946451041114126
+          },
+          "mapped": {
+            "jaccard": 0.42354238941024125,
+            "magnitude": 0.4211368585840151,
+            "bernoulli": 0.0441653339004895,
+            "cosine": -0.11712261617088153,
+            "abs_r": 0.00946451041114126
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4216685420350426,
+            "magnitude": 0.417703335290404,
+            "bernoulli": 0.04381019449436046,
+            "cosine": 0.024446161033081035,
+            "abs_r": 0.0249997241742477
+          },
+          "mapped": {
+            "jaccard": 0.4216685420350426,
+            "magnitude": 0.417703335290404,
+            "bernoulli": 0.04381019449436046,
+            "cosine": 0.024446161033081035,
+            "abs_r": 0.0249997241742477
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04996797632456547,
+            "bernoulli": 0.04749079416115124
+          },
+          "mapped": {
+            "jaccard": 0.4504688387225488,
+            "magnitude": 0.4215704786423825,
+            "bernoulli": 0.04719474372890618,
+            "cosine": 0.32120572821793386,
+            "abs_r": 0.1282090298265503
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0521313208687115,
+            "bernoulli": 0.048721964211687285
+          },
+          "mapped": {
+            "jaccard": 0.4412167187267589,
+            "magnitude": 0.42054242395632224,
+            "bernoulli": 0.048410480316746926,
+            "cosine": 0.28149930969671605,
+            "abs_r": 0.10007101972363724
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04489071948954812,
+            "bernoulli": 0.04341130894930979
+          },
+          "mapped": {
+            "jaccard": 0.4099681317436951,
+            "magnitude": 0.4143532013129668,
+            "bernoulli": 0.04303838723512829,
+            "cosine": 0.03978601649219399,
+            "abs_r": -0.023846829964938455
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.048451289150372036,
+            "bernoulli": 0.045223637305074435
+          },
+          "mapped": {
+            "jaccard": 0.4232244768547876,
+            "magnitude": 0.41695998554680636,
+            "bernoulli": 0.04459164321984569,
+            "cosine": 0.028944648097375483,
+            "abs_r": 0.026803468708814514
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4263272727272727,
+            "magnitude": 0.4233566888350934,
+            "bernoulli": 0.0438007194075045,
+            "cosine": -0.13886121232224594,
+            "abs_r": 0.009271924552263892
+          },
+          "mapped": {
+            "jaccard": 0.4263272727272727,
+            "magnitude": 0.4233566888350934,
+            "bernoulli": 0.0438007194075045,
+            "cosine": -0.13886121232224594,
+            "abs_r": 0.009271924552263892
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4242168204861562,
+            "magnitude": 0.4199597050959939,
+            "bernoulli": 0.04345139643528077,
+            "cosine": -0.0015045407823832916,
+            "abs_r": 0.011963977737608319
+          },
+          "mapped": {
+            "jaccard": 0.4242168204861562,
+            "magnitude": 0.4199597050959939,
+            "bernoulli": 0.04345139643528077,
+            "cosine": -0.0015045407823832916,
+            "abs_r": 0.011963977737608319
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05025562201356634,
+            "bernoulli": 0.04706946659517598
+          },
+          "mapped": {
+            "jaccard": 0.4376610627070806,
+            "magnitude": 0.42297822725257095,
+            "bernoulli": 0.04677862976118855,
+            "cosine": 0.27362042799164626,
+            "abs_r": 0.05946730977272856
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.052820043971353314,
+            "bernoulli": 0.04827861012821129
+          },
+          "mapped": {
+            "jaccard": 0.4384738583125028,
+            "magnitude": 0.4216152509708032,
+            "bernoulli": 0.04797275145276775,
+            "cosine": 0.2964081055409359,
+            "abs_r": 0.07115186949482794
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04535458052420954,
+            "bernoulli": 0.04305898848473746
+          },
+          "mapped": {
+            "jaccard": 0.41344548816810134,
+            "magnitude": 0.4167355272166256,
+            "bernoulli": 0.042692069793089024,
+            "cosine": 0.05143667358301219,
+            "abs_r": -0.011262203959958665
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04833548597293492,
+            "bernoulli": 0.04484141505563034
+          },
+          "mapped": {
+            "jaccard": 0.41446782807731436,
+            "magnitude": 0.41898324388767305,
+            "bernoulli": 0.04421998543227637,
+            "cosine": 0.07053391951380146,
+            "abs_r": -0.030731440213117984
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4185195320517206,
+            "magnitude": 0.4209566319012251,
+            "bernoulli": 0.041174100919420545,
+            "cosine": 0.037841389305384505,
+            "abs_r": -0.010438445660826468
+          },
+          "mapped": {
+            "jaccard": 0.4185195320517206,
+            "magnitude": 0.4209566319012251,
+            "bernoulli": 0.041174100919420545,
+            "cosine": 0.037841389305384505,
+            "abs_r": -0.010438445660826468
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.047303379981995256,
+            "bernoulli": 0.044408745749019575
+          },
+          "mapped": {
+            "jaccard": 0.4198663242355118,
+            "magnitude": 0.4187912455919068,
+            "bernoulli": 0.04414976970935069,
+            "cosine": -0.1627065731261018,
+            "abs_r": 0.007320965621571824
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04898540811673507,
+            "bernoulli": 0.04548349248319601
+          },
+          "mapped": {
+            "jaccard": 0.41523809523809524,
+            "magnitude": 0.4155410420728127,
+            "bernoulli": 0.04521192471865179,
+            "cosine": -0.12510175627204292,
+            "abs_r": -0.013559239863041292
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.042236213689397874,
+            "bernoulli": 0.04082158058195641
+          },
+          "mapped": {
+            "jaccard": 0.4213402959094865,
+            "magnitude": 0.4189704270190227,
+            "bernoulli": 0.04049165639042869,
+            "cosine": -0.07225257232589359,
+            "abs_r": 0.012396489909712073
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04433925338813054,
+            "bernoulli": 0.042420146293315024
+          },
+          "mapped": {
+            "jaccard": 0.41952599929253626,
+            "magnitude": 0.4188692518563471,
+            "bernoulli": 0.0418635981191185,
+            "cosine": -0.012869699226532378,
+            "abs_r": 0.0009136279289482449
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.04715782040720254,
+            "bernoulli": 0.044049696852660226
+          },
+          "mapped": {
+            "jaccard": 0.42025446600694,
+            "magnitude": 0.4153982716873969,
+            "bernoulli": 0.04379487956096455,
+            "cosine": 0.02210451461443612,
+            "abs_r": 0.020849960164836753
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.048926575713416944,
+            "bernoulli": 0.045106928116622175
+          },
+          "mapped": {
+            "jaccard": 0.41500935162094765,
+            "magnitude": 0.4120311546883332,
+            "bernoulli": 0.04483982523124776,
+            "cosine": 0.038650785295816247,
+            "abs_r": 0.007269329863107325
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0445342576131582,
+            "bernoulli": 0.04051799584262379
+          },
+          "mapped": {
+            "jaccard": 0.4133463530314391,
+            "magnitude": 0.4162411562899679,
+            "bernoulli": 0.04019294107224031,
+            "cosine": 0.034314564360205024,
+            "abs_r": -0.009629444683851672
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.046124801026640835,
+            "bernoulli": 0.04209241480650541
+          },
+          "mapped": {
+            "jaccard": 0.41671181848967154,
+            "magnitude": 0.41591068860633124,
+            "bernoulli": 0.04154437747250021,
+            "cosine": -0.018117093497808552,
+            "abs_r": 0.0015894951208655491
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4408346190581148,
+            "magnitude": 0.42241236156447237,
+            "bernoulli": 0.04901836221522802,
+            "cosine": 0.2926904699370546,
+            "abs_r": 0.07208675143402105
+          },
+          "mapped": {
+            "jaccard": 0.4337586594825034,
+            "magnitude": 0.4182099108258796,
+            "bernoulli": 0.04839178092018684,
+            "cosine": 0.2926904699370546,
+            "abs_r": 0.07208675143402105
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4142724448288011,
+            "magnitude": 0.41672436307228716,
+            "bernoulli": 0.04364645818819069,
+            "cosine": 0.0721296635871032,
+            "abs_r": -0.0165879674091521
+          },
+          "mapped": {
+            "jaccard": 0.40741458686697357,
+            "magnitude": 0.4121269972927126,
+            "bernoulli": 0.04302360706605325,
+            "cosine": 0.0721296635871032,
+            "abs_r": -0.0165879674091521
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4199400462855101,
+            "magnitude": 0.4225256513501517,
+            "bernoulli": 0.045478888048737155,
+            "cosine": 0.033039273472095856,
+            "abs_r": 0.025072971194469124
+          },
+          "mapped": {
+            "jaccard": 0.41823382534214104,
+            "magnitude": 0.41470083627616866,
+            "bernoulli": 0.04457577716339649,
+            "cosine": 0.033039273472095856,
+            "abs_r": 0.025072971194469124
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4188464485060742,
+            "magnitude": 0.41590031692671603,
+            "bernoulli": 0.04468419388644583,
+            "cosine": 0.10095770852234931,
+            "abs_r": -0.0029612640809049315
+          },
+          "mapped": {
+            "jaccard": 0.4085958893330396,
+            "magnitude": 0.4082435517025322,
+            "bernoulli": 0.044031648128490454,
+            "cosine": 0.10095770852234931,
+            "abs_r": -0.0029612640809049315
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4266735574876877,
+            "magnitude": 0.42313201221552843,
+            "bernoulli": 0.046606714160060875,
+            "cosine": 0.10146072635026067,
+            "abs_r": 0.021961117449864825
+          },
+          "mapped": {
+            "jaccard": 0.41771957093830314,
+            "magnitude": 0.4118792573347429,
+            "bernoulli": 0.04565878024473635,
+            "cosine": 0.10146072635026067,
+            "abs_r": 0.021961117449864825
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4266426947996879,
+            "magnitude": 0.42468675120429594,
+            "bernoulli": 0.0417240647939536,
+            "cosine": 0.08772315090897981,
+            "abs_r": 0.01695864030257951
+          },
+          "mapped": {
+            "jaccard": 0.41881210284316933,
+            "magnitude": 0.41380069717103196,
+            "bernoulli": 0.04084970691944361,
+            "cosine": 0.08772315090897981,
+            "abs_r": 0.01695864030257951
+          }
+        }
+      }
+    },
+    "model.layers.25.self_attn.o_proj.weight": {
+      "edited": true,
+      "rotated": true,
+      "permuted": false,
+      "pairs": {
+        "true_seed0|true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.43646354989412833,
+            "magnitude": 0.4247149300976112,
+            "bernoulli": 0.05362281909575198,
+            "cosine": 0.21208360137245236,
+            "abs_r": 0.059234884194485006
+          },
+          "mapped": {
+            "jaccard": 0.43646354989412833,
+            "magnitude": 0.4247149300976112,
+            "bernoulli": 0.05362281909575198,
+            "cosine": 0.21208360137245236,
+            "abs_r": 0.059234884194485006
+          }
+        },
+        "true_seed0|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42555284627114237,
+            "magnitude": 0.4240192237531346,
+            "bernoulli": 0.05080743104099534,
+            "cosine": -0.04041310737407479,
+            "abs_r": 0.0023265818544935244
+          },
+          "mapped": {
+            "jaccard": 0.42555284627114237,
+            "magnitude": 0.4240192237531346,
+            "bernoulli": 0.05080743104099534,
+            "cosine": -0.04041310737407479,
+            "abs_r": 0.0023265818544935244
+          }
+        },
+        "true_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42562111304310724,
+            "magnitude": 0.4236302954486986,
+            "bernoulli": 0.05014266306115949,
+            "cosine": 0.0009033784310320593,
+            "abs_r": 0.006474866073714255
+          },
+          "mapped": {
+            "jaccard": 0.42562111304310724,
+            "magnitude": 0.4236302954486986,
+            "bernoulli": 0.05014266306115949,
+            "cosine": 0.0009033784310320593,
+            "abs_r": 0.006474866073714255
+          }
+        },
+        "true_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05946148756391698,
+            "bernoulli": 0.052424392817026176
+          },
+          "mapped": {
+            "jaccard": 0.4195429587153171,
+            "magnitude": 0.4106633110673263,
+            "bernoulli": 0.05112688266341797,
+            "cosine": 0.17449845700555655,
+            "abs_r": 0.044017104790201524
+          }
+        },
+        "true_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06010550132034209,
+            "bernoulli": 0.05275923409876232
+          },
+          "mapped": {
+            "jaccard": 0.4182756140739102,
+            "magnitude": 0.4103063990572008,
+            "bernoulli": 0.05140903288145629,
+            "cosine": 0.15899367595689531,
+            "abs_r": 0.040201706625654664
+          }
+        },
+        "true_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05627035325394657,
+            "bernoulli": 0.05002597880540333
+          },
+          "mapped": {
+            "jaccard": 0.41204689684844575,
+            "magnitude": 0.4112147323674745,
+            "bernoulli": 0.04913491056693936,
+            "cosine": -0.022119899564908927,
+            "abs_r": -0.001478199145452882
+          }
+        },
+        "true_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05672212509903291,
+            "bernoulli": 0.05049667255479057
+          },
+          "mapped": {
+            "jaccard": 0.41120845427124236,
+            "magnitude": 0.41201464224389234,
+            "bernoulli": 0.04955218060469071,
+            "cosine": 0.015393540912238496,
+            "abs_r": -0.005309677312631175
+          }
+        },
+        "true_seed1|shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42259188787586643,
+            "magnitude": 0.42231173086869356,
+            "bernoulli": 0.052534077666891735,
+            "cosine": -0.06923776899381896,
+            "abs_r": -0.001585969143642344
+          },
+          "mapped": {
+            "jaccard": 0.42259188787586643,
+            "magnitude": 0.42231173086869356,
+            "bernoulli": 0.052534077666891735,
+            "cosine": -0.06923776899381896,
+            "abs_r": -0.001585969143642344
+          }
+        },
+        "true_seed1|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4210498381189958,
+            "magnitude": 0.4213176549716437,
+            "bernoulli": 0.051823674683164955,
+            "cosine": -0.03082476559601766,
+            "abs_r": -0.003660027223859896
+          },
+          "mapped": {
+            "jaccard": 0.4210498381189958,
+            "magnitude": 0.4213176549716437,
+            "bernoulli": 0.051823674683164955,
+            "cosine": -0.03082476559601766,
+            "abs_r": -0.003660027223859896
+          }
+        },
+        "true_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06100920191529522,
+            "bernoulli": 0.05426468074630391
+          },
+          "mapped": {
+            "jaccard": 0.4200101582944829,
+            "magnitude": 0.4094028655010255,
+            "bernoulli": 0.05287568379811294,
+            "cosine": 0.1752081741561974,
+            "abs_r": 0.05231929890709579
+          }
+        },
+        "true_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.06195431986843809,
+            "bernoulli": 0.05462352340581984
+          },
+          "mapped": {
+            "jaccard": 0.42073441285649466,
+            "magnitude": 0.40925032071834605,
+            "bernoulli": 0.05317752306981571,
+            "cosine": 0.19142810782037406,
+            "abs_r": 0.0605041120054883
+          }
+        },
+        "true_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05800374242414566,
+            "bernoulli": 0.051699045428132605
+          },
+          "mapped": {
+            "jaccard": 0.41088920556739256,
+            "magnitude": 0.4082687868018982,
+            "bernoulli": 0.050747945415284275,
+            "cosine": 0.015339524868915284,
+            "abs_r": 0.010742197375880377
+          }
+        },
+        "true_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05812857316628148,
+            "bernoulli": 0.05220190760700963
+          },
+          "mapped": {
+            "jaccard": 0.4115861305917967,
+            "magnitude": 0.40941210227596714,
+            "bernoulli": 0.05119318614335128,
+            "cosine": 0.02963579999794343,
+            "abs_r": 0.007630420562432798
+          }
+        },
+        "shuffled_seed0|shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42464324520101415,
+            "magnitude": 0.4229376040383666,
+            "bernoulli": 0.04918939967460984,
+            "cosine": 0.022742527066676028,
+            "abs_r": 0.002480781720098369
+          },
+          "mapped": {
+            "jaccard": 0.42464324520101415,
+            "magnitude": 0.4229376040383666,
+            "bernoulli": 0.04918939967460984,
+            "cosine": 0.022742527066676028,
+            "abs_r": 0.002480781720098369
+          }
+        },
+        "shuffled_seed0|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.057507937816997236,
+            "bernoulli": 0.05138330012547164
+          },
+          "mapped": {
+            "jaccard": 0.4107816217872736,
+            "magnitude": 0.4095349367529147,
+            "bernoulli": 0.05013619964315512,
+            "cosine": -0.07579097265208223,
+            "abs_r": 0.004335068624782151
+          }
+        },
+        "shuffled_seed0|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05884117690046296,
+            "bernoulli": 0.05170493348100392
+          },
+          "mapped": {
+            "jaccard": 0.41268732916247064,
+            "magnitude": 0.4090748670698722,
+            "bernoulli": 0.05040749236757668,
+            "cosine": -0.06268147215330165,
+            "abs_r": 0.01720582232840787
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.055868048270036746,
+            "bernoulli": 0.04907710485351878
+          },
+          "mapped": {
+            "jaccard": 0.4122765963670401,
+            "magnitude": 0.4110061781330171,
+            "bernoulli": 0.048219229092971126,
+            "cosine": -0.02260887038058533,
+            "abs_r": 0.005065502291487082
+          }
+        },
+        "shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05638230028044391,
+            "bernoulli": 0.04953003122870898
+          },
+          "mapped": {
+            "jaccard": 0.4124623210419627,
+            "magnitude": 0.41160557308548723,
+            "bernoulli": 0.0486210279151198,
+            "cosine": 0.002885024543716897,
+            "abs_r": 0.005302051050984702
+          }
+        },
+        "shuffled_seed1|rot_true_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.05709630749579657,
+            "bernoulli": 0.050703478139064465
+          },
+          "mapped": {
+            "jaccard": 0.40983977453708487,
+            "magnitude": 0.40939012264525015,
+            "bernoulli": 0.04948876859988152,
+            "cosine": -0.01570444911211366,
+            "abs_r": 0.0036758921440993315
+          }
+        },
+        "shuffled_seed1|rot_true_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.057343157371137224,
+            "bernoulli": 0.051016631179959325
+          },
+          "mapped": {
+            "jaccard": 0.4069897816621688,
+            "magnitude": 0.40885602959830003,
+            "bernoulli": 0.0497530814479127,
+            "cosine": 0.003272865090095518,
+            "abs_r": -0.012343674556716864
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed0": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.055593824874754956,
+            "bernoulli": 0.04845656875088018
+          },
+          "mapped": {
+            "jaccard": 0.41167675474225907,
+            "magnitude": 0.4114906632132036,
+            "bernoulli": 0.047620065097555474,
+            "cosine": 0.006614632603507304,
+            "abs_r": -0.000988440161510266
+          }
+        },
+        "shuffled_seed1|rot_shuffled_seed1": {
+          "cross_frame": true,
+          "native": {
+            "jaccard": 0.0561393275055159,
+            "bernoulli": 0.04889806232074466
+          },
+          "mapped": {
+            "jaccard": 0.4125852665314163,
+            "magnitude": 0.4119552861826159,
+            "bernoulli": 0.04801190001825473,
+            "cosine": 0.016581045015573302,
+            "abs_r": -0.0030005769271968883
+          }
+        },
+        "rot_true_seed0|rot_true_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4350716756039638,
+            "magnitude": 0.4242811954109407,
+            "bernoulli": 0.05338046835581711,
+            "cosine": 0.20052409922340933,
+            "abs_r": 0.16622063161598902
+          },
+          "mapped": {
+            "jaccard": 0.42977564289282794,
+            "magnitude": 0.39685527400395726,
+            "bernoulli": 0.05072191899500941,
+            "cosine": 0.20052409922340933,
+            "abs_r": 0.16622063161598902
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4222061733211034,
+            "magnitude": 0.42298404275866264,
+            "bernoulli": 0.050584172307984496,
+            "cosine": -0.0030651819665681516,
+            "abs_r": 0.10162627294583627
+          },
+          "mapped": {
+            "jaccard": 0.4186958775683056,
+            "magnitude": 0.39828175075764505,
+            "bernoulli": 0.04850687094167669,
+            "cosine": -0.0030651819665681516,
+            "abs_r": 0.10162627294583627
+          }
+        },
+        "rot_true_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4264336275452242,
+            "magnitude": 0.42444666599694003,
+            "bernoulli": 0.05106547926056535,
+            "cosine": 0.01843256889499353,
+            "abs_r": 0.11631841269246858
+          },
+          "mapped": {
+            "jaccard": 0.4210255051485774,
+            "magnitude": 0.39888306741885804,
+            "bernoulli": 0.04891349796977704,
+            "cosine": 0.01843256889499353,
+            "abs_r": 0.11631841269246858
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed0": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4216639324234703,
+            "magnitude": 0.4210848562428406,
+            "bernoulli": 0.05089584884826873,
+            "cosine": 0.044589801494921755,
+            "abs_r": 0.10414634741871144
+          },
+          "mapped": {
+            "jaccard": 0.4196220779716259,
+            "magnitude": 0.39770180737822997,
+            "bernoulli": 0.04876077256705922,
+            "cosine": 0.044589801494921755,
+            "abs_r": 0.10414634741871144
+          }
+        },
+        "rot_true_seed1|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.42200484764542934,
+            "magnitude": 0.4226133473617881,
+            "bernoulli": 0.051383133828220136,
+            "cosine": 0.032674594219205766,
+            "abs_r": 0.11101421931151408
+          },
+          "mapped": {
+            "jaccard": 0.42050625967642397,
+            "magnitude": 0.3983419832859646,
+            "bernoulli": 0.049171685617556464,
+            "cosine": 0.032674594219205766,
+            "abs_r": 0.11101421931151408
+          }
+        },
+        "rot_shuffled_seed0|rot_shuffled_seed1": {
+          "cross_frame": false,
+          "native": {
+            "jaccard": 0.4263562349802173,
+            "magnitude": 0.4239327434576644,
+            "bernoulli": 0.04878709225212888,
+            "cosine": 0.05318100252516963,
+            "abs_r": 0.09999917183096227
+          },
+          "mapped": {
+            "jaccard": 0.4221164629491759,
+            "magnitude": 0.4013388751756451,
+            "bernoulli": 0.04708718494520245,
+            "cosine": 0.05318100252516963,
+            "abs_r": 0.09999917183096227
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "noise": [
+    "shuffled_seed0@50",
+    "shuffled_seed1@50"
+  ],
+  "signal": [
+    "sft_seed0@10",
+    "sft_seed1@10"
+  ],
+  "decompose_share": 0.5,
+  "synthetic": {
+    "0.0": {
+      "cosine": 0.008496720905727643,
+      "abs_r": 1.3451513756741677e-05,
+      "jaccard": 0.42502449057340363,
+      "bernoulli": 0.05322882216669655,
+      "magnitude": 0.4246333094974643,
+      "excess_over_magnitude": 0.0003911810759393286,
+      "share_of_gap_explained": 0.9989478600500762,
+      "visible_frac_a": 0.09642556104710494
+    },
+    "0.02": {
+      "cosine": 0.027194209828905275,
+      "abs_r": 0.00022869524000991817,
+      "jaccard": 0.4248231757533679,
+      "bernoulli": 0.053231463516489004,
+      "magnitude": 0.42438977059832134,
+      "excess_over_magnitude": 0.0004334051550465845,
+      "share_of_gap_explained": 0.9988336522565652,
+      "visible_frac_a": 0.09638161179880617
+    },
+    "0.05": {
+      "cosine": 0.0553342683277802,
+      "abs_r": 0.0007953478181475852,
+      "jaccard": 0.4246469201894096,
+      "bernoulli": 0.053223419779298654,
+      "magnitude": 0.4241004917243227,
+      "excess_over_magnitude": 0.0005464284650869011,
+      "share_of_gap_explained": 0.9985288263545964,
+      "visible_frac_a": 0.09633843053585638
+    },
+    "0.1": {
+      "cosine": 0.10226728011200467,
+      "abs_r": 0.0021880640949498995,
+      "jaccard": 0.4247508766286992,
+      "bernoulli": 0.053224839457920885,
+      "magnitude": 0.4238943652089616,
+      "excess_over_magnitude": 0.0008565114197375823,
+      "share_of_gap_explained": 0.9976946126676342,
+      "visible_frac_a": 0.09630517757758893
+    },
+    "0.2": {
+      "cosine": 0.19617633575931165,
+      "abs_r": 0.006844268187663583,
+      "jaccard": 0.42639747570632325,
+      "bernoulli": 0.05329361610129267,
+      "magnitude": 0.42454977544677786,
+      "excess_over_magnitude": 0.0018477002595453929,
+      "share_of_gap_explained": 0.9950477589229407,
+      "visible_frac_a": 0.09637834155370319
+    },
+    "0.3": {
+      "cosine": 0.2901134716857349,
+      "abs_r": 0.014682724216268926,
+      "jaccard": 0.4309440086433526,
+      "bernoulli": 0.053477926397695996,
+      "magnitude": 0.4273376529154387,
+      "excess_over_magnitude": 0.0036063557279139014,
+      "share_of_gap_explained": 0.9904458813717549,
+      "visible_frac_a": 0.09665649706724459
+    },
+    "0.5": {
+      "cosine": 0.47804203084145463,
+      "abs_r": 0.04611854207908327,
+      "jaccard": 0.4549757456225838,
+      "bernoulli": 0.05434042281510545,
+      "magnitude": 0.4439308533354266,
+      "excess_over_magnitude": 0.011044892287157215,
+      "share_of_gap_explained": 0.9724315564345165,
+      "visible_frac_a": 0.09807378123046229
+    },
+    "0.7": {
+      "cosine": 0.6660412026528842,
+      "abs_r": 0.12589779577110352,
+      "jaccard": 0.5188276252009986,
+      "bernoulli": 0.05633293514004253,
+      "magnitude": 0.48870590402251385,
+      "excess_over_magnitude": 0.030121721178484717,
+      "share_of_gap_explained": 0.9348712064683062,
+      "visible_frac_a": 0.10142236992164895
+    },
+    "1.0": {
+      "cosine": 0.948435233380245,
+      "abs_r": 0.7351274835895217,
+      "jaccard": 0.8408554422819,
+      "bernoulli": 0.06883080067817011,
+      "magnitude": 0.6399603657874916,
+      "excess_over_magnitude": 0.2008950764944084,
+      "share_of_gap_explained": 0.7397815229354748,
+      "visible_frac_a": 0.12343830431579912
+    }
+  },
+  "decomposed": {
+    "direction_only": {
+      "cosine": 0.22561744170634224,
+      "abs_r": -0.00010540702080920951,
+      "jaccard": 0.4342369017102373,
+      "bernoulli": 0.053740887974493994,
+      "magnitude": 0.43382232751523647,
+      "excess_over_magnitude": 0.0004145741950008497,
+      "share_of_gap_explained": 0.9989104374815112,
+      "visible_frac_a": 0.09807378123046229
+    },
+    "magnitude_only": {
+      "cosine": 0.1772131937547417,
+      "abs_r": 0.04610238248538445,
+      "jaccard": 0.4549404959523777,
+      "bernoulli": 0.05434019574918967,
+      "magnitude": 0.4439270184681307,
+      "excess_over_magnitude": 0.01101347748424697,
+      "share_of_gap_explained": 0.9725075655743123,
+      "visible_frac_a": 0.09807339824696697
+    }
+  },
+  "real": {
+    "true_seed0@50|true_seed1@50": {
+      "cosine": 0.14126186010227054,
+      "abs_r": 0.03586602036089214,
+      "jaccard": 0.43338773185558815,
+      "bernoulli": 0.05627208279280517,
+      "magnitude": 0.4262144942115133,
+      "excess_over_magnitude": 0.007173237644074848,
+      "share_of_gap_explained": 0.9809786794531016,
+      "visible_frac_a": 0.1006318622165256
+    },
+    "true_seed0@50|true_seed2@50": {
+      "cosine": 0.1181984970386341,
+      "abs_r": 0.02810371898254579,
+      "jaccard": 0.43177321763137605,
+      "bernoulli": 0.05618754331423888,
+      "magnitude": 0.4261257223986348,
+      "excess_over_magnitude": 0.005647495232741273,
+      "share_of_gap_explained": 0.9849634966961689,
+      "visible_frac_a": 0.1006318622165256
+    },
+    "true_seed0@50|shuffled_seed0@50": {
+      "cosine": -0.024086739909520708,
+      "abs_r": 0.0009435137917675529,
+      "jaccard": 0.4255833150412787,
+      "bernoulli": 0.0543393219363916,
+      "magnitude": 0.4250061087802381,
+      "excess_over_magnitude": 0.0005772062610406303,
+      "share_of_gap_explained": 0.9984452105037089,
+      "visible_frac_a": 0.1006318622165256
+    },
+    "shuffled_seed0@50|shuffled_seed1@50": {
+      "cosine": 0.008513836745370814,
+      "abs_r": 8.997336165489517e-06,
+      "jaccard": 0.42502327811546187,
+      "bernoulli": 0.05320541685643905,
+      "magnitude": 0.42463588290300797,
+      "excess_over_magnitude": 0.0003873952124539004,
+      "share_of_gap_explained": 0.9989581048873173,
+      "visible_frac_a": 0.09642556104710494
+    },
+    "sft_seed0@50|sft_seed1@50": {
+      "cosine": 0.9460690414390762,
+      "abs_r": 0.8294354175875917,
+      "jaccard": 0.7673696676028373,
+      "bernoulli": 0.1417817927532548,
+      "magnitude": 0.5039191144568391,
+      "excess_over_magnitude": 0.2634505531459982,
+      "share_of_gap_explained": 0.5788752248285779,
+      "visible_frac_a": 0.24351315674958407
+    },
+    "sft_seed0@10|sft_seed1@10": {
+      "cosine": 0.9496663954002611,
+      "abs_r": 0.737828631811301,
+      "jaccard": 0.8424159899205566,
+      "bernoulli": 0.06945563169923526,
+      "magnitude": 0.6485954408870852,
+      "excess_over_magnitude": 0.19382054903347135,
+      "share_of_gap_explained": 0.7492490436644426,
+      "visible_frac_a": 0.12429990768432617
+    },
+    "bigbatch_true_seed0@50|bigbatch_true_seed1@50": {
+      "cosine": 0.21693298625067245,
+      "abs_r": 0.06543528712013985,
+      "jaccard": 0.4402188380557595,
+      "bernoulli": 0.05965980788954168,
+      "magnitude": 0.42668521964549705,
+      "excess_over_magnitude": 0.01353361841026246,
+      "share_of_gap_explained": 0.9644375317953923,
+      "visible_frac_a": 0.10695495454091875
+    },
+    "bigbatch_true_seed0@25|bigbatch_true_seed1@25": {
+      "cosine": 0.24139042230840974,
+      "abs_r": 0.08505367678690946,
+      "jaccard": 0.45470100435906835,
+      "bernoulli": 0.045573384517014384,
+      "magnitude": 0.43807973166979647,
+      "excess_over_magnitude": 0.016621272689271882,
+      "share_of_gap_explained": 0.9593738679982333,
+      "visible_frac_a": 0.08160267633105081
+    },
+    "true_seed0@100|true_seed1@100": {
+      "cosine": 0.09624074013895537,
+      "abs_r": 0.017167575933004622,
+      "jaccard": 0.4280096585501917,
+      "bernoulli": 0.07345076790621942,
+      "magnitude": 0.42432524048762305,
+      "excess_over_magnitude": 0.0036844180625686396,
+      "share_of_gap_explained": 0.989608445423899,
+      "visible_frac_a": 0.13040793686316757
+    },
+    "lr3e6_true_seed0@50|lr3e6_true_seed1@50": {
+      "cosine": 0.030282587582804447,
+      "abs_r": 0.0028419599865758534,
+      "jaccard": 0.450414701647647,
+      "bernoulli": 0.16227876213378467,
+      "magnitude": 0.4495301781827444,
+      "excess_over_magnitude": 0.0008845234649026423,
+      "share_of_gap_explained": 0.9969301869582983,
+      "visible_frac_a": 0.27799468923498083
+    }
+  }
+}

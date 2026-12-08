@@ -1,0 +1,302 @@
+{
+  "model.embed_tokens.weight|DeepScaleR-1.5B-Preview->DeepCoder-1.5B-Preview": {
+    "parent_rows_changed": 47950,
+    "child_rows_changed": 63614,
+    "rows_child_equals_parent_parent_dtype": 6853,
+    "rows_child_equals_parent_child_dtype": 6853
+  },
+  "model.embed_tokens.weight|DeepScaleR-1.5B-Preview->Archer-Code-1.5B": {
+    "parent_rows_changed": 47950,
+    "child_rows_changed": 151585,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 1
+  },
+  "model.embed_tokens.weight|DeepScaleR-1.5B-Preview->Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "parent_rows_changed": 47950,
+    "child_rows_changed": 151935,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|DeepScaleR-1.5B-Preview->Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "parent_rows_changed": 47950,
+    "child_rows_changed": 151935,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|DeepCoder-1.5B-Preview->DeepScaleR-1.5B-Preview": {
+    "parent_rows_changed": 63614,
+    "child_rows_changed": 47950,
+    "rows_child_equals_parent_parent_dtype": 6853,
+    "rows_child_equals_parent_child_dtype": 6853
+  },
+  "model.embed_tokens.weight|DeepCoder-1.5B-Preview->Archer-Code-1.5B": {
+    "parent_rows_changed": 63614,
+    "child_rows_changed": 151585,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|DeepCoder-1.5B-Preview->Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "parent_rows_changed": 63614,
+    "child_rows_changed": 151935,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|DeepCoder-1.5B-Preview->Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "parent_rows_changed": 63614,
+    "child_rows_changed": 151935,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Archer-Code-1.5B->DeepScaleR-1.5B-Preview": {
+    "parent_rows_changed": 151585,
+    "child_rows_changed": 47950,
+    "rows_child_equals_parent_parent_dtype": 1,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Archer-Code-1.5B->DeepCoder-1.5B-Preview": {
+    "parent_rows_changed": 151585,
+    "child_rows_changed": 63614,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Archer-Code-1.5B->Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "parent_rows_changed": 151585,
+    "child_rows_changed": 151935,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Archer-Code-1.5B->Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "parent_rows_changed": 151585,
+    "child_rows_changed": 151935,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v1->DeepScaleR-1.5B-Preview": {
+    "parent_rows_changed": 151935,
+    "child_rows_changed": 47950,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v1->DeepCoder-1.5B-Preview": {
+    "parent_rows_changed": 151935,
+    "child_rows_changed": 63614,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v1->Archer-Code-1.5B": {
+    "parent_rows_changed": 151935,
+    "child_rows_changed": 151585,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v1->Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "parent_rows_changed": 151935,
+    "child_rows_changed": 151935,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v2->DeepScaleR-1.5B-Preview": {
+    "parent_rows_changed": 151935,
+    "child_rows_changed": 47950,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v2->DeepCoder-1.5B-Preview": {
+    "parent_rows_changed": 151935,
+    "child_rows_changed": 63614,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v2->Archer-Code-1.5B": {
+    "parent_rows_changed": 151935,
+    "child_rows_changed": 151585,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "model.embed_tokens.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v2->Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "parent_rows_changed": 151935,
+    "child_rows_changed": 151935,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|DeepScaleR-1.5B-Preview->DeepCoder-1.5B-Preview": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 4,
+    "rows_child_equals_parent_child_dtype": 4
+  },
+  "lm_head.weight|DeepScaleR-1.5B-Preview->Archer-Code-1.5B": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|DeepScaleR-1.5B-Preview->Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|DeepScaleR-1.5B-Preview->Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|DeepCoder-1.5B-Preview->DeepScaleR-1.5B-Preview": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 4,
+    "rows_child_equals_parent_child_dtype": 4
+  },
+  "lm_head.weight|DeepCoder-1.5B-Preview->Archer-Code-1.5B": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|DeepCoder-1.5B-Preview->Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|DeepCoder-1.5B-Preview->Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Archer-Code-1.5B->DeepScaleR-1.5B-Preview": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Archer-Code-1.5B->DeepCoder-1.5B-Preview": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Archer-Code-1.5B->Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Archer-Code-1.5B->Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v1->DeepScaleR-1.5B-Preview": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v1->DeepCoder-1.5B-Preview": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v1->Archer-Code-1.5B": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v1->Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v2->DeepScaleR-1.5B-Preview": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v2->DeepCoder-1.5B-Preview": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v2->Archer-Code-1.5B": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "lm_head.weight|Nemotron-Research-Reasoning-Qwen-1.5B-v2->Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "parent_rows_changed": 151936,
+    "child_rows_changed": 151936,
+    "rows_child_equals_parent_parent_dtype": 0,
+    "rows_child_equals_parent_child_dtype": 0
+  },
+  "global|DeepScaleR-1.5B-Preview|DeepCoder-1.5B-Preview": {
+    "cosine": 0.7336494388834927,
+    "norm_a": 1.8298820631877712,
+    "norm_b": 2.5567244153135174,
+    "nested_prediction_a_in_b": 0.7157134543823656
+  },
+  "global|DeepScaleR-1.5B-Preview|Archer-Code-1.5B": {
+    "cosine": 0.37864718915868867,
+    "norm_a": 1.8298820631877712,
+    "norm_b": 4.3606665387008015,
+    "nested_prediction_a_in_b": 0.4196335690765657
+  },
+  "global|DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "cosine": 0.023370236786863476,
+    "norm_a": 1.8298820631877712,
+    "norm_b": 7.17681452427146,
+    "nested_prediction_a_in_b": 0.2549713465492586
+  },
+  "global|DeepScaleR-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "cosine": 0.03253409897999511,
+    "norm_a": 1.8298820631877712,
+    "norm_b": 7.221955460393086,
+    "nested_prediction_a_in_b": 0.25337764449300165
+  },
+  "global|DeepCoder-1.5B-Preview|Archer-Code-1.5B": {
+    "cosine": 0.27727900555275387,
+    "norm_a": 2.5567244153135174,
+    "norm_b": 4.3606665387008015,
+    "nested_prediction_a_in_b": 0.5863150490005725
+  },
+  "global|DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "cosine": 0.011753978446914238,
+    "norm_a": 2.5567244153135174,
+    "norm_b": 7.17681452427146,
+    "nested_prediction_a_in_b": 0.356247804184832
+  },
+  "global|DeepCoder-1.5B-Preview|Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "cosine": 0.025977702224753915,
+    "norm_a": 2.5567244153135174,
+    "norm_b": 7.221955460393086,
+    "nested_prediction_a_in_b": 0.3540210721784702
+  },
+  "global|Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "cosine": 0.02276497970636131,
+    "norm_a": 4.3606665387008015,
+    "norm_b": 7.17681452427146,
+    "nested_prediction_a_in_b": 0.6076047421809979
+  },
+  "global|Archer-Code-1.5B|Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "cosine": 0.023567860811969033,
+    "norm_a": 4.3606665387008015,
+    "norm_b": 7.221955460393086,
+    "nested_prediction_a_in_b": 0.6038069000308476
+  },
+  "global|Nemotron-Research-Reasoning-Qwen-1.5B-v1|Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "cosine": 0.0752144555161104,
+    "norm_a": 7.17681452427146,
+    "norm_b": 7.221955460393086,
+    "nested_prediction_a_in_b": 0.9937494856664253
+  }
+}

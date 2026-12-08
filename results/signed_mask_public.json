@@ -1,0 +1,66 @@
+{
+  "DeepScaleR-1.5B-Preview@0|Archer-Code-1.5B@0": {
+    "fp32_cosine": 0.3845368106955638,
+    "bf16_cosine": 0.3039922953835935,
+    "covisible": 311535071.0,
+    "sign_agree": 0.7317681770730718,
+    "sign_agree_null": 0.5000030668804927,
+    "sign_excess": 0.23176511019257917
+  },
+  "DeepScaleR-1.5B-Preview@0|Nemotron-Research-Reasoning-Qwen-1.5B-v1@0": {
+    "fp32_cosine": 0.02603553435013632,
+    "bf16_cosine": 0.02215079032892382,
+    "covisible": 327461791.0,
+    "sign_agree": 0.5151387173595469,
+    "sign_agree_null": 0.5000004127173042,
+    "sign_excess": 0.01513830464224264
+  },
+  "DeepCoder-1.5B-Preview@0|Archer-Code-1.5B@0": {
+    "fp32_cosine": 0.2811910856723509,
+    "bf16_cosine": 0.2445193725304863,
+    "covisible": 376576574.0,
+    "sign_agree": 0.6711647443050985,
+    "sign_agree_null": 0.5000018528777008,
+    "sign_excess": 0.1711628914273977
+  },
+  "Nemotron-Research-Reasoning-Qwen-1.5B-v1@0|Nemotron-Research-Reasoning-Qwen-1.5B-v2@0": {
+    "fp32_cosine": 0.08688672450780252,
+    "bf16_cosine": 0.08682862389940287,
+    "covisible": 619247525.0,
+    "sign_agree": 0.5451981822616085,
+    "sign_agree_null": 0.5000003144559573,
+    "sign_excess": 0.04519786780565127
+  },
+  "DeepScaleR-1.5B-Preview@0|DeepCoder-1.5B-Preview@0": {
+    "fp32_cosine": 0.7328440665359203,
+    "bf16_cosine": 0.5405615496841234,
+    "covisible": 300307138.0,
+    "sign_agree": 0.8926144572694106,
+    "sign_agree_null": 0.5000049039890117,
+    "sign_excess": 0.3926095532803989
+  },
+  "DeepScaleR-1.5B-Preview@0|Nemotron-Research-Reasoning-Qwen-1.5B-v2@0": {
+    "fp32_cosine": 0.03576742546224602,
+    "bf16_cosine": 0.026832949477910744,
+    "covisible": 324031490.0,
+    "sign_agree": 0.5189708815029058,
+    "sign_agree_null": 0.5000004977366332,
+    "sign_excess": 0.01897038376627258
+  },
+  "DeepCoder-1.5B-Preview@0|Nemotron-Research-Reasoning-Qwen-1.5B-v1@0": {
+    "fp32_cosine": 0.013001069036486184,
+    "bf16_cosine": 0.011384535452238066,
+    "covisible": 409400385.0,
+    "sign_agree": 0.508567081586892,
+    "sign_agree_null": 0.500000198903023,
+    "sign_excess": 0.00856688268386896
+  },
+  "Archer-Code-1.5B@0|Nemotron-Research-Reasoning-Qwen-1.5B-v1@0": {
+    "fp32_cosine": 0.025641953673482994,
+    "bf16_cosine": 0.025641953673482994,
+    "covisible": 532525215.0,
+    "sign_agree": 0.5137986789977635,
+    "sign_agree_null": 0.5000003352589367,
+    "sign_excess": 0.013798343738826824
+  }
+}

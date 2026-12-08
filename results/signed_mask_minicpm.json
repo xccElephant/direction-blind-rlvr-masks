@@ -1,0 +1,42 @@
+{
+  "true_seed0@50|true_seed1@50": {
+    "fp32_cosine": 0.14126186010227054,
+    "bf16_cosine": 0.09622762471620988,
+    "covisible": 121838108.0,
+    "sign_agree": 0.5777695431711727,
+    "sign_agree_null": 0.5000046670272289,
+    "sign_excess": 0.07776487614394378
+  },
+  "true_seed0@50|shuffled_seed0@50": {
+    "fp32_cosine": -0.024086739909520708,
+    "bf16_cosine": -0.015006307660860896,
+    "covisible": 116586028.0,
+    "sign_agree": 0.4866475252077376,
+    "sign_agree_null": 0.5000008257533074,
+    "sign_excess": -0.013353300545569824
+  },
+  "shuffled_seed0@50|shuffled_seed1@50": {
+    "fp32_cosine": 0.008513836745370814,
+    "bf16_cosine": 0.0059232747008562585,
+    "covisible": 113827089.0,
+    "sign_agree": 0.5057482406494643,
+    "sign_agree_null": 0.5000014314794152,
+    "sign_excess": 0.005746809170049105
+  },
+  "bigbatch_true_seed0@25|bigbatch_true_seed1@25": {
+    "fp32_cosine": 0.24139042230840974,
+    "bf16_cosine": 0.1800463471567129,
+    "covisible": 101722082.0,
+    "sign_agree": 0.6310670184670424,
+    "sign_agree_null": 0.5000078899266018,
+    "sign_excess": 0.13105912854044055
+  },
+  "sft_seed0@10|sft_seed1@10": {
+    "fp32_cosine": 0.9496663954002611,
+    "bf16_cosine": 0.8899962863856511,
+    "covisible": 226046063.0,
+    "sign_agree": 0.9839335135865649,
+    "sign_agree_null": 0.5000117419345933,
+    "sign_excess": 0.4839217716519716
+  }
+}

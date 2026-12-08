@@ -1,0 +1,167 @@
+{
+  "pairs": {
+    "DeepScaleR-1.5B-Preview@0|Archer-Code-1.5B@0": {
+      "native": {
+        "cosine": 0.3845368106955638,
+        "abs_r": 0.16221912554980267,
+        "jaccard": 0.4263931258427904,
+        "magnitude": 0.406201892444837,
+        "excess_over_magnitude": 0.020191233397953368,
+        "share_of_gap_explained": 0.9005327565108202
+      },
+      "negated": {
+        "cosine": -0.3845368106955638,
+        "abs_r": 0.16221912554980267,
+        "jaccard": 0.4265799031950143,
+        "magnitude": 0.40679547253144016,
+        "excess_over_magnitude": 0.01978443066357416,
+        "share_of_gap_explained": 0.9027528629228221
+      },
+      "randsign": {
+        "cosine": 5.5138409947165196e-05,
+        "abs_r": 0.16221912554980267,
+        "jaccard": 0.42648592662625096,
+        "magnitude": 0.40649827633274577,
+        "excess_over_magnitude": 0.019987650293505188,
+        "share_of_gap_explained": 0.9016446319315076
+      }
+    },
+    "DeepScaleR-1.5B-Preview@0|Nemotron-Research-Reasoning-Qwen-1.5B-v1@0": {
+      "native": {
+        "cosine": 0.02603553435013632,
+        "abs_r": 0.007593305428682217,
+        "jaccard": 0.387540205094064,
+        "magnitude": 0.3866542395858028,
+        "excess_over_magnitude": 0.0008859655082611995,
+        "share_of_gap_explained": 0.9939877868111601
+      },
+      "negated": {
+        "cosine": -0.02603553435013632,
+        "abs_r": 0.007593305428682217,
+        "jaccard": 0.38787931832763217,
+        "magnitude": 0.38724337161860856,
+        "excess_over_magnitude": 0.0006359467090236159,
+        "share_of_gap_explained": 0.9957004636227892
+      },
+      "randsign": {
+        "cosine": -2.7426280612858587e-05,
+        "abs_r": 0.007593305428682217,
+        "jaccard": 0.3877099729891971,
+        "magnitude": 0.3869485290954337,
+        "excess_over_magnitude": 0.0007614438937634249,
+        "share_of_gap_explained": 0.9948424189746101
+      }
+    },
+    "DeepCoder-1.5B-Preview@0|Archer-Code-1.5B@0": {
+      "native": {
+        "cosine": 0.2811910856723509,
+        "abs_r": 0.0916566278846837,
+        "jaccard": 0.4836183764855317,
+        "magnitude": 0.46828910520076455,
+        "excess_over_magnitude": 0.015329271284767132,
+        "share_of_gap_explained": 0.9268513021855453
+      },
+      "negated": {
+        "cosine": -0.2811910856723509,
+        "abs_r": 0.0916566278846837,
+        "jaccard": 0.4835301795023141,
+        "magnitude": 0.46870450869408875,
+        "excess_over_magnitude": 0.014825670808225333,
+        "share_of_gap_explained": 0.9293589541067556
+      },
+      "randsign": {
+        "cosine": 5.644845243245251e-05,
+        "abs_r": 0.0916566278846837,
+        "jaccard": 0.48357381919057213,
+        "magnitude": 0.46849650804666704,
+        "excess_over_magnitude": 0.015077311143905092,
+        "share_of_gap_explained": 0.9281066472015322
+      }
+    },
+    "Nemotron-Research-Reasoning-Qwen-1.5B-v1@0|Nemotron-Research-Reasoning-Qwen-1.5B-v2@0": {
+      "native": {
+        "cosine": 0.08688672450780252,
+        "abs_r": 0.015555887004272679,
+        "jaccard": 0.6012395357214506,
+        "magnitude": 0.5990651209651563,
+        "excess_over_magnitude": 0.0021744147562943184,
+        "share_of_gap_explained": 0.9845716809334091
+      },
+      "negated": {
+        "cosine": -0.08688672450780252,
+        "abs_r": 0.015555887004272679,
+        "jaccard": 0.6011356635844648,
+        "magnitude": 0.5991829989590918,
+        "excess_over_magnitude": 0.001952664625373024,
+        "share_of_gap_explained": 0.9861589998159536
+      },
+      "randsign": {
+        "cosine": -5.46684127646936e-06,
+        "abs_r": 0.015555887004272679,
+        "jaccard": 0.601187520990609,
+        "magnitude": 0.5991240491893892,
+        "excess_over_magnitude": 0.002063471801219796,
+        "share_of_gap_explained": 0.9853662159967223
+      }
+    },
+    "DeepScaleR-1.5B-Preview@0|DeepCoder-1.5B-Preview@0": {
+      "native": {
+        "cosine": 0.7328440665359203,
+        "abs_r": 0.5142380083689391,
+        "jaccard": 0.5445414104642549,
+        "magnitude": 0.43764831836463514,
+        "excess_over_magnitude": 0.10689309209961972,
+        "share_of_gap_explained": 0.6976320165696116
+      },
+      "negated": {
+        "cosine": -0.7328440665359203,
+        "abs_r": 0.5142380083689391,
+        "jaccard": 0.5438373310075308,
+        "magnitude": 0.43764881059621125,
+        "excess_over_magnitude": 0.1061885204113196,
+        "share_of_gap_explained": 0.6990257934656936
+      },
+      "randsign": {
+        "cosine": -1.417492268297274e-06,
+        "abs_r": 0.5142380083689391,
+        "jaccard": 0.544190261131898,
+        "magnitude": 0.4376485181620807,
+        "excess_over_magnitude": 0.10654174296981722,
+        "share_of_gap_explained": 0.698326331082633
+      }
+    }
+  },
+  "sign_flip_mask_change": {
+    "Archer-Code-1.5B@0": {
+      "changed_frac_of_all": 0.001408704045583077,
+      "changed_frac_of_visible": 0.002743255067726234,
+      "visible_frac": 0.5135155174435497,
+      "share_of_flips_at_power_of_two": 1.0
+    },
+    "DeepCoder-1.5B-Preview@0": {
+      "changed_frac_of_all": 0.0016346092269915779,
+      "changed_frac_of_visible": 0.004439263067630362,
+      "visible_frac": 0.3682163462919347,
+      "share_of_flips_at_power_of_two": 1.0
+    },
+    "DeepScaleR-1.5B-Preview@0": {
+      "changed_frac_of_all": 0.0013948839728762598,
+      "changed_frac_of_visible": 0.004947966752872015,
+      "visible_frac": 0.28191053872110367,
+      "share_of_flips_at_power_of_two": 1.0
+    },
+    "Nemotron-Research-Reasoning-Qwen-1.5B-v1@0": {
+      "changed_frac_of_all": 0.001386663063662965,
+      "changed_frac_of_visible": 0.0022622934843452252,
+      "visible_frac": 0.6129457001306382,
+      "share_of_flips_at_power_of_two": 1.0
+    },
+    "Nemotron-Research-Reasoning-Qwen-1.5B-v2@0": {
+      "changed_frac_of_all": 0.000957517253727663,
+      "changed_frac_of_visible": 0.00148269134207202,
+      "visible_frac": 0.6457967525389062,
+      "share_of_flips_at_power_of_two": 1.0
+    }
+  },
+  "power_of_two_frac": 0.008448385152400805
+}

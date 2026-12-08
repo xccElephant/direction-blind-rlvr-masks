@@ -1,0 +1,27 @@
+{
+  "DeepScaleR-1.5B-Preview": {
+    "reported_sparsity_pct": 53.8,
+    "def21_sparsity_pct": 53.75642781899377,
+    "bf16_sparsity_pct": 77.35796679736738
+  },
+  "DeepCoder-1.5B-Preview": {
+    "reported_sparsity_pct": 45.5,
+    "def21_sparsity_pct": 45.476903901213674,
+    "bf16_sparsity_pct": 70.28132439136385
+  },
+  "Archer-Code-1.5B": {
+    "reported_sparsity_pct": 52.5,
+    "def21_sparsity_pct": 52.45843959331221,
+    "bf16_sparsity_pct": 52.45843959331221
+  },
+  "Nemotron-Research-Reasoning-Qwen-1.5B-v1": {
+    "reported_sparsity_pct": 38.4,
+    "def21_sparsity_pct": 38.36108403185436,
+    "bf16_sparsity_pct": 38.36108403185436
+  },
+  "Nemotron-Research-Reasoning-Qwen-1.5B-v2": {
+    "reported_sparsity_pct": 36.3,
+    "def21_sparsity_pct": 24.46365143425649,
+    "bf16_sparsity_pct": 36.34493480345374
+  }
+}
